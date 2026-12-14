@@ -1,0 +1,15 @@
+import P.M75044
+import P.M53048
+import P.M59942
+import P.M52617
+import P.M65662
+import P.M70903
+import P.M93439
+
+namespace w439130.v819083
+open w439130.v262029.v819083.w623282
+
+theorem w527208 : w623282 :=
+  v975481 (w592021 w474063 w568825) w783439 w381713 w149547
+
+end w439130.v819083

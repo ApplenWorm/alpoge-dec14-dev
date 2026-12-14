@@ -1,0 +1,8 @@
+import P.M32275
+import P.M03082
+
+namespace w439130.w906888.v602443.Box
+
+def w260562 : Prop := w461137.w230433 ∧ w461137.w497794 ∧ w548609
+
+end w439130.w906888.v602443.Box

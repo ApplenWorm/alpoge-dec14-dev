@@ -1,0 +1,76 @@
+import P.M09951
+import P.M16693
+import P.M92092
+import P.M73233
+import P.M85917
+import P.M76870
+import P.M95899
+import P.M30608
+import P.M29202
+import P.M30267
+import P.M67177
+import P.M54200
+import P.M03038
+import P.M86520
+import P.M04074
+import P.M59384
+import P.M89505
+import P.M97680
+import P.M40388
+import P.M91104
+import P.M36096
+import P.M66481
+import P.M46180
+import P.M37839
+import P.M98780
+import P.M31601
+import P.M11986
+import P.M27166
+import P.M60172
+import P.M74520
+import P.M79550
+import P.M96604
+import P.M92332
+import P.M18308
+
+namespace w439130.w777336
+open w351061 w439130.V w439130.V.w618655 w439130.V.w052580 w439130.V.w121505 w439130.v875870
+
+theorem v480369 : w486896 where
+  sizes := w534333.w820585
+  w574986 := w534333.w601677
+  fraction := w534333.w356591
+  w308158 := w534333.w189198
+  descend := w534333.w703011
+  w269525 := w534333.w777182
+  w595605 := w534333.w408212 w534333.w820585 w534333.w356591 w534333.w189198
+    (w534333.w874697 (v651840.w873343 v651840.w925191 v651840.w810044 v651840.w865944)
+      v651840.w165058) w534333.w387758
+  w541043 := w534333.w910235
+  w816557 := w534333.w518908
+  w792052 := w329409.w532716 (w329409.w422141 w850248.w850077 w329409.w378977)
+  w973454 := w604267.w374905 w850248.w850077 w329409.w378977 w604267.w231144
+  base := w604267.w059632
+  closure := v651840.w165058
+  w683356 := w401161.w683356
+  count := w874488.w184405
+  trdeg := w054796
+  basis := w563051
+  evaluation := w665327
+  basic := v074912.w374720
+  monic := v074912.w124967
+  charpoly := v074912.w627986
+  w885781 := v074912.w486744
+  w275420 := v074912.w979415
+  w522146 := w650604.w620917
+  root := w650604.root 0 _ _ ⟨(w650604.w620917 0).1, fun _ => le_rfl⟩
+  height := w650604.quot 0 _ _ ⟨(w650604.w620917 0).1, fun _ => le_rfl⟩
+  sized := w564485.sized
+  reg := w564485.reg
+  regular := w793031 w564485.reg w564485.dependent
+  transfer := w267286 w401161.w683356 w564485.reg w564485.w399135
+
+theorem w953301 : w637914 (fun n β d => w160121 (n + d) β) fun n β d L => L + w160121 (n + d) β :=
+  w623228 w401161.w683356 w564485.reg w564485.linear w564485.dependent _ _ w901751
+
+end w439130.w777336

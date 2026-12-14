@@ -1,0 +1,12 @@
+import P.M27930
+import P.M79181
+import P.M02622
+
+section
+
+namespace w403962.w820376.w057328
+
+theorem w646722 : w503573 :=
+  w498650 w136804 w570502
+
+end w403962.w820376.w057328

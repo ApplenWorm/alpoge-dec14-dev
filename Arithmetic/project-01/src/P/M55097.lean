@@ -1,0 +1,10 @@
+import P.M85051
+import P.M75542
+
+namespace w675311.E
+open w341306.w618655
+
+theorem w994942 : v119115 → w990209 → w563437 → w063965 → w123246 → w181619 → w429736 w093909 → w229169 :=
+  fun o e => w009958.w042391 o e (w500456 o e)
+
+end w675311.E

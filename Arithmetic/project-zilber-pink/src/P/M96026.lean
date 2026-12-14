@@ -1,0 +1,25 @@
+import P.M99366
+import P.M86607
+import P.M69618
+import P.M85299
+import P.M15237
+import P.M11738
+set_option synthInstance.maxSize 9999
+set_option exponentiation.threshold 999
+set_option linter.all false
+variable [w399838.w814828.w028937]
+set_option autoImplicit false
+namespace w581521.w380013.w544030
+open X w559729
+variable (ty : w372996) (nat : w123242) (w656176 : w186554) (fb : w010274) (w : w460388)
+include ty w656176 fb
+theorem w064703 : w059330 → w732125 := w539511 (w975389 ty fb w656176)
+include nat w
+theorem w052191 : w856524 → w527651 → w966844 → w030203 → w507043 → w324113 → w420433 → w480431 → w627122 → w429244 → w755370 → w987301 → w072480 := w378637 (w422338 ty nat w656176 fb w)
+variable (w105050 : w300258) (w005201 : w303756)
+include w105050 w005201
+theorem w934858 (cp : w942839) : w035511 → w480431 := w096213 (w033130 (w445209 (w422338 ty nat w656176 fb w) w105050 w005201) (w975389 ty fb w656176) w105050 cp)
+theorem w040594 (cp : w942839) : w030203 → w937169 → w627122 := w607952 (w033130 (w445209 (w422338 ty nat w656176 fb w) w105050 w005201) (w975389 ty fb w656176) w105050 cp)
+theorem w273027 (w292812 : w899183) (w756910 : w732125) (w520074 : w059330) (den : w522381) (w599590 : w755299) (aut : w476069.w271660) : w030203 → w557007 → w772874 → w008462 :=
+  w968267 (w855462 (w445209 (w422338 ty nat w656176 fb w) w105050 w005201) w292812 w756910 w520074 den) (w494517 w w599590) (w452280 (w422338 ty nat w656176 fb w) aut)
+end w581521.w380013.w544030

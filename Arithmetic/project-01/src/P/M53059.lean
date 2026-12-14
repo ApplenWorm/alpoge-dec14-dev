@@ -1,0 +1,17 @@
+import P.M75166
+import P.M59828
+set_option autoImplicit false
+
+namespace w456828
+open w439130 w439130.V w439130.V.v817492 w439130.V.w618655 w439130.v262029 w439130.v262029.w988133
+
+theorem w283160 : w450958 := w951798
+theorem v301926 : v734797.w149990 := v734797.w866622 v819083.w199731
+theorem small : v734797.w512530 := v645707.v734797.w637590 v301926
+theorem w953842 : w214750.v126221.w030355 := w214750.v126221.w183948
+theorem v075329 (a : ℕ) : w925430 a (v538031 a 2) :=
+  have s := w233111.w031787 w620917
+  s.factor a _ _ (w647303 (i := 1) w620917) (w447895 s a s.root 0) (w447895 s a s.height 0)
+theorem v687809 : v819083.w842224 fun g => 2 ^ 2 ^ 2 ^ (10 ^ 15 * ((g + 1) ^ 3 + 1) ^ 5) + 1 := w616241.w738248
+
+end w456828

@@ -1,0 +1,23 @@
+import P.M12494
+import P.M50443
+import P.M24332
+import P.M97242
+import P.M52523
+import P.M45623
+import P.M84564
+import P.M32509
+import P.M01920
+import P.M04616
+import P.M01531
+import P.M99811
+import P.M29326
+import P.M89430
+
+namespace w439130.w705092.w374723
+
+theorem v160903 : w175802 :=
+  ⟨w186350, w727882, w513549, w718649, w454592,
+    w410700, w909498, w167948, w925120, w971131,
+    w163355, w845767, w639724⟩
+
+end w439130.w705092.w374723

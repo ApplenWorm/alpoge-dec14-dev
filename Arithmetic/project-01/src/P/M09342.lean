@@ -1,0 +1,27 @@
+import P.M09941
+import P.M01568
+import P.M97386
+import P.M91635
+import P.M22165
+import P.M82907
+import P.M17388
+import P.M05682
+import P.M14514
+import P.M89463
+import P.M07728
+import P.M24503
+import P.M30469
+import P.M75144
+import P.M79669
+import P.M50505
+import P.M12375
+import P.M77124
+import P.M08242
+
+namespace w439130.F
+
+theorem w781435 : w439130.v896959.w797187 w288696 :=
+  w582175 w220073 w694273 w558565 w822795 w533247 w096180 w872210 w635396 w776322 w169983 w981046 w215868
+    w133786 w455887 w962494 w293678 w822300 w345739
+
+end w439130.F

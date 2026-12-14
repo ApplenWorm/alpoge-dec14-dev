@@ -1,0 +1,128 @@
+module
+
+public import P.M29647
+public import P.M66885
+
+@[expose] public section
+
+open Filter Topology MeasureTheory Set
+open scoped NNReal BigOperators InnerProductSpace
+noncomputable section
+namespace w357961.w080701.w631581
+open w903466 v767560 v287062 w778370
+variable {K : Type} [Field K] {p : ℕ} [Fact p.Prime] {M : w322504.{0} K} {a : w696799 (w921064 p) M}
+section Rep
+variable {H ι : Type} [NormedAddCommGroup H] [InnerProductSpace ℝ H] (E : ι → v287062 a) (e : ι → H)
+inductive v208099 : v287062 a → H → Prop
+  | gen (i) : v208099 (E i) (e i)
+  | sum {A B C f g} : w499469 A B C → v208099 A f → v208099 B g → v208099 C (f + g)
+  | diff {A B C f g} : w499469 A B C → v208099 A f → v208099 C g → v208099 B (g - f)
+  | smul {A f} (c : ℝ≥0) : v208099 A f → v208099 (c • A) ((c : ℝ) • f)
+  | lim {A : ℕ → v287062 a} {f : ℕ → H} {B g} : (∀ k, v208099 (A k) (f k)) → w977758 A B →
+      (∀ W, (∀ k, v874542 (A k) W) → v874542 B W) → Tendsto f atTop (𝓝 g) → v208099 B g
+variable {E e} {A B W : v287062 a} {f g w : H}
+theorem v208099.v670676 (h : v208099 E e A f) (hW : ∀ i, v874542 (E i) W) : v874542 A W := by
+  induction h with
+  | gen i => exact hW i
+  | sum hs _ _ h₁ h₂ => exact hs.v670676 h₁ h₂
+  | diff hs _ _ h₁ h₂ => exact hs.w748853 h₁ h₂
+  | smul c _ h₁ => exact w915175 h₁ c
+  | lim _ _ hB _ h₁ => exact hB W h₁
+theorem v208099.w045255 (h : v208099 E e A f) (hW : ∀ i, v874542 (E i) W)
+    (hw : ∀ i, w087324 (E i) W = ⟪e i, w⟫_ℝ) : w087324 A W = ⟪f, w⟫_ℝ := by
+  induction h with
+  | gen i => exact hw i
+  | sum hs hA hB h₁ h₂ => rw [hs.w087324 (hA.v670676 hW) (hB.v670676 hW), h₁, h₂, inner_add_left]
+  | diff hs hA hC h₁ h₂ =>
+    rw [inner_sub_left, ← h₁, ← h₂,
+      hs.w087324 (hA.v670676 hW) (hs.w748853 (hA.v670676 hW) (hC.v670676 hW))]
+    ring
+  | smul c _ h₁ => rw [w286814, h₁, real_inner_smul_left]
+  | lim _ hl _ hf h₁ =>
+    exact tendsto_nhds_unique (hl.w087324 W) ((hf.inner tendsto_const_nhds).congr fun k => (h₁ k).symm)
+variable (hc : ∀ i j, v874542 (E i) (E j)) (he : ∀ i j, w087324 (E i) (E j) = ⟪e i, e j⟫_ℝ)
+include hc he
+theorem v208099.v908891 (h : v208099 E e A f) (h' : v208099 E e B g) : v874542 A B ∧ w087324 A B = ⟪f, g⟫_ℝ := by
+  have hB : ∀ i, v874542 (E i) B := fun i => (h'.v670676 fun j => hc j i).symm
+  refine ⟨h.v670676 hB, h.w045255 hB fun i => ?_⟩
+  rw [w902473, h'.w045255 (fun j => hc j i) (fun j => he j i), real_inner_comm]
+theorem v208099.v930172 (h : v208099 E e A f) (h' : v208099 E e B g) : dist (A.f 0) (B.f 0) = dist f g := by
+  rw [← sq_eq_sq₀ dist_nonneg dist_nonneg, w915120, (h.v908891 hc he h).2, (h'.v908891 hc he h').2,
+    (h.v908891 hc he h').2, dist_eq_norm, norm_sub_sq_real, real_inner_self_eq_norm_sq,
+    real_inner_self_eq_norm_sq]
+  ring
+theorem w843511 : IsClosed {f | ∃ A, v208099 E e A f} := by
+  refine isClosed_of_closure_subset fun g hg => ?_
+  obtain ⟨f, hf, hfg⟩ := mem_closure_iff_seq_limit.1 hg
+  choose A hA using hf
+  obtain ⟨Y, h₁, h₂, h₃⟩ := w645728 A (fun m k => ((hA m).v908891 hc he (hA k)).1) (by
+    simpa only [Metric.cauchySeq_iff, fun m k => (hA m).v930172 hc he (hA k)] using hfg.cauchySeq)
+  exact ⟨Y, .lim hA (And.intro h₁ h₂) h₃ hfg⟩
+end Rep
+variable {n : Measure ℝ}
+structure Integral (a : w696799 (w921064 p) M) (n : Measure ℝ) where
+  I : (ℝ → ℝ) → v287062 a
+  compat : ∀ {φ ψ}, w668408 n φ → w668408 n ψ → v874542 (I φ) (I ψ)
+  w530770 : ∀ {φ ψ}, w668408 n φ → w668408 n ψ → w087324 (I φ) (I ψ) = ∫ x, φ x * ψ x ∂n
+theorem v150161 {φ ψ : ℝ → ℝ} (hφ : MemLp φ 2 n) (hψ : MemLp ψ 2 n) :
+    ⟪hφ.toLp φ, hψ.toLp ψ⟫_ℝ = ∫ x, φ x * ψ x ∂n := by
+  rw [L2.inner_def]
+  refine integral_congr_ae ?_
+  filter_upwards [hφ.coeFn_toLp, hψ.coeFn_toLp] with x h₁ h₂
+  rw [h₁, h₂, RCLike.inner_apply', conj_trivial]
+theorem w474459 [IsFiniteMeasure n] (E : ℝ → v287062 a) (hc : ∀ s t, v874542 (E s) (E t))
+    (hle : ∀ s t, s ≤ t → Le (E s) (E t)) (hip : ∀ s t, s ≤ t → w087324 (E s) (E t) = n.real (Iic s)) :
+    ∃ J : Integral a n, (∀ t, Eqv (J.I ((Iic t).indicator 1)) (E t)) ∧
+      ∀ W, (∀ t, v874542 (E t) W) → ∀ φ, w668408 n φ → v874542 (J.I φ) W := by
+  have he : ∀ s t, w087324 (E s) (E t) =
+      ⟪v777704 n (measurableSet_Iic (a := s)), v777704 n (measurableSet_Iic (a := t))⟫_ℝ := fun s t => by
+      rw [v777704, v777704, L2.real_inner_indicatorConstLp_one_indicatorConstLp_one, Iic_inter_Iic]
+      rcases le_total s t with h | h
+      · rw [hip s t h, inf_of_le_left h]
+      · rw [w902473, hip t s h, inf_of_le_right h]
+  have hrep : ∀ φ (hφ : w668408 n φ),
+      ∃ A, v208099 E (fun t => v777704 n (measurableSet_Iic (a := t))) A (hφ.1.toLp φ) :=
+    fun φ hφ => w790038 (C := {v | ∃ A, v208099 E _ A v}) (w843511 hc he)
+      (fun _ ⟨A, hA⟩ _ ⟨B, hB⟩ => ⟨_, .sum (w467018 (hA.v908891 hc he hB).1) hA hB⟩)
+      (fun c _ ⟨A, hA⟩ => ⟨_, .smul c hA⟩) (fun s t h => by
+        obtain ⟨Y, hY⟩ := hle s t h
+        refine ⟨Y, ?_⟩
+        convert v208099.diff hY (.gen s) (.gen t) using 1
+        rw [v777704, v777704, v777704, indicatorConstLp, indicatorConstLp, indicatorConstLp, ← MemLp.toLp_sub]
+        exact MemLp.toLp_congr _ _ (.of_forall fun x => by
+          rw [← Iic_sdiff_Iic, indicator_sdiff (Iic_subset_Iic.2 h)]))
+      (by filter_upwards [hφ.1.coeFn_toLp, hφ.2] with x h₁ h₂; rw [h₁]; exact h₂)
+  have : Nonempty (v287062 a) := ⟨E 0⟩
+  choose! I hI using hrep
+  refine ⟨⟨I, fun hφ hψ => ((hI _ hφ).v908891 hc he (hI _ hψ)).1, fun hφ hψ => ?_⟩, fun t => ?_,
+    fun W hW φ hφ => (hI φ hφ).v670676 hW⟩
+  · rw [((hI _ hφ).v908891 hc he (hI _ hψ)).2, v150161]
+  have hA : v208099 E _ (I ((Iic t).indicator 1)) (v777704 n (measurableSet_Iic (a := t))) :=
+    hI _ ⟨memLp_indicator_const 2 measurableSet_Iic 1 (.inr (measure_ne_top n _)),
+      .of_forall (indicator_nonneg fun _ _ => zero_le_one)⟩
+  have hp := hA.v908891 hc he (.gen t)
+  exact w972591 hp.1 (by rw [hp.2, (hA.v908891 hc he hA).2, he]; linarith)
+namespace Integral
+variable (J : Integral a n) {φ ψ χ : ℝ → ℝ}
+theorem w918263 (hφ : w668408 n φ) (hψ : w668408 n ψ) (hχ : w668408 n χ) (h : ∀ᵐ x ∂n, χ x = φ x + ψ x) :
+    w499469 (J.I φ) (J.I ψ) (J.I χ) := by
+  have k : ∀ {ρ}, w668408 n ρ →
+      ∫ x, χ x * ρ x ∂n = ∫ x, φ x * ρ x ∂n + ∫ x, ψ x * ρ x ∂n := fun hρ => by
+    rw [← integral_add (hφ.v154376 hρ) (hψ.v154376 hρ)]
+    exact integral_congr_ae (h.mono fun x hx => by simp only [hx, add_mul])
+  exact w616445 (J.compat hφ hψ) (J.compat hφ hχ) (J.compat hψ hχ)
+    (by simp only [J.w530770, *, k hφ]) (by simp only [J.w530770, *, k hψ]) (by simp only [J.w530770, *, k hχ])
+theorem w315389 (c : ℝ≥0) (hφ : w668408 n φ) (hψ : w668408 n ψ) (h : ∀ᵐ x ∂n, ψ x = c * φ x) :
+    Eqv (J.I ψ) (c • J.I φ) := by
+  have k : ∀ {ρ}, w668408 n ρ → ∫ x, ψ x * ρ x ∂n = c * ∫ x, φ x * ρ x ∂n := fun _ => by
+    rw [← integral_const_mul]
+    exact integral_congr_ae (h.mono fun x hx => by simp only [hx, mul_assoc])
+  refine w972591 (w017564 (J.compat hψ hφ) c) ?_
+  rw [w286814, w659325, w659325, J.w530770 hψ hψ, J.w530770 hφ hφ, J.w530770 hψ hφ, k hψ,
+    k hφ, ← J.w530770 hφ hψ, w902473, J.w530770 hψ hφ, k hφ]
+  linarith
+theorem v048702 (hφ : w668408 n φ) (hψ : w668408 n ψ) (h : ψ =ᵐ[n] φ) : Eqv (J.I ψ) (J.I φ) := by
+  simpa only [v287062.v660773] using J.w315389 1 hφ hψ (h.mono fun x hx => by simp [hx])
+end Integral
+
+end w357961.w080701.w631581

@@ -1,0 +1,22 @@
+import P.M09005
+import P.M25982
+import P.M75174
+import P.M17827
+import P.M61217
+import P.M46032
+import P.M37439
+import P.M88416
+import P.M00558
+import P.M62223
+import P.M60094
+
+namespace w387988.w875162
+
+open w457474
+
+theorem w442317 : w040766 :=
+  w284821 w345602 w414460
+    w034476 w843267 w609338 w876688
+    w988852 w142440 w640778 w693809
+
+end w387988.w875162

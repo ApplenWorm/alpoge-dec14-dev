@@ -1,0 +1,76 @@
+import P.M12140
+import P.M66846
+import P.M54934
+import P.M18531
+import P.M42471
+import P.M33675
+import P.M14992
+import P.M23619
+import P.M81073
+import P.M72683
+import P.M23989
+import P.M11349
+import P.M69050
+import P.M21359
+import P.M76474
+import P.M23729
+import P.M66671
+import P.M65831
+import P.M56481
+import P.M69612
+import P.M38310
+import P.M05066
+import P.M80170
+import P.M78406
+import P.M73491
+import P.M92755
+import P.M36984
+import P.M13673
+import P.M52518
+import P.M70798
+
+namespace w439130.w733592
+
+theorem w652370 : w836271 where
+  w388525 := w076279
+  w295393 := w126089
+  w785602 := w848267
+  w321703 := w949401
+  w045412 := w895268
+  retraction := w930572
+  localFrame := w158999
+  evaluation := w928879
+  compactness := w276118
+  w572097 := w759731
+  w853583 := w591801
+  w454296 := w714750
+  w729013 := w719953
+  w169604 := w895846
+  w283947 := w857573
+  w757295 := w325104
+  w711123 := w058618
+  w687776 := w845293
+  w512694 := w844583
+
+theorem w711123 : w151512 := (w333453 w652370 w883855).1
+
+theorem w687776 : w635156 := (w333453 w652370 w883855).2.1
+
+theorem w512694 : w436947 := (w333453 w652370 w883855).2.2
+
+theorem v673066 : v893284 := w158999 (w930572
+  (w949401 (w848267 w076279 w126089)) w895268)
+
+theorem v881502 : w665913 ∧ w315966 ∧ w563874 :=
+  w267020 w883855 v673066 w928879 w276118 w759731 w325104
+    w995103 w811912 w182990 w328344 w812167
+    w670616 w283784 w589200 w558914
+    w368335
+
+theorem w297123 : w665913 := v881502.1
+
+theorem w401514 : w315966 := v881502.2.1
+
+theorem w352206 : w563874 := v881502.2.2
+
+end w439130.w733592

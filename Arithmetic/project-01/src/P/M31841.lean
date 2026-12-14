@@ -1,0 +1,5 @@
+import P.M48317
+import P.M19579
+set_option autoImplicit false
+
+theorem w249175.P.w799927 (w661475 : w249175.w573538) : w249175.w533007 := w249175.P.w637963.v952775 w661475.2.1 w661475.2.2.1 w661475.2.2.2.2.1

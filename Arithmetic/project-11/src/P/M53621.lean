@@ -1,0 +1,53 @@
+import P.M45618
+import P.M97801
+import P.M72166
+import P.M94122
+import P.M64631
+import P.M78816
+import P.M71345
+import P.M50103
+import P.M70042
+import P.M50020
+import P.M45930
+import P.M35622
+import P.M98010
+import P.M33480
+import P.M08813
+import P.M03630
+import P.M17253
+import P.M51420
+import P.M61925
+import P.M44364
+import P.M21514
+import P.M50121
+import P.M07283
+import P.M43771
+import P.M86946
+import P.M12549
+import P.M12060
+import P.M80214
+import P.M41647
+import P.M99709
+import P.M51018
+import P.M04076
+import P.M50348
+import P.M71244
+import P.M57584
+
+section
+
+namespace w403962.w820376.v625783
+open w820376.w552837 w820376.w262670
+
+theorem v446644 : v625783 :=
+  w598832 w335155 w358695 w298842 w729455 w811615
+    (w746498 w211738 w602157 w439981 w383719 w514696 w376923
+      w333290 w668267 w925022 w821585)
+    w533763 (w276496 w826394 w279121) w933670 w465092
+    (w780524 ⟨w886534, w894129, w318693, w916947, w168761, w717632,
+      w000355, w875863, w524882, w457897,
+      w439308⟩ w759676.w423590 w759676.w306854 w759676.w034998
+          w759676.w744171)
+    w125961
+
+end w403962.w820376.v625783

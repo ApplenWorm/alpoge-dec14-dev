@@ -1,0 +1,28 @@
+import P.M11123
+import P.M10633
+import P.M65296
+import P.M19668
+import P.M44150
+import P.M81953
+import P.M37201
+import P.M93612
+import P.M81358
+import P.M02774
+import P.M90448
+import P.M23267
+import P.M41827
+import P.M38159
+
+namespace w387988.w898504.w363232
+
+theorem v241572 : v502187 fun g => w351061.w719260 5 (10 ^ 8 * (g + 1) ^ 3) := w903589 w058425 _ w090993
+
+theorem w067306 : w159041 ∧ w906684 :=
+  w846923 (w294408 w388857 w210071 w008292 w693658 w604219) w746564
+    w903923 (w851440 w193884 w684976 _ v241572)
+
+theorem w097985 : w159041 := w067306.1
+
+theorem w165977 : w906684 := w067306.2
+
+end w387988.w898504.w363232

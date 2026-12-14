@@ -1,0 +1,8 @@
+import P.M26710
+import P.M31840
+
+namespace w439130.w705092
+
+theorem w865887 : w473788 := v746865.w865887 w727006 w750066 positivity
+
+end w439130.w705092

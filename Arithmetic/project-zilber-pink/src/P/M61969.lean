@@ -1,0 +1,14 @@
+import P.M21434
+import P.M39165
+
+noncomputable section
+namespace w439130.v262029.w945044
+open w439130.w906888.w487073
+
+def w182273 : Prop := w451143 → w451509.w451143
+
+def w147431 : Prop := w358976 → w451509.w487287
+
+def w653397 : Prop := w546717 → w451509.w546717
+
+end w439130.v262029.w945044

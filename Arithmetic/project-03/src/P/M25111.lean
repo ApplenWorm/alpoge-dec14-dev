@@ -1,0 +1,120 @@
+import P.M40408
+import P.M65233
+
+namespace w595962
+
+open Matrix
+
+variable {κ : Type} [Fintype κ] [DecidableEq κ] {j : Matrix κ κ ℝ} {E e : Matrix κ κ ℤ} {N t k g : ℕ}
+
+private theorem w676403 {V : Type} [NormedAddCommGroup V] [NormedSpace ℝ V] {c : V → ℂ} (hc : Continuous c)
+    (h0 : ∀ a, c a ≠ 0) {β β' : V → ℂ} (hβ : Continuous β) (hβ' : Continuous β') {l l' : V}
+    (h : ∀ a, c (a + l) = Complex.exp (β a) * c a) (h' : ∀ a, c (a + l') = Complex.exp (β' a) * c a) :
+    β l' - β 0 = β' l - β' 0 := by
+  obtain ⟨φ, -, hφ⟩ := (Complex.isCoveringMap_exp.existsUnique_continuousMap_lifts
+    (⟨fun a => ⟨c a, h0 a⟩, hc.subtype_mk _⟩ : C(V, {z : ℂ // z ≠ 0})) 0 _
+    (Subtype.ext (Complex.exp_log (h0 0)))).exists
+  have e : ∀ a, Complex.exp (φ a) = c a := fun a => congrArg Subtype.val (congrFun hφ a)
+  have key : ∀ {β : V → ℂ} {l : V}, Continuous β → (∀ a, c (a + l) = Complex.exp (β a) * c a) →
+      ∀ a, φ (a + l) - φ a - β a = φ (0 + l) - φ 0 - β 0 := fun {β l} hβ h a => by
+    have one : ∀ a, Complex.exp (φ (a + l) - φ a - β a) = 1 := fun a => by
+      rw [Complex.exp_sub, Complex.exp_sub, e, e, h, mul_div_cancel_right₀ _ (h0 a), div_self (Complex.exp_ne_zero _)]
+    exact Complex.isCoveringMap_exp.const_of_comp (g := fun a => φ (a + l) - φ a - β a) (by fun_prop)
+      (fun a a' => Subtype.ext ((one a).trans (one a').symm)) a 0
+  have e₁ := key hβ h l'
+  have e₂ := key hβ' h' l
+  rw [zero_add] at e₁ e₂
+  rw [add_comm] at e₂
+  linear_combination e₂ - e₁
+
+private theorem w084060 {X ι : Type} [TopologicalSpace X] {f f' : X → ι → ℂ} {c : X → ℂ}
+    (hf : Continuous f) (hf' : Continuous f') (h0 : ∀ a, f' a ≠ 0) (h : ∀ a, f a = c a • f' a) : Continuous c := by
+  refine continuous_iff_continuousAt.2 fun a => ?_
+  obtain ⟨i, hi⟩ := Function.ne_iff.1 (h0 a)
+  have h1 : Continuous fun x => f' x i := (continuous_apply i).comp hf'
+  refine (((continuous_apply i).comp hf).continuousAt.div h1.continuousAt hi).congr ?_
+  filter_upwards [h1.continuousAt.eventually_ne hi] with x hx
+  simp only [Pi.div_apply, Function.comp_apply, h, Pi.smul_apply, smul_eq_mul]
+  exact mul_div_cancel_right₀ _ hx
+
+open w242173.K in
+private theorem w375070 {Ω Ω' : Matrix (Fin g) (Fin g) ℂ} (h : w421579 Ω) (h' : w421579 Ω') (S : V (Fin g) →L[ℝ] V (Fin g))
+    (hS : ∀ l, ∃ u, S (w502884 l) = w502884 u) (k : ∀ a, ∃ c : ℂ, v821038 2 Ω a = c • v821038 2 Ω' (S a))
+    (l l' : (Fin g → ℤ) × (Fin g → ℤ)) : sym (S (w502884 l)) (S (w502884 l')) = sym (w502884 l) (w502884 l') := by
+  choose c hc using k
+  have cont : ∀ {W : Matrix (Fin g) (Fin g) ℂ}, w421579 W → Continuous (v821038 2 W) := fun hW =>
+    continuous_pi fun b => (w750543.v159054 hW hW.w499379 (v749107 b)).v887515.comp (continuous_const_smul _)
+  have ne := h'.w937067 even_two two_ne_zero
+  have h0 : ∀ a, c a ≠ 0 := fun a e => h.w937067 even_two two_ne_zero a (by rw [hc, e, zero_smul])
+  let β : (Fin g → ℤ) × (Fin g → ℤ) → V (Fin g) → ℂ := fun l a =>
+    Real.pi * Complex.I * ((2 : ℕ) ^ 2 * sym a (w502884 l) - (2 : ℕ) ^ 2 * sym (S a) (S (w502884 l)))
+  have hβ : ∀ l, Continuous (β l) := fun l => by
+    simp only [β, sym]
+    fun_prop
+  have mult : ∀ l a, c (a + w502884 l) = Complex.exp (β l a) * c a := fun l a => by
+    obtain ⟨u, hu⟩ := hS l
+    have e := hc (a + w502884 l)
+    rw [map_add, hu, h.w520184 even_two, h'.w520184 even_two, hc, smul_smul, smul_smul] at e
+    have e' := smul_left_injective ℂ (ne _) e
+    simp only [β, hu, mul_sub, Complex.exp_sub]
+    rw [div_mul_eq_mul_div, eq_div_iff (Complex.exp_ne_zero _)]
+    exact e'.symm
+  have key := w676403 (w084060 (cont h) ((cont h').comp S.continuous) (fun a => ne _) hc) h0
+    (hβ l) (hβ l') (mult l) (mult l')
+  have zero : ∀ a : V (Fin g), sym 0 a = 0 := fun a => by simp [sym]
+  simp only [β, map_zero, zero, w672494 (w502884 l) (w502884 l'), w672494 (S (w502884 l)) (S (w502884 l'))] at key
+  have p : (Real.pi : ℂ) * Complex.I * 8 ≠ 0 := by simp [Real.pi_ne_zero]
+  refine Complex.ofReal_injective (mul_left_cancel₀ p ?_)
+  push_cast at key
+  linear_combination key
+
+open w242173.K in
+private theorem w104718 (Ω : Matrix (Fin g) (Fin g) ℂ) (v : Fin g ⊕ Fin g → ℤ) :
+    w382696 Ω *ᵥ (fun i => (v i : ℂ)) = w443008 Ω (w502884 (v ∘ Sum.inl, v ∘ Sum.inr)) := by
+  funext i
+  simp [w443008, w502884, w040329, mulVec, dotProduct, one_apply]
+
+open w242173.K in
+private theorem w477266 (v w : Fin g ⊕ Fin g → ℤ) :
+    sym (w502884 (v ∘ Sum.inl, v ∘ Sum.inr)) (w502884 (w ∘ Sum.inl, w ∘ Sum.inr)) = (-(v ⬝ᵥ J (Fin g) ℤ *ᵥ w) : ℤ) := by
+  rw [w684247, J, fromBlocks_mulVec]
+  simp [dotProduct, neg_mulVec, sub_eq_neg_add]
+
+open w242173.K in
+theorem w877295 {M : ℕ} {L : Type} [Field L] [NumberField L] (z : w644027 g M L) (M₀ : M ≠ 0)
+    (hM : w586307 g ∣ M) {Ω' : Matrix (Fin g) (Fin g) ℂ} (h : w242173.K.w421579 Ω') {c : ℂ}
+    (k : w071700 M z.Ω = c • w071700 M Ω') : ∃ (T : Matrix (Fin g) (Fin g) ℂ) (U : Matrix _ _ ℤ),
+      T * w382696 z.Ω = w382696 Ω' * U.map ((↑) : ℤ → ℂ) ∧ Uᵀ * J (Fin g) ℤ * U = J (Fin g) ℤ := by
+  obtain ⟨T, hT, w573381⟩ := w990149 z M₀ hM h k
+  obtain ⟨P, hP⟩ := z.w499241.w867373
+  obtain ⟨P', hP'⟩ := h.w867373
+  let S : V (Fin g) →L[ℝ] V (Fin g) := P'.symm.toContinuousLinearMap ∘L
+    (T.toContinuousLinearEquiv.toContinuousLinearMap.restrictScalars ℝ) ∘L P.toContinuousLinearMap
+  have hS : ∀ a, w443008 Ω' (S a) = T (w443008 z.Ω a) := fun a => by
+    rw [← hP, ← hP']
+    exact P'.apply_symm_apply _
+  have image : ∀ v : Fin g ⊕ Fin g → ℤ, ∃ u : Fin g ⊕ Fin g → ℤ,
+      S (w502884 (v ∘ Sum.inl, v ∘ Sum.inr)) = w502884 (u ∘ Sum.inl, u ∘ Sum.inr) := fun v => by
+    obtain ⟨u, hu⟩ := (hT (w382696 z.Ω *ᵥ fun i => (v i : ℂ))).2 ⟨v, rfl⟩
+    refine ⟨u, P'.injective ?_⟩
+    rw [hP', hS, ← w104718, ← w104718]
+    exact hu.symm
+  have form := w375070 z.w499241 h S (fun l => (image (Sum.elim l.1 l.2)).elim fun u hu => ⟨_, hu⟩) fun a => by
+    obtain ⟨c, hc⟩ := w573381 (w443008 z.Ω a)
+    rw [z.w499241.w176660, h.w176660, hS, hc, smul_smul]
+    exact ⟨_, by rw [smul_smul, div_mul_cancel₀ _ (w384488 _)]⟩
+  choose u hu using fun k => image (Pi.single k 1)
+  refine ⟨LinearMap.toMatrix' T.toLinearMap, of fun i k => u k i, ?_, ?_⟩
+  · ext i k
+    have e := hS (w502884 (Pi.single k 1 ∘ Sum.inl, Pi.single k 1 ∘ Sum.inr))
+    rw [hu, ← w104718, ← w104718, ← LinearEquiv.coe_coe, ← LinearMap.toMatrix'_mulVec,
+      mulVec_mulVec] at e
+    simpa [mulVec, dotProduct, Pi.single_apply, mul_apply] using (congrFun e i).symm
+  · ext k k'
+    have e := form (Pi.single k 1 ∘ Sum.inl, Pi.single k 1 ∘ Sum.inr) (Pi.single k' 1 ∘ Sum.inl, Pi.single k' 1 ∘ Sum.inr)
+    rw [hu, hu, w477266, w477266, Int.cast_inj, neg_inj, mulVec_single_one,
+      single_one_dotProduct] at e
+    rw [Matrix.mul_assoc]
+    exact e
+
+end w595962

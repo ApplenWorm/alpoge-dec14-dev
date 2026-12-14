@@ -1,0 +1,17 @@
+module
+public import P.M46431
+
+@[expose] public section
+
+namespace w439130.w611278
+
+open w960567
+
+theorem w973304 : w244711 := by
+  intro hdesc g M hM h τ hτ I b hb hW
+  obtain ⟨A, B, d, e, hA, hB, w759487, z, w670538, w937041⟩ := h τ hτ I b hb hW
+  obtain ⟨A', B', w882300, w553085, hA', hB', w303391, w603388⟩ :=
+    hdesc g M hM τ hτ I b A B d e hA hB w759487 z w670538 w937041
+  exact ⟨A', B', d, e, w882300, w553085, hA', hB', w303391, z, w603388, w937041⟩
+
+end w439130.w611278

@@ -1,0 +1,56 @@
+import P.M06212
+import P.M61844
+import P.M62950
+import P.M70184
+import P.M22239
+import P.M88481
+import P.M35253
+import P.M11301
+import P.M59726
+import P.M47395
+import P.M05410
+import P.M87030
+import P.M49176
+import P.M33396
+import P.M63301
+import P.M20118
+import P.M03163
+import P.M37057
+import P.M36879
+import P.M79737
+import P.M31335
+
+namespace w439130.w893729
+
+open v010040 w771794
+
+theorem w386139 : v775441 :=
+  ⟨v037641.w549785, v084879.done, Inter.done, w657597.done, v024315.done, Val.w727006, Loc.done⟩
+
+theorem w607585 : w622921 :=
+  ⟨w160900, w315070, fun c p v m => w736198 c p v v.w053241 m.pole, v537254, v425721.w727006, v234420.w727006, v999155.done, w271195⟩
+
+theorem w964674 : w527474 ∧ w324180 ∧ w904736 :=
+  ⟨Inter.done w537204 (v084879.done w537204), w657597.done w537204 v037641.w549785⟩
+
+theorem w516783 (s : w440473.w420940) : w101886 := w386139.w024736 w537204 s
+
+theorem w342741 (s : w440473.w420940) (d : w723644) : w887588 ∧ w994404 :=
+  v113546 w386139 w607585 w537204 (w902588.v262029.done w902588.v208223).2.2.1
+    (w034418.v610620.done w537204.w246212 w537204.w482450 w537204.w128978) s d
+
+theorem v480369 (k : Scheme.w123865) (w : w285463.w125935) : w303889.w486896 :=
+  have v := w386139.w727006 w537204
+  have c := w607585.w690260 w537204.w482450 w160900 v (w315070 w160900)
+  have p := Scheme.v975481 k w537204.w482450
+  ⟨w537204.w482450, v, Val.w319018 Val.w692781, w160900, c, w481288 w537204.w482450 c.eq, w527873 w537204.w482450 w160900, k, w,
+    p.w897379, p.w581213, p.w196243, p.w739400, p.w647993, p.w799321, p.w983050, p.w790223, p.w719260, p.w961102,
+    p.w866907, p.w629437⟩
+
+theorem w660282 (k : Scheme.w123865) (w : w285463.w125935) : w697256 := (w303889.done (v480369 k w)).1
+
+theorem w846923 (k : Scheme.w123865) (w : w285463.w125935) (p : ∀ g, 2 ≤ g → w285463.w544339 g)
+    (s : w440473.w420940) (d : w723644) : w714041 ∧ w078805 :=
+  ⟨Scheme.done k w537204.w482450 p (w342741 s d).1, (w303889.done (v480369 k w)).2 p (w342741 s d).2⟩
+
+end w439130.w893729

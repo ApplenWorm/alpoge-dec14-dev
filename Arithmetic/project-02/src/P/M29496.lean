@@ -1,0 +1,32 @@
+import P.M99517
+import P.M26949
+import P.M07511
+import P.M17938
+import P.M97950
+import P.M46638
+import P.M49466
+import P.M46904
+import P.M01781
+import P.M86651
+import P.M73580
+import P.M50896
+import P.M92249
+import P.M94242
+import P.M16292
+import P.M43215
+import P.M67265
+import P.M93308
+import P.M54074
+
+noncomputable section
+namespace w439130.w906888.w565755
+open w439130.w906888
+
+theorem w975316 : w990803 :=
+  w662287 w373451 w299048 w607613 w411098 w258775 w513083 w359515
+    w307039 w001472 w185140 w500112 w028551 w672614 w431870 w247865 w152409
+    w642598 w130746
+
+theorem w501920 : w850268 := w870486 w975316
+
+end w439130.w906888.w565755

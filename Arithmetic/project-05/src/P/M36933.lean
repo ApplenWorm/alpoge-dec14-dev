@@ -1,0 +1,55 @@
+import P.M92087
+import P.M59362
+import P.M94181
+import P.M47828
+import P.M09363
+import P.M54799
+import P.M40402
+import P.M49542
+import P.M72790
+import P.M76159
+import P.M56221
+import P.M13262
+import P.M98729
+import P.M46084
+import P.M40082
+import P.M99060
+import P.M20155
+import P.M98780
+import P.M31601
+import P.M11986
+import P.M33793
+import P.M50308
+import P.M52868
+import P.M78236
+import P.M41032
+import P.M67662
+import P.M21119
+import P.M09392
+import P.M35996
+import P.M29224
+import P.M09560
+import P.M64258
+
+namespace w439130.V.w052580
+
+theorem w420099 (hW : w056610.v689195) :
+    w394550 ∧ ∀ h, w393565 h :=
+  w837052 w545722 w946975 w678168
+    (w131169 (w322797 w640357)
+      w135073)
+    (w902372 (w422857 w545722))
+    w038418 w424604 w198238 w456135
+    w741957 w735244 w439130.V.w850248.w130639 w054796
+    w563051 w665327
+    (w572269 w404966 w058681
+      w106373 w214104 w154254
+      w230912)
+    w214104 w439130.V.w618655.w174552 w439130.V.w618655.w109543
+    w439130.v262029.w374723.w410618.w701540 w439130.V.w618655.Field.w686574 hW
+
+theorem w974332 (hW : w056610.v689195) : w610358 :=
+  have h := w420099 hW
+  w701184 _ (h.2 h.1).2.2
+
+end w439130.V.w052580

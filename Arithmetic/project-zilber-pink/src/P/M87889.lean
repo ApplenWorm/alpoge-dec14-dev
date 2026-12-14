@@ -1,0 +1,19 @@
+import P.M53014
+import P.M02446
+import P.M90787
+import P.M08530
+import P.M60386
+import P.M42128
+import P.M36871
+import P.M97731
+import P.M74197
+import P.M34387
+
+namespace w439130.v819083
+open v262029.v819083.w964330
+
+theorem w367144 : w964330 :=
+  w333848 w860281 w689544 w699925 (w036127 w860281) w243311
+    (w771825 w243311) w324827 w025850 w469323
+
+end w439130.v819083

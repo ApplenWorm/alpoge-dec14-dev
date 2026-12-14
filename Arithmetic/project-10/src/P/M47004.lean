@@ -1,0 +1,33 @@
+import P.M80533
+import P.M58664
+import P.M06835
+import P.M57735
+import P.M67847
+import P.M13117
+import P.M22244
+import P.M09154
+import P.M54064
+import P.M21659
+import P.M61166
+import P.M11490
+import P.M66485
+import P.M12751
+import P.M42666
+import P.M27662
+import P.M70476
+import P.M63021
+
+namespace w439130
+open w564828
+
+theorem w564828.w776608 (j : ℕ) (hj : 2 ≤ j) : w252312 j (w710886 w761092 j) :=
+  w014220 w950292 v929803 (w473868 w286904.w199459 w846084.elim)
+    (w378110 w814634 (w970533 w533247)
+      (w483675 w439643 (w441499 w439643 (w591879 w121350 w026491))))
+    _ w586686 j hj
+
+theorem w621104 : w351061.w252386 := (w997331 w776608 w336478 w430051 w293536).1
+
+theorem w212138 : w351061.w540338 := (w997331 w776608 w336478 w430051 w293536).2
+
+end w439130

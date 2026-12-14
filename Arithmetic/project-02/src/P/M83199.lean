@@ -1,0 +1,97 @@
+import P.M83667
+
+namespace w439130.w705092.w151119
+open w541206.v476208
+
+def w099134 : Prop := w364882 → w946769 → v647082
+
+def w328407 : Prop := w514921 → w803156
+
+def w454484 : Prop := w514921 → w984841
+
+def w427576 : Prop := w514921 → w868406
+
+def w137102 : Prop := w364882 → w271827
+
+def w587632 : Prop := w364882 → w271827 → w643926
+
+def w047501 : Prop := v174840 → w226772
+
+def w846506 : Prop := w226772 → v612951
+
+def w297157 : Prop := w364882 → v983226
+
+def w616477 : Prop := w226772 → v983226 → v100749
+
+def w160457 : Prop := v174840 → v100749 → w845435
+
+def w022870 : Prop := v174840 → w226772 → v983226 → w845435 → w051943
+
+def w886779 : Prop := v174840 → w002023
+
+def w408752 : Prop := v174840 → w002023 → w947985
+
+def w096046 : Prop := v174840 → w947985 → w207489
+
+def w040815 : Prop := v174840 → w226772 → v612951 → w845435 → w051943 → w002023 → w947985 →
+    v296206
+
+def w269008 : Prop := v746865.w958632 → v746865.w920195 → v647082 → w803156 → w984841 →
+    w868406 → w643926 → v296206 → w070236
+
+def w434137 : Prop := w070236 → w798481
+
+structure w836271 : Prop where
+  w597897 : w364882
+  w889138 : w946769
+  discriminant : w099134
+  w982799 : w514921
+  w613581 : w328407
+  nodal : w454484
+  w244007 : w427576
+  w787435 : w137102
+  w522661 : w587632
+  w134777 : w047501
+  position : w846506
+  kernel : w297157
+  cech : w616477
+  w003732 : w160457
+  w105413 : w022870
+  w183245 : w886779
+  w150752 : w408752
+  w143598 : w096046
+  pointed : w040815
+  w711089 : w269008
+  w067306 : w434137
+
+theorem w836271.top (s : w836271)
+    (w446511 : v746865.w958632)
+    (w543545 : v746865.w920195)
+    (cells : v174840) : w798481 ∧ w207489 := by
+  have w597897 : w364882 := s.w597897
+  have w889138 : w946769 := s.w889138
+  have discriminant : v647082 := s.discriminant w597897 w889138
+  have w982799 : w514921 := s.w982799
+  have w613581 : w803156 := s.w613581 w982799
+  have nodal : w984841 := s.nodal w982799
+  have w244007 : w868406 := s.w244007 w982799
+  have w787435 : w271827 := s.w787435 w597897
+  have w522661 : w643926 := s.w522661 w597897 w787435
+  have w134777 : w226772 := s.w134777 cells
+  have position : v612951 := s.position w134777
+  have kernel : v983226 := s.kernel w597897
+  have cech : v100749 := s.cech w134777 kernel
+  have w003732 : w845435 := s.w003732 cells cech
+  have w105413 : w051943 := s.w105413
+    cells w134777 kernel w003732
+  have w183245 : w002023 := s.w183245 cells
+  have w150752 : w947985 := s.w150752 cells w183245
+  have w143598 : w207489 := s.w143598 cells w150752
+  have pointed : v296206 := s.pointed
+    cells w134777 position w003732 w105413 w183245 w150752
+  have w711089 : w070236 := s.w711089
+    w446511 w543545 discriminant w613581 nodal w244007 w522661 pointed
+  have w067306 : w798481 := s.w067306 w711089
+  exact ⟨w067306, w143598⟩
+
+end w439130.w705092.w151119

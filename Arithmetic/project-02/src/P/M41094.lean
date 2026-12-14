@@ -1,0 +1,14 @@
+import P.M89399
+import P.M38126
+import P.M35828
+import P.M09580
+import P.M61551
+
+namespace w439130.w705092.Field.w084354
+open w541206.v476208 (v205952)
+
+theorem w199792 : v209832 := w652370.top v205952 Field.w652370.closure (Field.w652370.w160900 Field.w652370.closure)
+
+theorem v037707 : w998960 := w150130 v205952 (w541206.w911996.w652370.w290733 v205952) w199792
+
+end w439130.w705092.Field.w084354

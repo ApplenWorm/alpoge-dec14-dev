@@ -1,0 +1,30 @@
+import P.M92614
+import P.M19021
+import P.M61708
+import P.M82711
+import P.M58059
+import P.M36841
+import P.M84212
+import P.M81225
+import P.M16499
+import P.M40196
+import P.M19781
+import P.M60923
+import P.M59603
+import P.M95033
+import P.M16116
+import P.M48659
+import P.M61172
+import P.M00653
+import P.M73319
+import P.M48810
+import P.M20572
+
+namespace w439130.w902588.Height
+
+theorem done : w325526 → w900823 → w792033 → w738162 → w277282 → w014104 → w975497 → v204334 :=
+  v524025 v581810.w265818 v581810.w288643 v581810.w393820 v581810.w084581 w939343 w888946 w812460 w418592
+    w640444 w706307 w029028 w653428 w199488 w852426 w905964 w221744 w041241 w322148 w079799
+    w709253
+
+end w439130.w902588.Height

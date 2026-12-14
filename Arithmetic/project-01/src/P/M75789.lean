@@ -1,0 +1,16 @@
+import P.M64480
+import P.M28162
+import P.M95160
+import P.M25148
+import P.M14549
+
+set_option autoImplicit false
+namespace w299695.C
+open w211692.B
+
+theorem w925138 : w260169 := w580911.w085436 w525273.w876270 w525273.w186777 w525273.w188961
+  w525273.w284913 w525273.w761525 w525273.w528780 w798878.w887240
+
+theorem w408038 : w346314 := w062348 w925138
+
+end w299695.C

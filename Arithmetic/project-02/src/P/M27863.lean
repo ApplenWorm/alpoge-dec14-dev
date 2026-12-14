@@ -1,0 +1,17 @@
+import P.M77212
+import P.M09800
+import P.M81434
+import P.M06091
+import P.M62842
+import P.M82407
+import P.M72289
+import P.M78719
+import P.M24765
+import P.M41696
+
+namespace w439130.w902588.v819083
+
+theorem done : w032377 → v475981 → w434236 ∧ w881516 ∧ w088366 ∧ w277112 :=
+  v524025 w452464 w166267 w475867 w596710 w458075 w916039 w260535 w395213 w419974
+
+end w439130.w902588.v819083

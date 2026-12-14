@@ -1,0 +1,40 @@
+import P.M74246
+import P.M77512
+import P.M03349
+import P.M46179
+import P.M11885
+import P.M03897
+import P.M27578
+import P.M42999
+import P.M57821
+import P.M08194
+import P.M81235
+import P.M85996
+import P.M63969
+import P.M81095
+import P.M75054
+import P.M92978
+import P.M88900
+import P.M42227
+import P.M46796
+import P.M85664
+import P.M93410
+
+namespace w439130.E.w816080
+
+theorem w763812 : w682959 where
+  var := w730737
+  w454235 := w235846
+  rep := v208099.w517325
+  w740541 := v208099.w740541
+  fib := v902892.w169684
+  w587498 := v902892.w587498
+  steps :=
+    let ⟨e1, e2, w674330, w247127, mk, w822040, w066881, r1, r2, _, w433116⟩ := w175802.w981460
+    ⟨e1, e2, w674330, w247127, mk, w822040, w066881, r1, r2, w433116⟩
+  w946033 := v234420.w636998 w730737 w235846 v208099.w517325
+  exact := v307400.w727006
+  w395860 := w541061.w727035.w985863 w541061.w750376 w541061.w038118 w541061.w013403 w541061.w831984
+      w541061.w727035.w826203
+
+end w439130.E.w816080

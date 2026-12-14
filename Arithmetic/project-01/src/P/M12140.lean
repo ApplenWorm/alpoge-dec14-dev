@@ -1,0 +1,8 @@
+import P.M23379
+import P.M91539
+
+namespace w439130.w733592
+
+theorem w883855 : v249888 := V.v665907.w113920 V.w850248.w130639 V.w850248.v985864 Set.univ V.v388986
+
+end w439130.w733592

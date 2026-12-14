@@ -1,0 +1,150 @@
+import P.M69039
+import P.M60323
+import P.M83853
+import P.M58981
+import P.M86424
+import P.M53797
+import P.M14465
+import P.M31897
+import P.M74209
+import P.M73711
+import P.M94549
+import P.M29435
+import P.M34067
+import P.M52009
+import P.M39744
+import P.M48133
+import P.M47885
+import P.M08067
+import P.M90696
+import P.M32939
+import P.M05034
+import P.M48942
+import P.M96819
+import P.M07902
+import P.M75937
+import P.M65910
+import P.M05680
+import P.M76897
+import P.M88930
+import P.M19559
+import P.M11205
+import P.M97203
+import P.M20595
+import P.M96518
+import P.M77266
+import P.M14224
+import P.M87329
+import P.M44196
+import P.M21621
+import P.M07651
+import P.M66952
+import P.M77705
+import P.M74348
+import P.M99273
+import P.M52410
+import P.M28631
+import P.M95000
+import P.M01800
+import P.M10843
+import P.M17426
+import P.M11662
+import P.M32536
+import P.M58441
+import P.M53685
+import P.M63526
+import P.M69158
+import P.M12258
+import P.M12083
+import P.M24728
+import P.M58461
+import P.M02196
+import P.M67181
+import P.M24237
+import P.M30510
+import P.M05577
+import P.M21823
+import P.M23359
+
+namespace w341306
+
+theorem w599342 : w682810 where
+  w561891 := w300859
+  w137592 := w405305
+  w325157 := w663444
+  w643805 := w425975
+  w050415 := w768881
+  w716046 := w096806
+  lift := w452618
+  w721410 := w296490
+  w043218 := w472399
+  base := w169941
+  desc := w844681
+  w251215 := w562742
+  flow := w918808
+  w441889 := w501500
+  positive := w724069
+  w497327 := w375507
+  w683155 := w176809
+  w142233 := w832948
+  w341941 := w844368
+  w297113 := w945627
+  core := w318231
+  w411709 := w931904
+  w407266 := w225786
+  w024736 := w587827
+  w946033 := w210071
+  w927024 := w340862
+  w988942 := w680390
+  w707298 := w955445
+  w809924 := w450828
+  w108072 := w150683
+  w281695 := w687561
+  w037216 := w337675
+  w711722 := w930927
+  w583330 := w532657
+  reduced := w111831
+  traceDual := w632971
+  w725276 := w422564
+  dualBasis := w535328
+  w691511 := w533254
+  w984312 := w380727
+  glue := w433318
+  w171289 := w932419
+  w729032 := w519547
+  w113259 := w894848
+  w985246 := w301226
+  finiteness := w273209
+  w408426 := w389833
+  w483826 := w158227
+
+theorem w252478 : w916778 where
+  w296396 := w417005
+  w225722 := w998169
+  w300911 := w946669
+
+theorem w133567 : w182820 where
+  w952221 := w542536
+  w316949 := w739869
+  w714957 := w046935
+  reg := w304814
+  w467865 := w690372
+  w050123 := w556089
+  w130779 := w594454
+  w885508 := w143623
+  w129731 := w880521
+  below := w222725
+  w671104 := w639202
+  w279075 := w839658
+  w170296 := w596812
+  w297848 := w062713
+
+theorem finiteness : v949511 := (w847207 v080706 w599342 w252478 w133567).1
+theorem w113259 : w441542 := (w847207 v080706 w599342 w252478 w133567).2.1
+theorem w985246 : w476367 := (w847207 v080706 w599342 w252478 w133567).2.2.1
+theorem w408426 : v690086.w321121 := (w847207 v080706 w599342 w252478 w133567).2.2.2.1
+theorem w483826 : v690086.w523715 := (w847207 v080706 w599342 w252478 w133567).2.2.2.2.1
+theorem w300911 : v690086.w449748 := (w847207 v080706 w599342 w252478 w133567).2.2.2.2.2.1
+theorem w170296 : v690086.w740875 := (w847207 v080706 w599342 w252478 w133567).2.2.2.2.2.2
+
+end w341306

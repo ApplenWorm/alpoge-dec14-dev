@@ -1,0 +1,116 @@
+module
+public import P.M02944
+public import P.M22390
+public import P.M41961
+public import P.M99246
+public import P.M32989
+public import P.M16086
+public import P.M22475
+public import P.M45393
+public import P.M64686
+public import P.M81558
+public import P.M67576
+public import P.M53303
+public import P.M53781
+public import P.M83048
+public import P.M91026
+public import P.M01818
+public import P.M87551
+public import P.M41373
+public import P.M30380
+public import P.M83052
+public import P.M63260
+public import P.M07675
+public import P.M81947
+public import P.M95164
+public import P.M40783
+public import P.M04208
+public import P.M89022
+public import P.M70177
+public import P.M10701
+public import P.M70511
+public import P.M53822
+public import P.M32367
+public import P.M87201
+public import P.M22140
+public import P.M18849
+public import P.M98326
+public import P.M20918
+public import P.M98101
+public import P.M29873
+public import P.M08879
+public import P.M01170
+public import P.M56095
+public import P.M41385
+public import P.M45988
+public import P.M32211
+public import P.M22772
+public import P.M62816
+public import P.M29229
+public import P.M85500
+public import P.M97034
+public import P.M68029
+public import P.M35860
+
+@[expose] public section
+
+namespace w439130.v648205.w626428
+
+theorem w652370 : w836271 where
+  w063380 := w063380
+  w956456 := w956456
+  w972646 := w972646
+  w419272 := w419272
+  w351737 := w351737
+  w229679 := w229679
+  w474006 := w474006
+  w503792 := w503792
+  w073891 := w073891
+  w226569 := w226569
+  w942306 := w942306
+  w088000 := w088000
+  w923725 := w923725
+  w576438 := w576438
+  w402671 := w402671
+  w812503 := w812503
+  w576548 := w576548
+  w603045 := w603045
+  w865985 := w865985
+  w417308 := w417308
+  w490235 := w490235
+  w317822 := w317822
+  w649585 := w649585
+  w990157 := w990157
+  w536905 := w536905
+  transport := v412612
+  w131146 := w131146
+  w896313 := w896313
+  w529921 := w529921
+  w014413 := w014413
+  w039692 := w039692
+  w078709 := w078709
+  w742863 := w742863
+  w350380 := w350380
+  parameter := v500581
+  w836093 := w836093
+  w377090 := w377090
+  w919885 := w919885
+  w967193 := w967193
+  w239582 := w239582
+  w007950 := w007950
+  w848976 := w848976
+  w266775 := w266775
+  w041310 := w041310
+  w385827 := w385827
+  w502141 := w502141
+  w971852 := w971852
+  w945186 := w945186
+  w835326 := w835326
+  w143120 := w143120
+  w389934 := w389934
+  w458694 := w458694
+
+theorem w067306 (J : w141201) (K : w227225) : w374878 ∧ w678157 ∧ w237231 ∧ w508086 :=
+  w652370.w067306 J K
+
+end w439130.v648205.w626428

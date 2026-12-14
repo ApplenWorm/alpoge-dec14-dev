@@ -1,0 +1,163 @@
+module
+
+public import P.M22195
+import P.M96899
+import P.M78307
+
+@[expose] public section
+
+open Filter Topology Asymptotics MeasureTheory
+open scoped NNReal BigOperators
+
+noncomputable section
+
+namespace w357961.w075803
+open w903466 w919496
+
+namespace v232698
+variable {R : w913560} {S : v232698 R} {x x' z : S.X} {y y' : ℕ → S.A.M.F} {T T' T'' : S.w599178}
+variable {u : ℕ → ℕ} {g : ℝ}
+
+section Index
+variable {m : ℕ} {φ : ℝ} {U U' w070701 : S.A.M.Sub Unit}
+
+private theorem w939353 (m : ℕ) (φ r : ℝ) :
+    Real.log m * φ * r = ∑ ℓ ∈ v928440 m, Real.log ℓ * (φ * m.factorization ℓ * r) := by
+  have e := Finset.sum_subtype_of_mem (s := m.primeFactors) (fun p : ℕ => Real.log p * (φ * m.factorization p * r))
+    (p := Nat.Prime) fun p hp => Nat.prime_of_mem_primeFactors hp
+  refine Eq.trans ?_ e.symm
+  rw [Real.log_nat_eq_sum_factorization, Finsupp.sum, Finset.sum_mul, Finset.sum_mul]
+  exact Finset.sum_congr rfl fun p _ => by ring
+
+private theorem w959417 {s : Finset Nat.Primes} {f f' : Nat.Primes → ℝ} (h : ∀ ℓ, f ℓ ≤ f' ℓ) :
+    ∑ ℓ ∈ s, Real.log ℓ * f ℓ ≤ ∑ ℓ ∈ s, Real.log ℓ * f' ℓ :=
+  Finset.sum_le_sum fun ℓ _ => mul_le_mul_of_nonneg_left (h ℓ) (Real.log_natCast_nonneg _)
+
+private theorem w149522 (hφ : 0 ≤ φ) (ℓ : Nat.Primes) : 0 ≤ φ * m.factorization ℓ :=
+  mul_nonneg hφ (Nat.cast_nonneg _)
+
+theorem w114229 : 0 ≤ S.w862484 m φ U U' :=
+  Finset.sum_nonneg fun _ _ => mul_nonneg (Real.log_natCast_nonneg _) ENNReal.toReal_nonneg
+
+theorem w791010 (hφ : 0 ≤ φ) : S.w862484 m φ U U' ≤ Real.log m * φ * rel U U' := by
+  rw [w939353]
+  exact w959417 fun ℓ => w927660.w904228 ℓ (w149522 hφ ℓ) U U'
+
+theorem w695846 (hφ : 0 ≤ φ) : S.w862484 m φ U w070701 ≤ S.w862484 m φ U U' + S.w862484 m φ U' w070701 := by
+  simp only [w862484, ← Finset.sum_add_distrib, ← mul_add]
+  exact w959417 fun ℓ => w927660.w293169 ℓ (w149522 hφ ℓ) U U' w070701
+
+theorem w350468 (hφ : 0 ≤ φ) (h : S.A.v968609 U) (h' : S.A.v968609 U') : S.w862484 m φ (U ⊔ U') w070701 ≤
+    S.w862484 m φ U w070701 + S.w862484 m φ U' w070701 + ∑ ℓ ∈ v928440 m, Real.log ℓ * S.A.w640768 ℓ U U' := by
+  simp only [w862484, ← Finset.sum_add_distrib, ← mul_add]
+  exact w959417 fun ℓ => w927660.w102578 ℓ S.d (w149522 hφ ℓ) h h' w070701
+
+theorem w136057 (hφ : 0 ≤ φ) (h : S.A.v968609 U) (h' : S.A.v968609 U') : S.w862484 m φ w070701 (U ⊓ U') ≤
+    S.w862484 m φ w070701 U + S.w862484 m φ w070701 U' + ∑ ℓ ∈ v928440 m, Real.log ℓ * S.A.w640768 ℓ U U' := by
+  simp only [w862484, ← Finset.sum_add_distrib, ← mul_add]
+  exact w959417 fun ℓ => w927660.w003474 ℓ S.d (w149522 hφ ℓ) h h' w070701
+
+theorem w395296 (hφ : 0 ≤ φ) (h : S.A.v968609 U) (h' : S.A.v968609 U') :
+    Real.log m * φ * rel U U' - S.w862484 m φ U U' ≤ ∑ ℓ ∈ v928440 m, Real.log ℓ * S.A.w640768 ℓ U U' := by
+  rw [sub_le_iff_le_add', w939353]
+  simp only [w862484, ← Finset.sum_add_distrib, ← mul_add]
+  exact w959417 fun ℓ => w927660.w534037 ℓ S.d (w149522 hφ ℓ) h h'
+
+private theorem w843357 (ℓ : Nat.Primes) : 0 ≤ Real.log ℓ * S.A.w640768 ℓ U U' :=
+  mul_nonneg (Real.log_natCast_nonneg _) ENNReal.toReal_nonneg
+
+theorem w637449 (h : S.A.v968609 U) (h' : S.A.v968609 U') (s : Finset Nat.Primes) :
+    ∑ ℓ ∈ s, Real.log ℓ * S.A.w640768 ℓ U U' ≤ ∑' ℓ : Nat.Primes, Real.log ℓ * S.A.w640768 ℓ U U' :=
+  (w927660.w249673 S.d h h').sum_le_tsum s fun ℓ _ => w843357 ℓ
+
+private theorem w483195 (h : S.A.v968609 U) (h' : S.A.v968609 U') {ι : Type} [Fintype ι] {m : ι → ℕ} {φ : ι → ℝ}
+    (hφ : ∀ f, 0 ≤ φ f) (hm : Pairwise fun f f' => Nat.Coprime (m f) (m f')) :
+    ∑ f, (Real.log (m f) * φ f * rel U U' - S.w862484 (m f) (φ f) U U') ≤
+      ∑' ℓ : Nat.Primes, Real.log ℓ * S.A.w640768 ℓ U U' := by
+  classical
+  have w821279 : Set.PairwiseDisjoint (↑(Finset.univ : Finset ι)) fun f => v928440 (m f) := fun f _ f' _ ne =>
+    Finset.disjoint_left.2 fun ℓ hℓ w534591 => Finset.disjoint_left.1 (hm ne).disjoint_primeFactors
+      (Finset.mem_subtype.1 hℓ) (Finset.mem_subtype.1 w534591)
+  refine (Finset.sum_le_sum fun f _ => w395296 (hφ f) h h').trans ?_
+  rw [← Finset.sum_biUnion w821279]
+  exact w637449 h h' _
+
+end Index
+
+private theorem w627796 : ∀ᶠ i in (R.U : Filter ℕ), 0 < (S.lam i : ℝ) * R.J i :=
+  S.w681733.mono fun _ h => mul_pos (zero_lt_one.trans_le h.1) (zero_lt_one.trans_le h.2)
+
+private theorem w462213 (hg : 0 ≤ g) (i : ℕ) : 0 ≤ g * S.lam i := mul_nonneg hg (Nat.cast_nonneg _)
+
+private theorem w741775 {f f' : ℕ → ℝ} {a a' : ℝ}
+    (h : Tendsto (fun i => f i / (S.lam i * R.J i)) (R.U : Filter ℕ) (𝓝 a))
+    (h' : Tendsto (fun i => f' i / (S.lam i * R.J i)) (R.U : Filter ℕ) (𝓝 a'))
+    (le : ∀ᶠ i in (R.U : Filter ℕ), f i ≤ f' i) : a ≤ a' :=
+  le_of_tendsto_of_tendsto h h' <| by
+    filter_upwards [le, S.w627796] with i hi pos using div_le_div_of_nonneg_right hi pos.le
+
+private theorem w880375 (hu : (v921748.fin u).v364617 R) (g : ℝ) (T T' : S.w599178) :
+    Tendsto (fun i => Real.log (u i) * (g * S.lam i) * rel (T i) (T' i) / (S.lam i * R.J i)) (R.U : Filter ℕ)
+      (𝓝 ((v921748.fin u).depth R * g * rel (S.v500975 T) (S.v500975 T'))) := by
+  refine ((hu.w019688.mul_const g).mul (S.w664113.w670453 T T')).congr' ?_
+  filter_upwards [S.w681733] with i ⟨h₁, h₂⟩
+  simp only [v921748.u]
+  field_simp
+
+theorem w666804 (hu : (v921748.fin u).v364617 R) (hg : 0 ≤ g) (T T' : S.w599178) : Tendsto
+    (fun i => S.w862484 (u i) (g * S.lam i) (T i) (T' i) / (S.lam i * R.J i)) (R.U : Filter ℕ) (𝓝 (S.v725453 u g T T')) := by
+  refine w329950 R.U (C := (v921748.fin u).depth R * g * rel (S.v500975 T) (S.v500975 T') + 1) ?_
+  filter_upwards [(w880375 hu g T T').eventually_le_const (lt_add_one _), S.w627796] with i hi pos
+  rw [abs_of_nonneg (div_nonneg w114229 pos.le)]
+  exact (div_le_div_of_nonneg_right (w791010 (w462213 hg i)) pos.le).trans hi
+
+theorem w417895 (hu : (v921748.fin u).v364617 R) (hg : 0 ≤ g) (T T' : S.w599178) :
+    S.v725453 u g T T' ≤ (v921748.fin u).depth R * g * rel (S.v500975 T) (S.v500975 T') :=
+  w741775 (w666804 hu hg T T') (w880375 hu g T T') (.of_forall fun i => w791010 (w462213 hg i))
+
+theorem w770105 (hu : (v921748.fin u).v364617 R) (hg : 0 ≤ g) (T T' T'' : S.w599178) :
+    S.v725453 u g T T'' ≤ S.v725453 u g T T' + S.v725453 u g T' T'' :=
+  w741775 (w666804 hu hg T T'')
+    (((w666804 hu hg T T').add (w666804 hu hg T' T'')).congr fun _ => (add_div _ _ _).symm)
+    (.of_forall fun i => w695846 (w462213 hg i))
+
+theorem w698972 (hu : (v921748.fin u).v364617 R) (hg : 0 ≤ g) {V V' : S.w599178} (e : S.v500975 T = S.v500975 V) (e' : S.v500975 T' = S.v500975 V') :
+    S.v725453 u g T T' = S.v725453 u g V V' := by
+  have key : ∀ {T T' V V' : S.w599178}, S.v500975 T = S.v500975 V → S.v500975 T' = S.v500975 V' → S.v725453 u g T T' ≤ S.v725453 u g V V' :=
+    fun {T T' V V'} e e' => by
+      have h₁ := w417895 hu hg T V
+      have h₂ := w417895 hu hg V' T'
+      rw [w644840 e.le, mul_zero] at h₁
+      rw [w644840 e'.ge, mul_zero] at h₂
+      linarith [w770105 hu hg T V T', w770105 hu hg V V' T']
+  exact (key e e').antisymm (key e.symm e'.symm)
+
+theorem w193074.w180379 (h : S.w193074 T) (h' : S.w193074 T') (hu : (v921748.fin u).v364617 R) (hg : 0 ≤ g) (V : S.w599178) :
+    S.v725453 u g (T ⊔ T') V ≤ S.v725453 u g T V + S.v725453 u g T' V + S.v759745 T T' :=
+  w741775 (w666804 hu hg (T ⊔ T') V)
+    ((((w666804 hu hg T V).add (w666804 hu hg T' V)).add (h.w119779 h')).congr fun _ => by
+      rw [← add_div, ← add_div])
+    (.of_forall fun i => (w350468 (w462213 hg i) (h.word i) (h'.word i)).trans
+      (add_le_add le_rfl (w637449 (h.word i) (h'.word i) _)))
+
+theorem w193074.w475666 (h : S.w193074 T) (h' : S.w193074 T') (hu : (v921748.fin u).v364617 R) (hg : 0 ≤ g) (V : S.w599178) :
+    S.v725453 u g V (T ⊓ T') ≤ S.v725453 u g V T + S.v725453 u g V T' + S.v759745 T T' :=
+  w741775 (w666804 hu hg V (T ⊓ T'))
+    ((((w666804 hu hg V T).add (w666804 hu hg V T')).add (h.w119779 h')).congr fun _ => by
+      rw [← add_div, ← add_div])
+    (.of_forall fun i => (w136057 (w462213 hg i) (h.word i) (h'.word i)).trans
+      (add_le_add le_rfl (w637449 (h.word i) (h'.word i) _)))
+
+theorem w193074.w314708 (h : S.w193074 T) (h' : S.w193074 T') {ι : Type} [Fintype ι] {u : ι → ℕ → ℕ} {g : ι → ℝ}
+    (hu : ∀ f, (v921748.fin (u f)).v364617 R ∧ 0 ≤ g f) (hd : Pairwise fun f f' => (v921748.fin (u f)).w712102 R (.fin (u f'))) :
+    ∑ f, ((v921748.fin (u f)).depth R * g f * rel (S.v500975 T) (S.v500975 T') - S.v725453 (u f) (g f) T T') ≤ S.v759745 T T' := by
+  have coprime : ∀ᶠ i in (R.U : Filter ℕ), Pairwise fun f f' => Nat.Coprime (u f i) (u f' i) :=
+    eventually_all.2 fun f => eventually_all.2 fun f' => eventually_all.2 fun ne => hd ne
+  have lim := tendsto_finsetSum Finset.univ fun f _ =>
+    (w880375 (hu f).1 (g f) T T').sub (w666804 (hu f).1 (hu f).2 T T')
+  simp only [← sub_div, ← Finset.sum_div] at lim
+  exact w741775 lim (h.w119779 h') (coprime.mono fun i hi =>
+    w483195 (h.word i) (h'.word i) (fun f => w462213 (hu f).2 i) hi)
+
+end v232698
+end w357961.w075803

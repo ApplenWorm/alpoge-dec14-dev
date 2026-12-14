@@ -1,0 +1,33 @@
+import P.M68198
+import P.M35128
+import P.M68769
+
+set_option autoImplicit false
+noncomputable section
+namespace w810138
+open Matrix Complex MvPolynomial
+attribute [local instance] LieRing.ofAssociativeRing LieAlgebra.ofAssociativeAlgebra
+variable {g : ℕ}
+
+namespace w047994
+
+theorem w009192 : v972529 → w988198 := fun _ => w579237
+theorem w610235 : v972529 → w353010 → w035968 → v458626 := v130047
+theorem w076907 : w988198 → w145811 → v458626 → v739701 := v452230
+theorem w447917 : w223325 := w510272
+theorem w586922 : w556393 → w223325 → w534748 := fun _ => w915672
+theorem w524506 : v972529 → w997614 → w410663 → v011509 → w347176 → w988198 → w773193 → v739701 → F.w975152 → w790561 := w905775
+theorem w847978 : v972529 → w556393 → w129794 → w311857 → w814132 → v458626 → w171972 → w223325 → w534748 → w998768 := fun _ _ _ => w383179
+theorem w090889 : v972529 → w973823 → w814132 → w078834 → v011509 → w347176 → v824674 → w773193 → v739701 → w790561 → w998768 → F.w975152 → w930921 :=
+  fun a b c d e f _ => w550517 a b c d e f
+theorem w308634 : v972529 → w973823 → w814132 → w997614 → w410663 → v011509 → w773193 → v458626 → v739701 → w534748 → w790561 → w930921 → F.w975152 → w570065 :=
+  fun a b c d e _ => w548892 a b c d e
+theorem w657459 : v972529 → w973823 → w814132 → w997614 → w410663 → v458626 → w171972 → w534748 → w930921 → w182288 := w421463
+theorem w186588 : w556393 → w129794 → w035968 → v458626 → w223325 → w600746 := fun _ _ => w858088
+theorem w531499 : w089537 → v286093 → w129794 → w973823 → w814132 → w753698 → w406020 → w467448 → v458626 → w534748 → w570065 → w182288 → w600746 → w573373 := conj
+theorem all (o : w751253) : w751253 :=
+  { o with w009192 := w009192, w610235 := w610235, w076907 := w076907, w447917 := w447917, w586922 := w586922, w524506 := w524506, w847978 := w847978, w090889 := w090889,
+           w308634 := w308634, w657459 := w657459, w186588 := w186588, w531499 := w531499 }
+
+end w047994
+end w810138

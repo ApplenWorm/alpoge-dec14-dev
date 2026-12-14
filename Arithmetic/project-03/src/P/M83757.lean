@@ -1,0 +1,27 @@
+import P.M35531
+import P.M80970
+import P.M57411
+import P.M67647
+import P.M21405
+import P.M09696
+import P.M37946
+import P.M05060
+import P.M58091
+import P.M50418
+import P.M75735
+import P.M40448
+import P.M05198
+import P.M82742
+import P.M04267
+import P.M14841
+import P.M64894
+
+namespace w439130.A
+
+theorem w835963 : w439130.v896959.w292731 :=
+  w859761 w705033 w095574 w573113 w400349
+    (w848100 w095574 w584563 w171056 w590832 w400349 w025386
+      w670304)
+    w079199 v545052 w653542 w600610 w931194 w606303
+
+end w439130.A

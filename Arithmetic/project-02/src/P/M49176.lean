@@ -1,0 +1,15 @@
+import P.M93349
+import P.M77134
+import P.M77047
+import P.M05535
+import P.M82015
+import P.M19208
+import P.M36240
+import P.M30078
+
+namespace w439130.w893729.v010040
+
+theorem w315070 : w110534 → w922262 :=
+  w172269 w455887 w686231 w857605 w960553 w487480 w740586 w738357
+
+end w439130.w893729.v010040

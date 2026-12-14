@@ -1,0 +1,27 @@
+import P.M51477
+import P.M09733
+import P.M91567
+import P.M41903
+import P.M49012
+import P.M76590
+import P.M75486
+import P.M11141
+import P.M23389
+import P.M17395
+import P.M93215
+import P.M28502
+import P.M49336
+import P.M00411
+import P.M87979
+import P.M73941
+import P.M85273
+import P.M88644
+
+namespace w439130.v262029.w988133.v477383
+
+theorem w234184 : w439130.One.w055664 :=
+  w020501 ⟨w975100, w444820, v479796, w780225, w325973, w922357,
+    w071665, w617173, w520816, w477998, w346697, w182030, w376496, w152639, w358618,
+    w763029⟩ w439130.V.w618655.w951798
+
+end w439130.v262029.w988133.v477383

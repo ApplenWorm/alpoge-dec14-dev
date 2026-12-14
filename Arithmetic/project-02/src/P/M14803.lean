@@ -1,0 +1,51 @@
+import P.M66502
+import P.M54961
+import P.M28685
+import P.M17878
+import P.M48435
+import P.M88329
+import P.M10390
+import P.M65833
+import P.M78724
+import P.M34489
+import P.M01343
+import P.M74119
+import P.M38751
+import P.M13045
+import P.M67617
+import P.M31273
+import P.M88596
+import P.M58506
+import P.M75946
+import P.M58169
+import P.M06937
+import P.M70960
+import P.M47019
+import P.M73239
+import P.M53366
+import P.M18573
+import P.M13088
+import P.M07463
+import P.M61662
+import P.M55765
+import P.M57689
+import P.M26941
+
+namespace w439130.w777336
+open w439130.V
+
+theorem w652370 : w836271 :=
+  ⟨w957638, w544154, w590617, w662403, w666656, w172954,
+    w697949, w859628, w751125, w643472, w948672,
+    w325572, w060612, w383350, w220517, w902236,
+    w647340, w665747, w496187, w965107, w444343, w648121,
+    w561113, w654775, w576690, w930689, w299412,
+    w066373, w760079, w259453⟩
+
+theorem w824586 : w762330 := (w388078 v480369 w652370 w953301).1
+
+theorem w803835 : w579327 := (w388078 v480369 w652370 w953301).2.1
+
+theorem w982435 : w074428 := (w388078 v480369 w652370 w953301).2.2
+
+end w439130.w777336

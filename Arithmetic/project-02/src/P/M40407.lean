@@ -1,0 +1,24 @@
+import P.M23568
+import P.M58459
+import P.M44634
+import P.M24780
+import P.M23887
+import P.M09143
+import P.M74910
+import P.M18366
+import P.M09844
+
+namespace w439130.w705092
+open w772194
+
+theorem w519636 : w997902 where
+  w292380 := w124584
+  green := w165868
+  w357069 := w164870
+  w951385 := w829856 w124584
+  w314126 := w296798 (w829856 w124584)
+  basic := w087445
+  weak := w004995 w124584 w087445
+  w345583 := w480510 w164870 (w296798 (w829856 w124584))
+
+end w439130.w705092

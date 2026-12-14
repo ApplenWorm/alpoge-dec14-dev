@@ -1,0 +1,18 @@
+import P.M36729
+import P.M30260
+import P.M43601
+import P.M52717
+import P.M72879
+import P.M69195
+import P.M76520
+import P.M47511
+import P.M91880
+import P.M00190
+import P.M90589
+import P.M83568
+
+namespace w581521.w441269
+theorem w721340 (a : w810138.F.w410957) : w832092 := w406923 w581521.LT.A.move w581521.w441269.T.v513519 v836415 w645499 v034202 (S.w145038 v836415) (LT.A.v036057 a) (LT.A.v121055 a)
+  (S.w824893 (LT.A.w481399 a) (LT.A.v036057 a)) S.w045892 S.gen S.w317477
+theorem w692467 (a : w810138.F.w410957) : w926680.w356848 := v117186 (w721340 a)
+end w581521.w441269

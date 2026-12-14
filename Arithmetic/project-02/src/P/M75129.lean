@@ -1,0 +1,55 @@
+import P.M44096
+import P.M77025
+import P.M82213
+import P.M22868
+import P.M54355
+import P.M08581
+import P.M05152
+import P.M64906
+import P.M68052
+import P.M25262
+import P.M47535
+import P.M57283
+import P.M23897
+import P.M38679
+import P.M46163
+import P.M22205
+import P.M62503
+import P.M47672
+import P.M86727
+import P.M06752
+import P.M09022
+
+namespace w439130.w285463
+
+theorem w763659 : w737058 where
+  w412462 := w321270
+  w767722 := w383983
+  w724022 := w377668
+  w981347 := w306865
+  w923759 := w932699
+  w956433 := w126372
+  w747736 := w539472
+  w248268 := w421549
+  w794687 := w554717
+  w656685 := w233989
+  w030889 := w072640
+  w782229 := w488026
+  w084465 := w025514
+  w737089 := w563771
+  w280293 := w425698
+  w570462 := w036697
+  w181032 := w401690
+  w620069 := w177317
+  w320656 := w415987
+  w797442 := w320029
+
+theorem w629440 : w543883 := w763659.top (w030994.v480369 (w652370.before w605230))
+
+theorem w438470 : w312011 := w629440.w438470
+
+theorem w842758 : w125935 := w629440.w842758
+
+theorem w183937 : w405962 := w629440.w183937
+
+end w439130.w285463

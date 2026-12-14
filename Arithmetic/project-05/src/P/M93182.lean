@@ -1,0 +1,10 @@
+import P.M70548
+import P.M93867
+import P.M26400
+
+namespace w439130.v447140
+
+theorem w536633 : Computable E.w858269 :=
+  E.v798222.w475435.2 E.w497490.w780137 E.w933082 E.w497490.w956071 E.v798222.w475435.1
+
+end w439130.v447140

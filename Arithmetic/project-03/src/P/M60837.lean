@@ -1,0 +1,11 @@
+import P.M39488
+import P.M01980
+
+namespace w439130.E.v902892.w727035.w134188
+open w439130.E.v902892 w439130.E.v902892.w727035.w766312
+
+theorem w137961 : w250844 := fun _ _ _ => w074396
+
+theorem w987092 : w686730 := fun _ _ _ hoff => w328941 hoff
+
+end w439130.E.v902892.w727035.w134188

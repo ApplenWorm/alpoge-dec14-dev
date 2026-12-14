@@ -1,0 +1,36 @@
+import P.M52930
+import P.M89519
+import P.M26938
+import P.M34603
+import P.M26881
+import P.M55795
+import P.M77210
+import P.M24311
+import P.M13551
+import P.M06890
+import P.M02684
+import P.M54204
+import P.M33149
+import P.M82824
+import P.M99245
+import P.M04436
+import P.M85550
+import P.M87021
+import P.M16575
+import P.M10930
+import P.M15522
+import P.M55713
+import P.M96724
+import P.M00953
+import P.M76735
+import P.M14784
+import P.M52446
+
+namespace w439130.w893729.w303889
+
+theorem done : w486896 → w697256 ∧ ((∀ g, 2 ≤ g → w285463.w544339 g) → w994404 → w078805) :=
+  v524025 w592434 w276651 w090152 w567786 w607525 w235088 w205530 w432477 w393149 w476775 w462983 w618891
+    w132116 w082544 w762172 w246902 w072394 w524062 w294506 w593938 w021488 w916066 w728429
+    w246546 w366073 w820052
+
+end w439130.w893729.w303889

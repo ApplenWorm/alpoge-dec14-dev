@@ -1,0 +1,100 @@
+import P.M03875
+
+namespace w439130.w705092.v256363
+open Order
+
+def w836053 : Prop := v092584 → w014962
+
+def w157616 : Prop := w014962 → w108579
+
+def w866423 : Prop := v092584 → v782116 → w653837 → w014962 → w155833
+
+def w608494 : Prop := v092584 → v782116 → w627488 → w014962 → w155833 → w375672
+
+def w972133 : Prop := w627488 → w931446 → w014962 → w108579 → w375672 → w407257
+
+def w619768 : Prop := v092584 → v782116 → w014962 → w533583
+
+def w304553 : Prop := v092584 → v782116 → v635669 → w014962 → w533583 → v887503
+
+def w822912 : Prop := v635669 → w014962 → v887503 → w049929
+
+def w361265 : Prop := v092584 → v782116 → w014962 → w533583 → w808590
+
+def w053595 : Prop := v092584 → v782116 → w014962 → v887503 → w808590 → w031371
+
+def w399291 : Prop := w014962 → w108579 → v887503 → w518063
+
+def w831421 : Prop := v092584 → v782116 → w014962 → v887503 → w808590 → v050344
+
+def w663644 : Prop := w014962 → v887503 → w930164
+
+def w387255 : Prop := v092584 → v782116 → v635669 → w014962 → v887503 → w885487
+
+def w187602 : Prop := v635669 → w014962 → w049929 → w930164 → w885487 → v001272
+
+def w001541 : Prop := w435850 → v635669 → w014962 → w108579 → v887503 → w015003
+
+def w469333 : Prop := v092584 → w014962 → w108579 → w620994
+
+def w833141 : Prop := v635669 → w014962 → w108579 → v887503 → w930164 → w015003 → w620994 → w621758
+
+structure w836271 : Prop where
+  w631696 : w836053
+  w940264 : w157616
+  w514364 : w866423
+  w806804 : w608494
+  w813000 : w972133
+  least : w619768
+  chain : w304553
+  w499007 : w822912
+  w166049 : w361265
+  w560707 : w053595
+  w952498 : w399291
+  fix : w831421
+  w122438 : w663644
+  w231779 : w387255
+  twist : w187602
+  w590848 : w001541
+  w378114 : w469333
+  w969514 : w833141
+
+structure w958735 : Prop where
+  w649264 : w014962
+  carry : w108579
+  lift : w407257
+  w560707 : w031371
+  flat : w518063
+  fix : v050344
+  twist : v001272
+  group : w621758
+
+theorem w901318 (o : Order.w836271) (h : w836271) : w958735 := by
+  have normalForm := o.normalForm
+  have branch := o.branch normalForm
+  have w957958 := o.w957958 normalForm branch (o.w850812 normalForm branch)
+  have w348319 := o.w348319 normalForm branch
+  have w091234 := o.w091234
+  have w367329 := o.w367329
+  have w871658 := o.w871658 o.w932968
+  have w631696 : w014962 := h.w631696 normalForm
+  have w940264 : w108579 := h.w940264 w631696
+  have w514364 : w155833 := h.w514364 normalForm branch w348319 w631696
+  have w806804 : w375672 := h.w806804 normalForm branch w091234 w631696 w514364
+  have w813000 : w407257 := h.w813000 w091234 w367329 w631696 w940264 w806804
+  have least : w533583 := h.least normalForm branch w631696
+  have chain : v887503 := h.chain normalForm branch w957958 w631696 least
+  have w499007 : w049929 := h.w499007 w957958 w631696 chain
+  have w166049 : w808590 := h.w166049 normalForm branch w631696 least
+  have w560707 : w031371 := h.w560707 normalForm branch w631696 chain w166049
+  have w952498 : w518063 := h.w952498 w631696 w940264 chain
+  have fix : v050344 := h.fix normalForm branch w631696 chain w166049
+  have w122438 : w930164 := h.w122438 w631696 chain
+  have w231779 : w885487 := h.w231779 normalForm branch w957958 w631696 chain
+  have twist : v001272 := h.twist w957958 w631696 w499007 w122438 w231779
+  have w590848 : w015003 := h.w590848 w871658 w957958 w631696 w940264 chain
+  have w378114 : w620994 := h.w378114 normalForm w631696 w940264
+  have w969514 : w621758 := h.w969514 w957958 w631696 w940264 chain w122438 w590848 w378114
+  exact ⟨w631696, w940264, w813000, w560707, w952498, fix, twist, w969514⟩
+
+end w439130.w705092.v256363

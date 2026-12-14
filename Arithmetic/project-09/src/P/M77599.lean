@@ -1,0 +1,114 @@
+import P.M74246
+import P.M66878
+
+open scoped NNReal BigOperators
+noncomputable section
+namespace w439130.E.w816080
+open w357961 w357961.w075803 w903466 w439130.E.v208099 w439130.E.v307400
+open w439130.G (w036615 w536022)
+
+variable {A : v746865} {q : Nat.Primes}
+
+private theorem w536976 (m : ℕ) (y y' : A.M.F) :
+    dist ((A.pl q).v885041 ((m : ℝ≥0) • y)) ((A.pl q).v885041 ((m : ℝ≥0) • y')) ≤ m * dist y y' := by
+  refine ((A.pl q).w453492 _ _).1.trans ?_
+  rw [w560912.w500733, w560912.w500733, w903466.v039638, NNReal.coe_natCast]
+  exact mul_le_mul_of_nonneg_left (w560912.w473092 (A.pl q).w136977 y y') (Nat.cast_nonneg m)
+
+private theorem w713155 (g : w354531) (m : ℕ) (y : A.M.F) :
+    dist (g • (A.pl q).v885041 ((m : ℝ≥0) • y)) ((A.pl q).v885041 ((m : ℝ≥0) • y)) ≤ m * dist (g • y) y := by
+  have h : g • (A.pl q).v885041 ((m : ℝ≥0) • y) = (A.pl q).v885041 ((m : ℝ≥0) • (g • y)) :=
+    (v746865.w504797 (A := A) q g ((m : ℝ≥0) • y) y ((A.pl q).v885041 y)).1.symm.trans
+      (congrArg (A.pl q).v885041 (A.tow058570.w527087 g (m : ℝ≥0) y))
+  rw [h]
+  exact w536976 m (g • y) y
+
+theorem w907385 : w728719 := by
+  intro w763812 w850199 w514295 w806775 w693471 w400779 w345452 w572488
+  intro A d n ι _ _ K dep τ hK hS R q m hG
+  have w803123 := w850199 K dep τ hK hS
+  have w501723 := w514295 K dep τ hK hS
+  have hloc : ∀ α, Loc (R.Z α) := R.w024166.1
+  have w619423 : ∀ α, K.w922789 ≤ v115716 K dep α := fun α => (w803123.size α).2
+  have w887369 : w889322 K.S R.Z (10 * K.π) 0 :=
+    (w693471 K hK R.Z R.Z (v115716 K dep) 1 R.w024166 w619423 w803123.card.1).2.1
+  have hc : (1 : ℕ) + 1 ≤ K.Q ^ 59 := by
+    have h := hK.w695891 (i := 0) (j := 59) (by norm_num)
+    rw [pow_zero, mul_one] at h
+    linarith
+  have w219450 : 1 ≤ K.w485201 60 := hK.w829988 le_rfl
+  have hm : (0 : ℝ) ≤ m := Nat.cast_nonneg m
+  refine ⟨?_, ?_, ?_⟩
+  ·
+    have hL := w572488 K dep τ hK hS q R.Z ((A.pl q).v885041 ((m : ℝ≥0) • R.yp)) (((q : ℕ) : ℤ) ^ m)
+      (K.π / (K.Q : ℝ) ^ 20) (m * K.w485201 59) hloc (div_nonneg hK.w987722.1.le (hK.w654653 20).le)
+      (mul_nonneg hm (hK.w317451 59).le) hG.step
+    have hB := (w345452 R.Z ((A.pl q).v885041 ((m : ℝ≥0) • R.yp)) hloc).2.2.2 _ _ _ (R.v749107 q m) hL
+    have h5 := w400779 K hK R.Z (v604374 K dep τ) (w656684 K dep τ) R.y₀ R.yp (K.w485201 60) (K.w485201 60) 100 100 1 1
+      w887369 R.w595336 R.w377796.2 (by norm_num) (by norm_num) hc
+    have hdist : dist R.yp R.y₀ ≤ 7 / 10 * (K.Q : ℝ) ^ 2 * K.lam + (K.w485201 60 + K.w485201 60 + 1) := by
+      rw [dist_comm]
+      linarith [(abs_le.1 h5.1).2, w501723.w076362]
+    have hd : dist ((A.pl q).v885041 ((m : ℝ≥0) • R.yp)) (R.v749107 q m) ≤
+        m * (7 / 10 * (K.Q : ℝ) ^ 2 * K.lam + (K.w485201 60 + K.w485201 60 + 1)) :=
+      (w536976 m R.yp R.y₀).trans (mul_le_mul_of_nonneg_left hdist hm)
+    have e1 : (K.Q : ℝ) ^ 15 * (m * K.w485201 59) = m * K.w485201 44 := by
+      rw [mul_left_comm, hK.w576254 (a := 15) (i := 44) (j := 59) (by norm_num)]
+    have w376242 : 100 ≤ (K.Q : ℝ) ^ 2 := by
+      have h := hK.w189020 (i := 0) (j := 2) (by norm_num)
+      rwa [pow_zero, mul_one] at h
+    have hunit : K.w485201 44 + 2 * (7 / 10 * (K.Q : ℝ) ^ 2 * K.lam + (K.w485201 60 + K.w485201 60 + 1)) ≤
+        2 * (K.Q : ℝ) ^ 2 * K.lam := by
+      have w360717 : K.w485201 44 ≤ K.lam := (hK.w841343 (i := 0) (j := 44) (by norm_num)).trans_eq v479324.w306008.w962076
+      have w264636 : K.w485201 60 ≤ K.lam := (hK.w841343 (i := 0) (j := 60) (by norm_num)).trans_eq v479324.w306008.w962076
+      have hQl : 100 * K.lam ≤ (K.Q : ℝ) ^ 2 * K.lam := mul_le_mul_of_nonneg_right w376242 hK.w885716.le
+      linarith [hK.w582702]
+    have hp : (K.Q : ℝ) ^ 15 * (K.π / (K.Q : ℝ) ^ 20) ≤ K.π / 4 := by
+      rw [hK.w628091 K.π (a := 15) (i := 5) (j := 20) (by norm_num)]
+      have h := hK.w189020 (i := 0) (j := 5) (by norm_num)
+      rw [pow_zero, mul_one] at h
+      exact div_le_div_of_nonneg_left hK.w987722.1.le (by norm_num) (by linarith)
+    refine (w345452 R.Z (R.v749107 q m) hloc).2.1 _ _ _ _ _ hB hp ?_
+    rw [e1]
+    have w952903 := mul_le_mul_of_nonneg_left hunit hm
+    nlinarith [hd, w952903]
+  ·
+    intro g hoff
+    have w923137 : w931289 (R.Z ∘ Sum.inl) (v115716 K dep ∘ Sum.inl) 0 :=
+      w763812.var.1 R.Z (v115716 K dep) 0 R.w024166 ⟨Sum.inl, Sum.inl_injective⟩
+    have w343753 : w889322 K.S (R.Z ∘ Sum.inl) (10 * K.π) 0 :=
+      (w693471 K hK (R.Z ∘ Sum.inl) (R.Z ∘ Sum.inl) (v115716 K dep ∘ Sum.inl) 1 w923137
+        (fun α => w619423 (Sum.inl α)) w803123.card.2.1).2.1
+    have h1 := (w806775 K hK (w001217 K dep)).mv (R.Z ∘ Sum.inl) (w959806 K dep τ) R.y₀ (K.w485201 60) 100 1 g
+      (fun α => hloc (Sum.inl α)) R.w370594
+    have h2 := (w806775 K hK (w001217 K dep)).off _ _ _ _ _ 99 _ hoff h1
+    have h3 := w400779 K hK (R.Z ∘ Sum.inl) (w959806 K dep τ) (w959806 K dep τ) (g • R.y₀) R.y₀ (K.w485201 60) (K.w485201 60)
+      99 100 1 1 w343753 h2 R.w370594 (by norm_num) (by norm_num) hc
+    have hy : dist (g • R.y₀) R.y₀ ≤ 3 * K.w485201 60 := by
+      linarith [(abs_le.1 h3.1).2, h3.2.2.2.2]
+    exact (w713155 g m R.y₀).trans (mul_le_mul_of_nonneg_left hy hm)
+  ·
+    have h4 := w400779 K hK R.Z (v604374 K dep τ) (v604374 K dep τ) R.y₀ R.y₀ (K.w485201 60) (K.w485201 60) 100 100 1 1
+      w887369 R.w595336 R.w595336 (by norm_num) (by norm_num) hc
+    have hN : 0 ≤ w225675 R.y₀.w219048 := by
+      have h := dist_nonneg (x := (A.pl q).v885041 R.y₀) (y := v887503.o)
+      rwa [w877358.w128974] at h
+    have hgd : 0 ≤ w113447 K.S (v604374 K dep τ) 0 := Real.sqrt_nonneg _
+    have w463900 : 0 ≤ Real.log (q : ℕ) := Real.log_natCast_nonneg _
+    have hlu : m * Real.log (q : ℕ) ≤ K.L := by linarith [hG.hi, hK.w846178.1]
+    have w153027 : K.w485201 73 * K.J ≤ (K.Q : ℝ) ^ 8 * K.lam / 2 * K.J := by
+      refine mul_le_mul_of_nonneg_right ?_ hK.w705503.le
+      have h1 : K.w485201 73 ≤ K.lam := (hK.w841343 (i := 0) (j := 73) (by norm_num)).trans_eq v479324.w306008.w962076
+      have h2 := hK.w189020 (i := 0) (j := 8) (by norm_num)
+      rw [pow_zero, mul_one] at h2
+      nlinarith [hK.w885716]
+    unfold w108645 v162585.v749107
+    rw [w877358.w128974, w560912.w500733, w889675, NNReal.coe_natCast]
+    calc Real.log (q : ℕ) * (m * w225675 R.y₀.w219048) = (m * Real.log (q : ℕ)) * w225675 R.y₀.w219048 := by ring
+      _ ≤ K.L * w225675 R.y₀.w219048 := mul_le_mul_of_nonneg_right hlu hN
+      _ ≤ K.L * (w113447 K.S (v604374 K dep τ) 0 + K.w485201 60) :=
+          mul_le_mul_of_nonneg_left (by linarith [(abs_le.1 h4.2.2.1).2]) hK.w848826.le
+      _ = K.L * w113447 K.S (v604374 K dep τ) 0 + K.w485201 73 * K.J := by rw [mul_add, v479324.w306008.w905924]
+      _ ≤ (K.Q : ℝ) ^ 8 * K.lam * K.J := by linarith [w501723.all]
+
+end w439130.E.w816080

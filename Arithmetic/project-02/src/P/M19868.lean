@@ -1,0 +1,34 @@
+import P.M48078
+import P.M01366
+import P.M50844
+import P.M94525
+import P.M16710
+import P.M76511
+import P.M59726
+import P.M25736
+
+namespace w439130.w893729.w771794
+
+open w285463
+
+theorem v910601 : w723644 := w842760 v917244.v940478.2.1
+
+theorem w572015 (g : ℕ) (h : 2 ≤ g) : w544339 g := w276827.w572015 h
+
+theorem w593544 : Scheme.w123865 :=
+  have a := w030994.v480369 (w652370.before w605230)
+  have b := v861911.w049560 w763659 a w705092.v746865.w470330
+  have s := v861911.w652370
+  ⟨a.words', a.w150478, a.sections', a.w448699, a.w514812, a.w878208, b.w038380, b.w144733,
+    w763659.w724022 a b.w364208, b.powers, b.w290114, a.w572472, a.w238180, a.w380585,
+    a.w721304, a.w896615, s.w832831 b, s.w234963 b, s.w183144 b (s.w351375 b), s.w771515 b⟩
+
+theorem w688782 : w625153 ∧ v861911.w062785 ∧ v861911.v589840 ∧ v861911.w199437 ∧ v861911.v603435 :=
+  have a := w652370.before w605230
+  have b := v861911.w049560 w763659 (w030994.v480369 a) w705092.v746865.w470330
+  have s := v861911.w652370
+  ⟨a, s.w351375 b, s.w832831 b, s.w234963 b, s.w306708 b⟩
+
+theorem change : w125935 := w842758
+
+end w439130.w893729.w771794

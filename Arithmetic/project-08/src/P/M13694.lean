@@ -1,0 +1,63 @@
+import P.M90720
+import P.M70987
+import P.M81621
+import P.M27974
+import P.M74347
+import P.M24320
+import P.M12815
+import P.M16053
+import P.M44113
+import P.M80898
+import P.M95149
+import P.M44209
+import P.M16500
+import P.M48797
+import P.M58906
+import P.M59526
+import P.M60124
+import P.M01702
+import P.M71029
+import P.M91285
+import P.M60934
+import P.M80181
+import P.M21299
+import P.M83228
+import P.M61923
+import P.M21094
+import P.M26271
+import P.M05855
+import P.M75422
+import P.M15068
+import P.M09445
+
+namespace w387988.w875162
+
+open w351061
+
+theorem w526205 (hU : w778656) (w467323 : w113605) (w703352 : w293809)
+    (hSP : w023566) (w039027 : w912795) (hD : w634010) :
+    w482588 := by
+  have w147088 : w925277 := w806611
+  have w654193 : w414399 := w099960
+  have w622488 : w818110 := w400609 hU w467323 hSP w147088 w654193
+  have hDL : w252001 :=
+    w947916.w343347 w947916.w154080
+      w947916.w053721
+      w947916.w372102
+      w947916.w405322
+      w947916.w648168
+      w947916.w583359
+      w947916.w061386
+      w947916.w918630
+      w947916.w618285
+      w947916.w951715
+      w467323 hSP w654193 w912209 w622488
+  have hAF : w970739 :=
+    w064398 w542824 w740947 (w366193 w147088) w287028
+  have hLE : w597444 :=
+    w616487 w147088 hSP hDL (w072384 w654193 hDL)
+      (w442317 w973520 w147088) (w850408 w611796 hDL) hAF w490282
+  exact w786391 (w804097 hU w467323 w703352 (w888405 w039027 hD)) hLE
+    w574628
+
+end w387988.w875162

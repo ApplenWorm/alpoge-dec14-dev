@@ -1,0 +1,23 @@
+import P.M10077
+import P.M59490
+import P.M88227
+import P.M49024
+import P.M28107
+import P.M24622
+import P.M32013
+
+namespace w439130.Flat
+open w439130.w906888 w439130.w906888.w682013
+
+theorem w358026 (ring : w343613) (w023846 : w225708) (frame : w701390) : w482458 :=
+  w022723 ring w023846 frame
+    (w037581 w696612 w369410 w594843 w168196) w639775
+    v992012.w537204 v992012.w652370
+
+theorem w635459 (w166170 : w482458) (h : w076058) (s : v033979.w836271) :
+    w780692 v033979.w192304 (w906888.v033979.w397788 2) ∧ w377971 :=
+  have named := v033979.w911771 h s w796002 w913053 w021529 (B := w315540 2) (by decide)
+    fun a ha => w166170 2 a two_pos ha
+  ⟨named, v033979.w085681 named⟩
+
+end w439130.Flat

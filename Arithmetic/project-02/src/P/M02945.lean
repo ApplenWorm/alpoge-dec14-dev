@@ -1,0 +1,18 @@
+import P.M52516
+import P.M97472
+import P.M39715
+import P.M94582
+import P.M97231
+import P.M34088
+
+namespace w439130.w705092.w494574.v074912
+
+theorem w652370 : w836271 where
+  w345416 := w206695
+  w688126 := w173728
+  w481695 := w344067
+  w641148 := w023916
+  constant := w348630
+  w117784 := w896159
+
+end w439130.w705092.w494574.v074912

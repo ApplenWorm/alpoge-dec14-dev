@@ -1,0 +1,8 @@
+import P.M20782
+import P.M40416
+
+namespace w675311
+
+theorem w176809 : w566127 → w341306.w805434 → w587113 → w984768 → w896426 := fun k => w939296.v044035 k.w547636 k.w553143
+
+end w675311

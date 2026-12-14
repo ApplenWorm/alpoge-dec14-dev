@@ -1,0 +1,11 @@
+import P.M83288
+import P.M49842
+import P.M03612
+
+namespace w439130.w611278
+
+theorem w274402 (hC : w439130.w966260.Core.w166550) : w566884 :=
+  w606813 w281158 w718043
+    (w540070 hC w616957) w791345
+
+end w439130.w611278

@@ -1,0 +1,51 @@
+import P.M05927
+import P.M54961
+import P.M73874
+import P.M76803
+import P.M91554
+import P.M17274
+import P.M89532
+import P.M85030
+
+namespace w439130.w335420
+open w351061 w439130.V w439130.V.w052580 w439130.V.w121505 w439130.v875870 w439130.v875870.w604267 w439130.w777336
+
+structure w836271 : Prop where
+  frames : w777336.w836271
+  w641545 : w714136
+  w188755 : w003885
+  w861217 : w966685
+  w485136 : w670162
+  w958489 : w380228
+  w917016 : w692673
+
+theorem w635294 (p : w836271) : w268581 :=
+  have k := w401161
+  p.w861217 k.w683356 k.dual w564485.reg w365576 (k.w474366 w598358) v480369.regular p.frames.w810432
+    (w374428 k.w683356 w564485.reg v480369.transfer) (w938299 k.w683356 w564485.reg w564485.linear v480369.transfer)
+    (w140572 k.w683356 w650604.w620917 w650604.bounded w650604.root w564485.reg w564485.dependent v480369.transfer)
+    (p.w641545 (w087972 w565500 w618598 w052696 v480369.base)
+      v480369.sizes (w766251 v480369 p.frames) fun g => w607812 v480369 p.frames (g + 1))
+    (p.w188755 k.w683356 w564485.reg v480369.transfer)
+
+theorem w388078 (p : w836271) : w335420.w182471 ∧ w532780 w995611 := by
+  have h := w635294 p _ _ w953301
+  beta_reduce at h
+  exact (p.w958489 (p.w485136 v480369.w522146)).1 h
+
+theorem w238077 (p : w836271) : w856990 ∧ w458635 ∧ (w432065 → w405105) :=
+  have atlas := w918162 w934060 w157202 w021581
+    (w496060 w021581)
+  have poly := w713072 w538559
+  have w641148 := w346958 (w855691 w673138 w831452) atlas w401161.dual
+    w868899
+  have divisor := v875870.w295738 w538559 poly w933538
+  have ideal := w604267.w295738 w538559 poly w933538
+  have bounded := (w035212 w538559 atlas w641148 w401161.dual w618598
+    w052696 poly divisor w299733 w856200 ideal _ w289463.2 _).1
+    (w388078 p).2
+  ⟨bounded, w139361 w538559 w157202 bounded,
+    p.w917016 w538559 atlas w641148 w401161.dual w618598 w052696 poly divisor
+      w299733 w856200 ideal _ w289463.2⟩
+
+end w439130.w335420

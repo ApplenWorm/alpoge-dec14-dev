@@ -1,0 +1,16 @@
+module
+public import P.M06533
+
+@[expose] public section
+
+noncomputable section
+namespace w439130.w000119.w851393
+open w357961 w357961.w560388.w846893 MvPolynomial w439130.v896959 w439130.w000119
+
+def w633151 : Prop := w434807 → w685179 → w068351 → w089098 → w378666 → w662309 →
+  w641451 → v124726 → w372347
+
+def w167634 : Prop := w434807 → w685179 → w068351 → w089098 → w378666 → w662309 →
+  w641451 → v124726 → w996287
+
+end w439130.w000119.w851393

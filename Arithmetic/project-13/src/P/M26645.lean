@@ -1,0 +1,37 @@
+import P.M63413
+import P.M32267
+import P.M15184
+import P.M41117
+import P.M33492
+import P.M16263
+import P.M52485
+import P.M41692
+import P.M91672
+import P.M17868
+import P.M92969
+import P.M07078
+import P.M46469
+import P.M26164
+import P.M17998
+import P.M92762
+import P.M21622
+import P.M65039
+
+namespace w439130.v274497
+
+theorem v176675 : (∀ r n, w412950 r n (w236386 r n) (w497112 r n)) ∧ w104713 :=
+  w929018
+    ⟨w000807, w198555, w010710, w131253, w182511, w710782.w876460,
+        w813009,
+      w527522⟩
+    ⟨w902056, w234184, w691151, w039822⟩
+    ⟨w884220, w533763, w276496, w933670, v722476, w481565,
+        w929141,
+      w710782.w201008, w710782.w780524, w125961⟩
+    ⟨w720224, w509453, w310451, w106224, w842532, w761599,
+        w324796, w459610,
+      w653428, w113920, w475354⟩
+
+theorem w290036 : w104713 := v176675.2
+
+end w439130.v274497

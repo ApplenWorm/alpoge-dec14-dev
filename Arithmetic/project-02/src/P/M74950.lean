@@ -1,0 +1,66 @@
+import P.M55582
+import P.M97670
+import P.M81137
+import P.M32356
+import P.M26607
+import P.M51652
+import P.M89296
+import P.M79361
+import P.M36567
+import P.M49595
+import P.M16790
+import P.M34162
+import P.M06859
+import P.M11363
+import P.M25869
+import P.M36845
+import P.M59543
+import P.M54762
+import P.M88668
+import P.M92099
+import P.M44151
+import P.M31456
+import P.M12056
+import P.M95575
+import P.M15899
+import P.M92241
+import P.M48263
+import P.M65773
+import P.M95569
+import P.M63846
+import P.M80998
+import P.M01837
+import P.M20596
+import P.M65903
+import P.M46430
+import P.M24709
+import P.M67969
+import P.M86884
+import P.M94081
+import P.M12114
+import P.M93915
+import P.M51724
+import P.M95764
+import P.M50157
+import P.M83743
+import P.M58732
+import P.M64365
+import P.M15411
+import P.M10206
+import P.M21810
+import P.M24848
+
+namespace w439130.w705092.Cone
+
+theorem w652370 : w836271 :=
+  ⟨w961096, w018991, w534798, w680976, w791741, w650755,
+    w696286, w613908, w595542, w395893, w763120, w801613,
+    w910814, w835317, w474926, w781201, w427155, w339275,
+    w255971, w268021, w806374, w124769, w126706, w560041,
+    w814267, w735355, w414896, w545783, w666269, w619362,
+    w549556, w208455, w949724, w497058, w849921, w342917,
+    w796685, w203561, w999486, w381264, w474318,
+    w655503, w025316, w278470, w437172, w357978,
+    w216731, w727987, w501304, w329141, w914253⟩
+
+end w439130.w705092.Cone

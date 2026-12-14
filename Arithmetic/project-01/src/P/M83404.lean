@@ -1,0 +1,39 @@
+import Mathlib
+import P.M28223
+import P.M49818
+import P.M22461
+import P.M43143
+import P.M68717
+import P.M81528
+import P.M72778
+import P.M61449
+import P.M19315
+import P.M82835
+import P.M71585
+import P.M86995
+import P.M33585
+import P.M82181
+import P.M36869
+import P.M47083
+import P.M74505
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace w733392.w798481
+
+theorem w988962 : w733392.X.w544509 := w733392.X.w135523 w733392.M.w880060 w733392.X.w331135 w733392.X.w252486
+
+theorem w040290 : w733392.Core.Core := w733392.X.w971047 w733392.E.w339023 w988962
+
+theorem w492605 : w733392.F.w213348 := w733392.F.w690088 w040290 w733392.L.w495906
+
+theorem w392537 (h2 : w733392.F.w367924) : w733392.F.w141515 :=
+  w733392.F.w468979 w492605 h2 w733392.F.w316806 w733392.G.w621521 w733392.G.w910201
+
+theorem w506933 (h2 : w733392.F.w367924) : w733392.w361551 :=
+  w733392.F.w506171 w733392.F.w665829 w733392.F.w667429 (w392537 h2)
+
+theorem w688436 (h2 : w733392.F.w367924) : w733392.w852176 := w733392.F.w998112 (w506933 h2)
+
+end w733392.w798481

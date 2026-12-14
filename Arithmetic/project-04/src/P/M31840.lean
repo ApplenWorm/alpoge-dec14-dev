@@ -1,0 +1,41 @@
+import P.M33275
+import P.M68599
+import P.M94089
+import P.M96718
+import P.M07499
+import P.M81731
+import P.M45250
+import P.M76107
+import P.M22281
+import P.M88108
+import P.M20960
+import P.M81615
+import P.M97564
+import P.M59347
+import P.M92606
+import P.M30648
+import P.M95829
+import P.M15970
+import P.M77627
+import P.M17389
+import P.M21167
+import P.M70285
+import P.M03464
+import P.M82256
+import P.M05941
+import P.M41816
+import P.M58848
+import P.M46829
+
+namespace w439130.w705092.v746865
+
+theorem w865887 (w727006 : v602443) (point : w558446) (positive : v204334) : w473788 :=
+  w255910 w363672
+    w033998 w478017 w433961 w303923 w669090 w515428
+    w039331 w433318 w867299 w023916 w511776 w034602 w934319
+    w767048 w639608 w032621 w472956 w017299 w262058
+    w014234 w421994 w877245 w500433 w987374 w051142
+    w719372 w351852 (w358235 w727006) (w026915 w727006) (v014921 w727006 point) w727006
+    positive
+
+end w439130.w705092.v746865

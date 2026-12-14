@@ -1,0 +1,29 @@
+import P.M65980
+import P.M37993
+import P.M14912
+import P.M75644
+import P.M91392
+import P.M76140
+import P.M56882
+import P.M92573
+import P.M78646
+import P.M02861
+import P.M64148
+import P.M78436
+import P.M40290
+import P.M48573
+import P.M51095
+import P.M19530
+import P.M88369
+import P.M64429
+import P.M55226
+import P.M90494
+import P.M65740
+
+namespace w439130.w902588.Pair
+
+theorem done : w325526 → w900823 → w277282 → v436139 → v204334 → v028199 → Core :=
+  v524025 w812594 w714954 w870789 w310424 w207103 w689234 w768847 w306848 w619039 w763291 w176544
+    w846045 w697765 w286035 w980449 w074602 w881921 w954022 w588310 w823173
+
+end w439130.w902588.Pair

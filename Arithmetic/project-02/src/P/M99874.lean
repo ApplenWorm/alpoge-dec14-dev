@@ -1,0 +1,30 @@
+import P.M06138
+import P.M07650
+import P.M59196
+import P.M62038
+import P.M41930
+import P.M99280
+import P.M53179
+import P.M73965
+import P.M36622
+import P.M21247
+import P.M95012
+import P.M29681
+import P.M44007
+import P.M32795
+import P.M14344
+import P.M38775
+import P.M22661
+import P.M96235
+import P.M15828
+import P.M50549
+import P.M62053
+import P.M14582
+
+namespace w439130.w902588.w880667
+
+theorem done : w186652 → w454377 → w527779 ∧ (w290191 → w277282) :=
+  v524025 w689527 w422084 w262674 w361119 w786349 w763291 w115903 w251790 w075982 w198467 w320633 w388172
+    w113920 w460509 w522998 w988241 w249069 w176544 w132780 w518714 w475264
+
+end w439130.w902588.w880667

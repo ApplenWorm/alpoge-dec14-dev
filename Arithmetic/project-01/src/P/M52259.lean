@@ -1,0 +1,37 @@
+import P.M67441
+import P.M18306
+import P.M95937
+import P.M62478
+import P.M88628
+import P.M09392
+import P.M63609
+import P.M51083
+import P.M62681
+import P.M76269
+import P.M42313
+import P.M18894
+import P.M74343
+
+namespace w439130.V
+open w351061
+
+theorem w656940 : w922935 := v285448.w727296 w666098 w949381.w149523 w054233
+
+variable (w129731 : w935471) (model : w266647)
+include w129731 model
+
+theorem w035629 : v477383 Set.univ := w252787 w129731 v748001.w038961 model w972680.w741506 w656940
+
+theorem w268370 : w620450 :=
+  w898472 w656940 w850248.w130639 w850248.v985864 (fun _ => w035629 w129731 model) v665907.w113920
+    w874488.w998847
+
+theorem w064427 : w477406 := w236743 (w268370 w129731 model)
+
+theorem w989534 : w610495 := w428844 (w064427 w129731 model)
+
+theorem w564228 : w586998 := w227255 (w064427 w129731 model)
+
+theorem w028676 : w356657 := w874488.w267328 (w989534 w129731 model)
+
+end w439130.V

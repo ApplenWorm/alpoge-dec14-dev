@@ -1,0 +1,25 @@
+import P.M39474
+import P.M42443
+import P.M37498
+import P.M46592
+import P.M12647
+import P.M66801
+import P.M45937
+import P.M61604
+import P.M89140
+import P.M95730
+
+namespace w403962.w820376.w552837
+open w820376.w057328
+
+theorem w226247 (model : w055664) : w018983 :=
+  ⟨w167067, w985723, w902056, w624528, model, w691151⟩
+
+theorem w554240 : w759676.w393822 w759676.w393822.w888053 :=
+    fun _ _ _ _ _ _ S hd hX hdb hrel =>
+  w759676.w393822.w785689 w759676.w848758 w759676.w220073
+      w759676.w557204 w759676.w076995 w759676.w364708
+    (w759676.w658738 w759676.w220073 (w759676.w629616
+        w759676.w557204)) (fun _ => le_rfl) S hd hX hdb hrel
+
+end w403962.w820376.w552837

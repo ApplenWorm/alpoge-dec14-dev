@@ -1,0 +1,29 @@
+module
+public import P.M87902
+public import P.M73991
+public import P.M99743
+public import P.M07186
+public import P.M08071
+public import P.M65053
+public import P.M39492
+
+@[expose] public section
+
+namespace w439130.w611278.w960669
+
+open v160468 w141474 w308576
+
+public theorem w594735 : w308576 :=
+  w480383 w413189 w144705
+    (w068778 w633892 w931597 w952308)
+    (w125771 w633892)
+    (w647183 w633892) w305570
+    (w980852 w571105 w931597)
+    (w130220 w571105) (w539873 w413189)
+    (w589804 (w539873 w413189))
+    (w699768 w633892)
+    (w141658 w148282 w250138)
+    (w931124 w382818 w601260 w952308) w571105
+    (w243936 w294240 w941983) w853311 w856976
+
+end w439130.w611278.w960669

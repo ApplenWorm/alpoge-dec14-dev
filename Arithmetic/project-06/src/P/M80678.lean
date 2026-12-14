@@ -1,0 +1,18 @@
+import P.M85446
+import P.M85566
+import P.M50201
+import P.M12939
+import P.M08504
+import P.M14647
+import P.M46848
+import P.M33029
+import P.M61175
+import P.M65578
+
+namespace w439130.w660845
+
+theorem w017148 : w703221 :=
+  w474829 w626894 w783854 w172067 w904113 w542668 w871431 w390814
+    w123333 w480909 w137354
+
+end w439130.w660845

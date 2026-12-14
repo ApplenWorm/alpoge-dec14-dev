@@ -1,0 +1,45 @@
+import P.M02176
+import P.M85093
+import P.M36574
+import P.M47548
+import P.M22246
+import P.M61144
+import P.M74519
+import P.M87120
+import P.M22415
+import P.M10971
+import P.M09670
+import P.M33124
+import P.M07083
+import P.M11173
+import P.M45235
+import P.M16800
+import P.M68965
+
+namespace w403962.w926509
+open w439130 w439130.v447140
+
+theorem w369220 : w799813 w002529 w433496 :=
+  w731015 w337580 w933958
+      w372231 w614909
+    w630417 w998577 w293164 w788935
+    w813999 w114071 w791463
+
+theorem w377389 {B : ℕ → ℕ} (hB : w109773 B) : w006371 (w246411 (w716925
+    B)) :=
+  w397406 hB w369220 w294477 w952621
+    w730895
+
+theorem w736261 {B : ℕ → ℕ} (hB : w109773 B) (w010438 : Computable B) : w043546 :=
+  w794907 hB w010438 w741881 w369220 w294477
+    w952621 w730895
+
+theorem w224054 : w006371 (w246411 (w716925 w658245)) :=
+  w377389 w540990
+
+theorem w200218 : w043546 :=
+  w736261 w540990 w612099.to_comp
+
+theorem w257884 : w483595 := w153714 w224054
+
+end w403962.w926509

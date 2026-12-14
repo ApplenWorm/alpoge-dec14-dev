@@ -1,0 +1,18 @@
+import P.M36659
+import P.M05257
+import P.M33200
+import P.M82883
+import P.M62071
+
+set_option autoImplicit false
+namespace w175273.C
+open w581521
+
+theorem w589551 (a : w481439) (x : w037870) (y : w281848) (w318025 : w262357) (w749342 : w432984) (l1 : w436873) (w079641 : w968803) (w166225 : w093973) (w423515 : w390167) (w731930 : w616915) (w228768 : w511574)
+    (w914363 : w918180) (w579066 : w176406) (emb : w420961) (dom : w390190) (aut : w781405) (w398010 : w594480) (grp : w993993) (w131841 : w549248) (w095070 : w772392) (mod : w282578) (alg : w809032)
+    (S : w911996) (sp : w238545 S) (w594299 : w200147 S) (zp : w789668) : w555635 ∧ w361060 ∧ w833730 :=
+  w053381 a x y w749342 l1 w579066 emb dom aut w398010 grp w131841 w095070 mod alg (w171972.w256056 a)
+    (Sc.w808051 a x (w129794.w965372 a) w318025 w749342 w423515 w914363 alg aut grp (w738394.den a x aut) (w738394.w474649 a x aut) (w738394.w963695 a aut) w398010 emb) S
+    (T.w028960 a x y w079641 w749342 l1 w166225 w731930 w228768 mod w914363 alg w579066 S sp w594299) zp
+
+end w175273.C

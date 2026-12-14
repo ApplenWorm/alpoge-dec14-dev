@@ -1,0 +1,93 @@
+import P.M86882
+import P.M04025
+import P.M00187
+import P.M45178
+import P.M70650
+import P.M59822
+import P.M64049
+import P.M97735
+import P.M76619
+import P.M72051
+import P.M29337
+import P.M47617
+import P.M80401
+import P.M13795
+import P.M02962
+import P.M05723
+import P.M74908
+import P.M61425
+import P.M27640
+import P.M07208
+import P.M50701
+import P.M35130
+import P.M82415
+import P.M56357
+import P.M55176
+import P.M09242
+import P.M94449
+import P.M67709
+import P.M94124
+import P.M04675
+import P.M82926
+import P.M15680
+import P.M40145
+import P.M67311
+import P.M59253
+import P.M77023
+import P.M89992
+import P.M41856
+
+open w439130
+
+namespace w675311.D
+
+theorem w802881 : w915420 where
+  w031165 := w513452
+  w600007 := w129088
+  w451491 := w919177
+  w786763 := w828951
+  summand := w280751
+  content := w429828
+  proper := w803785
+  w609195 := w906250
+  w858928 := w572610
+  w717549 := w863928
+  w393366 := w640655
+  w835768 := w488446
+  w468274 := w255781
+  w455318 := w360659
+  w627473 := w139698
+  w988718 := w854008
+  w087088 := w966794
+  w183468 := w863226
+  w398252 := w221031
+  w193797 := w905634
+  w076766 := w544503
+  linear := w199785
+
+theorem w035808 : w591775 :=
+  have o := w570199
+  have e := E.w790781.w382273
+  ⟨o, w704453 o, w341306.w292657, W.w042869 o e, W.w181397 o e (W.w042869 o e)
+    (W.w076159 o e) (W.w422915 o e) (W.w299859 o e (E.w428584.w569898 o E.w790781))
+    (W.w609986 o e)⟩
+
+theorem w523853 : w439786 := w525629 w733592.w995103
+
+theorem w405061 : w034347 := w821883 w570199 w733592.w811912 w733592.w182990
+
+theorem v423472 : ∀ a b, 0 < a → w011840 a b → w967190.v849713 a b := w873863 w035808 w802881 w523853 w405061
+
+end w675311.D
+
+namespace w675311.w967190
+
+theorem v422919 : v502029 := fun a ha =>
+  have z := w341306.w766237
+  D.v423472 a 0 ha (D.w802881.w627473 D.w035808 w344044 (w951237 w341306.w599342 (w133567.w885858 z.w956520
+    (w772194.w652370.w384619 z.w126121 z.w364208)) w178518 w599342)
+    (w516783 w341306.w599342 w675311.w794588.1 (w341306.w776185.w717515 w341306.w776185.w848044) w675311.w794588.2 w178518 w599342)
+    (D.w514572 w570199 w733592.w883855 B.w997633
+      (D.w669694 w570199 z.compactness w733592.v673066 (w254182 w570199))) a ha)
+
+end w675311.w967190

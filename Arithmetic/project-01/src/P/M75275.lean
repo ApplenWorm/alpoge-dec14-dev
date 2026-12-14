@@ -1,0 +1,7 @@
+import P.M36721
+import P.M83077
+
+set_option autoImplicit false
+
+theorem w299695.w230826 : w299695.w753229 :=
+  w299695.w725321 w299695.w933413.all.1 w299695.w933413.all.2.1 w299695.w933413.all.2.2.1 w299695.w933413.all.2.2.2.1 w299695.w933413.all.2.2.2.2

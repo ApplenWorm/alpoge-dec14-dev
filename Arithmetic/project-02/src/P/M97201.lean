@@ -1,0 +1,13 @@
+module
+public import P.M77158
+
+@[expose] public section
+
+noncomputable section
+namespace w387988.w430892
+
+theorem w058118 : w903625 := fun _ _ w513829 hT w099240 w572634 w093516 w649277 hIM w289481 =>
+  ⟨w903625.w191775 w513829 hT w099240 w572634 w093516 hIM w289481,
+    w903625.w335709 w513829 hT w099240 w572634 w093516 w649277 w289481⟩
+
+end w387988.w430892

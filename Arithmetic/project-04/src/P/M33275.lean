@@ -1,0 +1,29 @@
+import P.M91589
+import P.M34168
+import P.M64292
+import P.M43477
+import P.M10805
+import P.M88406
+import P.M46005
+import P.M49577
+import P.M88506
+import P.M55136
+import P.M38911
+import P.M24780
+import P.M21594
+import P.M11303
+
+namespace w439130.w705092.v746865
+open w772194
+
+theorem w363672 : v864631 where
+  w514618 := v795747.w716043 v795747.w191258 v795747.w118091 w441560
+    (v795747.w021059 w237359)
+  w265628 := w903644
+  cover := w416144
+  w364208 := w383983
+  bounded := w418225 w383983
+  w127987 := w939862 w164870 w383983
+  w635197 := w234386 w547147
+
+end w439130.w705092.v746865

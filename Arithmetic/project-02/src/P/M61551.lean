@@ -1,0 +1,30 @@
+import P.M43026
+import P.M04049
+import P.M07359
+import P.M24370
+import P.M76434
+import P.M66054
+import P.M57112
+import P.M55157
+import P.M88196
+import P.M80284
+import P.M74100
+import P.M16520
+
+namespace w439130.w705092.w541206.w911996
+
+theorem w652370 : w836271 where
+  w518406 := w113376
+  w290733 := w849059
+  maximal := w808933
+  w528839 := w124769
+  w457980 := w522341
+  w799212 := w998166
+  w595605 := w332161
+  w302245 := w817417
+  w365521 := w033836
+  w001320 := w860260
+  w987920 := w589747
+  w209913 := w330071
+
+end w439130.w705092.w541206.w911996

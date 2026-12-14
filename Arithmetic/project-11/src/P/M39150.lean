@@ -1,0 +1,61 @@
+import P.M58961
+import P.M70862
+import P.M56904
+import P.M59564
+import P.M62395
+import P.M34893
+import P.M94318
+import P.M09922
+import P.M02635
+import P.M25799
+import P.M75288
+import P.M01345
+import P.M53906
+import P.M04355
+import P.M66167
+import P.M12829
+import P.M71724
+import P.M86720
+import P.M01276
+
+section
+
+namespace w403962.w820376.w057328
+
+theorem w620917 : w575420 := w862930
+
+theorem w566254 : w487246 := w008084
+
+theorem w275513 : w234970 :=
+  w896524 w527064 w566254
+
+theorem w355443 : w266209 := w749589
+
+theorem w091024 : w636801 :=
+  w148350
+    (fun p _ K _ _ => ⟨w293588 p K,
+      w759676.w489867 p K w759676.w744530,
+      w759676.w726493 p K (w759676.w182435 p) w759676.w744530,
+      w759676.w338110 p K (w759676.w182435 p) w759676.w744530⟩)
+    w275513 w355443
+
+theorem w242631 : w684324 := w385495
+
+theorem w484707 : w573378 := w534103
+
+theorem w994086 : w126181 := w940599 w484707
+
+theorem w892624 : w694892 := w646722 w994086
+
+theorem w096544 : v922250 := w426085 w484707 w242631
+
+theorem w067679 : w255163 := w522493 w484707 w242631 w994086
+
+theorem w907641 : w971137 := w485955
+
+theorem w040606 : w746244 := w960629 w484707 w242631
+
+theorem w035001 : w579700 :=
+  w040565 w096544 w067679 w907641 w040606
+
+end w403962.w820376.w057328

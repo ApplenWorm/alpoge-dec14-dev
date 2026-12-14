@@ -1,0 +1,20 @@
+import P.M17656
+import P.M66930
+import P.M86533
+import P.M91616
+import P.M20851
+import P.M09136
+import P.M28696
+import P.M62283
+import P.M12176
+import P.M18347
+import P.M77474
+
+namespace w439130.v819083
+open w439130.v262029.v819083.w891367
+
+theorem w106409 : w891367 := fun H =>
+  w258220 (w266734 H w165039) w165039 w523061 (w330990 v394382)
+    (w792108 w448600 w962234 w382549 w824267)
+
+end w439130.v819083

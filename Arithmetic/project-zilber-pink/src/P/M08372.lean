@@ -1,0 +1,20 @@
+import P.M43514
+import P.M87869
+import P.M16072
+import P.M00183
+import P.M06673
+
+theorem v556251.w811610.w341522 : _root_.w399838.w237394 := _root_.w811610.w341522 _root_.w001137.both
+theorem v556251.w811610.v785543 : _root_.w399838.w374723 := _root_.w811610.v785543 _root_.w001137.both
+theorem v556251.w811610.w910270 : _root_.w399838.w170950 := _root_.w811610.w910270 _root_.w001137.both
+theorem v556251.w811610.w703992 : _root_.w399838.w363232 := _root_.w811610.w703992 _root_.w001137.both
+theorem v556251.w811610.w196243 : _root_.w399838.v227629 := _root_.w811610.w196243 _root_.w001137.both
+theorem v556251.w811610.w852761 : _root_.w399838.w624524 := _root_.w811610.w852761 _root_.w001137.both
+theorem v556251.w811610.v176675 : _root_.w399838.v274497 := _root_.w811610.v176675 _root_.w001137.both
+theorem v556251.w811610.v178587 : _root_.w399838.v531393 := _root_.w811610.v178587 _root_.w001137.both
+theorem v556251.w811610.w580392 : _root_.w399838.w075803 := _root_.w811610.w580392 _root_.w001137.both
+theorem v556251.w811610.v005872 : _root_.w399838.w057328 := _root_.w811610.v005872 _root_.w001137.both
+theorem v556251.w811610.w472056 : _root_.w399838.w542560 := _root_.w811610.w472056 _root_.w001137.both
+theorem v556251.w811610.v723051 : _root_.w399838.v665085 := _root_.w811610.v723051 _root_.w001137.both
+theorem v556251.w837530.J.v785543 : _root_.w837530.w237394 := _root_.w837530.J.v785543 _root_.w001137.both
+theorem v556251.w837530.J.w542390 : _root_.w837530.w392218 := _root_.w837530.J.w542390

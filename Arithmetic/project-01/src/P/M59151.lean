@@ -1,0 +1,29 @@
+import P.M84267
+import P.M08669
+import P.M02943
+import P.M10255
+import P.M23256
+import P.M19282
+import P.M46725
+import P.M47393
+import P.M57867
+import P.M70694
+import P.M33298
+import P.M45932
+import P.M17696
+import P.M46360
+import P.M99414
+import P.M62173
+import P.M83699
+
+namespace w439130.w906888.w735106.v105787
+
+theorem w859598 (hE : w302264) (hT : w249830) : w195240 :=
+  w323721 (w715643 (w277623 hE) w157788) (w958677 hT) w008678 w150684
+    w942500 (w496967 w756679 w257237 (w738128 w257237 w842953) w547455 w842953
+      w130396 w297168)
+
+theorem w272515 (hE : w890842) (hT : w249830) : w195240 :=
+  w859598 hE hT
+
+end w439130.w906888.w735106.v105787

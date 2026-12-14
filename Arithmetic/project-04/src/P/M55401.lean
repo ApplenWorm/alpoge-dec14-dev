@@ -1,0 +1,27 @@
+module
+public import P.M23045
+public import P.M06078
+
+@[expose] public section
+
+namespace w387988
+
+open w351061 IsDedekindDomain NumberField Real Module UpperHalfPlane Matrix
+open scoped MatrixGroups
+
+
+
+theorem w488687 (hKr : w079657) (w889387 : w210971)
+    (w251804 : w782678) (w420806 : w944028)
+    (w312687 : w704753) (w350212 : w039463) (w210011 : w205310)
+    (w536352 : w356851) (w143018 : w786731) (w149453 : w198060)
+    (w252588 : w871048) (w230038 : w828645) (w065034 : w207341) (w144036 : w341627) (w445303 : w032589)
+    (w541321 : w673922) (w638893 : w964972) (w462405 : w329416) (w887421 : w565142)
+    (w282145 : w101740) (hD : w275742) (w703352 : w293809) : w799226 := by
+  intro hL
+  have hT : w434199 := ⟨hKr, w889387, w251804, w420806, w312687, w350212, w210011, w536352, w143018, w149453, w252588, w230038,
+    w065034, w144036, w445303, w541321, w638893⟩
+  exact ⟨w300985 hT w462405 w887421 w282145 hD w703352 hL,
+    w396945 hT w462405 w887421 w282145 hL⟩
+
+end w387988

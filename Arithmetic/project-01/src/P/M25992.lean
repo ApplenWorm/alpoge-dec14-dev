@@ -1,0 +1,101 @@
+import P.M24965
+import P.M30985
+import P.M65506
+import P.M28382
+import P.M13794
+import P.M44937
+import P.M01184
+import P.M25112
+import P.M43150
+import P.M64732
+import P.M66445
+import P.M96517
+import P.M91090
+import P.M98209
+import P.M98968
+import P.M34470
+import P.M54410
+import P.M34758
+import P.M02233
+import P.M18425
+import P.M57183
+import P.M79165
+import P.M63544
+import P.M31902
+import P.M08088
+import P.M77023
+import P.M03067
+import P.M42127
+import P.M77552
+import P.M43802
+import P.M67602
+import P.M70441
+import P.M93914
+import P.M47020
+import P.M25353
+import P.M66281
+import P.M47194
+import P.M65394
+import P.M11165
+import P.M59608
+import P.M38424
+import P.M38782
+import P.M06076
+import P.M58076
+import P.M45666
+import P.M99791
+import P.M42616
+import P.M87929
+
+namespace w675311.B
+
+theorem w599342 : w682810 where
+  w906183 := w815072
+  w617421 := w271688
+  w947356 := w777539
+  w190369 := w466314
+  w253090 := w768576
+  w056050 := w384822
+  dom := w049612
+  w025974 := w380196
+  w514768 := w984405
+  w905253 := w295893
+  w959988 := w426927
+  w872917 := w362066
+  w174025 := w473317
+  spec := w221325
+  drop := w239745
+  descend := w703011
+  w265185 := w648082
+  w354605 := w032437
+  w736900 := w735468
+  adapt := w462059
+  w404988 := w231490
+  w386176 := w395835
+  w636743 := w326416
+  w798475 := w244796
+  w794167 := w107684
+  w697836 := w807992
+  w689634 := w693843
+  w181810 := w903469
+  w910845 := w706123
+  w585889 := w730207
+  w251863 := w593385
+  w002901 := w123255
+  w954202 := w516665
+  w437493 := w761434
+  w215430 := w528408
+  w671979 := w401954
+  w408426 := w389833
+  w386139 := w817209
+  w214302 := w294610
+  w661326 := w781201
+  w849304 := w198949
+  w236876 := w672924
+  w617303 := w792938
+  w083538 := w699912
+  w483826 := w158227
+
+theorem w024736 : w557887 := w516783 w162649 w599342 w291978 (w774216 w341306.w766237.w514618 w570199.w643805)
+
+end w675311.B

@@ -1,0 +1,14 @@
+import P.M80180
+import P.M71080
+import P.M33969
+import P.M87996
+import P.M67521
+import P.M10438
+
+namespace w403962.w620020
+
+theorem w805959 : w743350 :=
+  ⟨w574375, w544116, w927339, w323781, w082030,
+    w299195, w738696, w126103, w192407, w736909⟩
+
+end w403962.w620020

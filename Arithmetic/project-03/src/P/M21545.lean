@@ -1,0 +1,83 @@
+import P.M86231
+import P.M48687
+import P.M55550
+import P.M32918
+import P.M80540
+import P.M32891
+import P.M23531
+import P.M36681
+
+namespace w439130.v447140.v804606
+
+noncomputable abbrev w823211 := w071847 w400896 w029046 (w326984 w426207) (w004418 w029046)
+  (fun _ _ d => d) w112560 w412438
+
+noncomputable abbrev w407521 := w662709 w994648 w029046 (w326984 w426207)
+  (w004418 w029046) w112560
+
+theorem w751207 : w607082 (w524820 w823211) := w280771 w114244
+theorem w691105 : w790407 := w197091 w114244
+theorem w603978 : w006445 := w805036 w976847
+
+theorem w205035 : w431137 (w541713 w823211) := w895818 w114244
+theorem w176432 : w843754 := w872144 w114244
+theorem w812384 : w205257 := w627945 w976847
+
+theorem w345653 : w478865 (w565546 (w524820 w823211)) := w784714 w114244
+theorem w201840 : w540142 := w093740 w114244
+theorem w655637 : w875651 := w856212 w976847
+
+theorem w293192 : w576968 (w506506 (w645805 w407521)) :=
+  w149787 w779158 w546568 w670011
+theorem w960723 : w296925 :=
+  w716351 w779158 w546568 w670011
+theorem w911608 : w939630 :=
+  w375573 w998841 w546568 w670011
+
+theorem w520621 : w780637 (w616419 (w645805 w407521)) :=
+  w928785 w779158 w397538
+    w358349
+theorem w284063 : w117711 :=
+  w471903 w779158 w397538
+    w358349
+theorem w005875 : w793161 :=
+  w025419 w998841 w397538
+    w358349
+
+theorem w608195 (n t : ℕ) (hn : 2 ≤ n) :
+    w387988.w729694 (n + 1) ((n.choose 2 : ℝ) + 1 / ((t : ℝ) + 1)) (Real.exp (w645805 w407521 n 1 t)) :=
+  w335007 w779158 w397538
+    w358349 n t hn
+
+theorem w933479 : w955737 (w710467 (w645805 w407521) w331184) :=
+  w952266 w779158
+theorem w895408 : w544365 := w754758 w779158
+theorem w425174 : w282513 := w076383 w998841
+
+theorem w653125 : w988311 (w012210 (w645805 w407521)) :=
+  w614173 w779158
+theorem w018144 : w397018 := w431762 w779158
+theorem w433002 : w430800 := w280566 w998841
+
+theorem w555761 : w937905 w645293 := w230035
+theorem w014551 : w043365 := fun n d => ⟨_, w230035 n d⟩
+theorem w250071 : w569268 :=
+  ⟨fun p => w645293 p.1 p.2,
+    (Primrec.nat_mul.to_comp.comp (Computable.const 2)
+      (Primrec.nat_mul.to_comp.comp (Primrec.nat_mul.to_comp.comp Computable.snd Computable.snd)
+        Computable.snd)).of_eq fun p => by simp only [w645293]; ring,
+    w230035⟩
+
+theorem w520781 : w887072 := w709728 w960723
+
+theorem w208441 : w973220 (w506506 (w645805 w407521)) :=
+  w564272 _ w293192
+
+theorem w137370 : w904656 (w451601 (w616419 (w645805 w407521))) :=
+  w402540 _ w520621
+
+theorem w938495 : w149941 := w198669 w005875
+
+theorem w277315 : w218381 := w157414 w960723
+
+end w439130.v447140.v804606

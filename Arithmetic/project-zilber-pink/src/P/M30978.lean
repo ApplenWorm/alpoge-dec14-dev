@@ -1,0 +1,12 @@
+import P.M88610
+import P.M04030
+
+set_option autoImplicit false
+
+namespace w056784.J
+open w810138 w410410
+
+theorem w695730 (c : w804152) : w033789 :=
+  w228282.w334846.w611661 (w183471 ⟨⟩) (w291691 ⟨⟩) (w468953 ⟨⟩) N.w518396 w682120 c w544219.alg w544219.w126701 w544219.w636601 w697630
+
+end w056784.J

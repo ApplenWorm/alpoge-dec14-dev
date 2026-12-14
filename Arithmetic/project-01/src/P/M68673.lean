@@ -1,0 +1,28 @@
+import P.M41489
+import P.M05008
+import P.M50286
+import P.M34146
+import P.M44875
+import P.M61552
+import P.M06522
+import P.M42738
+import P.M89233
+import P.M35066
+import P.M43259
+import P.M50317
+import P.M23240
+import P.M61683
+import P.M21745
+set_option autoImplicit false
+
+namespace w858682.M
+end w858682.M
+namespace w438756.M
+open w858682 w858682.M
+variable [v139598]
+open K
+theorem w677081 (ev : w537404) (lin : w013658) (pt : v441779) : w937554 :=
+  w996130 w456828.B.w472507.v081207 (w944558.w996675 (w622174.v477196 (w622174.v424036 w718620) w488568.v784864 gen w718620) w882135.w234448 pt lin ev w718620) (w944558.w415551 w718620) w025898.w620623
+    (w688618.w500833 w025898.w632206 w718620) (w542701.w281695 w718620) P.w715738
+theorem w763651 : w937554 := w677081 w757475.ev w757475.v957874 w757475.v749107
+end w438756.M

@@ -1,0 +1,20 @@
+import P.M37991
+import P.M58676
+import P.M46211
+import P.M27199
+import P.M58316
+import P.M63254
+import P.M95111
+
+namespace w439130.w705092.w897473
+
+theorem w652370 : w836271 where
+  w416809 := w935726
+  w109836 := w108842
+  w563847 := w903095
+  w305429 := w764692
+  w748303 := w505296
+  w107844 := w005522
+  w692235 := w620926
+
+end w439130.w705092.w897473

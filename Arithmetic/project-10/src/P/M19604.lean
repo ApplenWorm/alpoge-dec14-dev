@@ -1,0 +1,95 @@
+module
+public import P.M16171
+public import P.M20853
+public import P.M31822
+public import P.M96339
+public import P.M32368
+public import P.M99123
+public import P.M77695
+public import P.M86358
+public import P.M51443
+public import P.M43732
+public import P.M74738
+public import P.M07781
+public import P.M34280
+public import P.M12767
+public import P.M56128
+public import P.M42684
+public import P.M57290
+public import P.M61510
+public import P.M36643
+public import P.M70374
+public import P.M40224
+public import P.M00798
+public import P.M10162
+public import P.M74234
+public import P.M22159
+
+@[expose] public section
+
+namespace w387988
+
+open w351061
+
+theorem w316173 : w331183 :=
+  w182773 w266477 w350191
+    (w923702 w350191 w900264) w900264 w795531
+    w178823 w798278 w968241
+
+theorem w272718 : w200503 :=
+  w353722 w266477 w350191
+    (w923702 w350191 w900264) w900264 w795531
+    w178823 w798278 w968241 w654458
+    w905681 w258165 w535645
+
+theorem w383096 : w246043 :=
+  w057489 w065003 w971090.1 w216172
+
+theorem w854837 : w516861 :=
+  w218366 w779907
+
+theorem w935893 : w023566 :=
+  w275845 w838804
+
+theorem w565360 : w760407 :=
+  w847973 w943547 w644758 w360782
+    w808693 w241420 w266477 w819002
+    w405032 w110220 w350191
+    (w923702 w350191 w900264) w900264 w795531
+    w178823 w798278 w968241 w654458
+    w905681 w258165 w535645 w224015
+    w065003 w971090.1 w216172 w971090.2.2.1
+    w790736 w198442 w467068 w854837
+    w027864 (fun habc ↦ (w981136 habc).2.1)
+    (fun habc ↦ w575584 (w145658 habc))
+    (fun habc ↦ w936172 (w145658 habc))
+
+theorem w083071 : w165740 :=
+  w876750 w943547 w644758 w272718
+    w854837 w935893
+
+theorem w069394 : w505879 :=
+  w931151 w943547 w644758 w241420
+    w366562 w795531 w914196
+
+theorem w609603 (habc : w705132) : w427401 :=
+  w949308 w383096 w971090.2.2.1
+    (w575584 (w145658 habc)) w790736
+
+theorem w511326 : w472746 :=
+  w862121 w532041 w838804
+
+theorem w566817 : w123443 :=
+  w748792 w266477 w819002 w405032
+
+theorem w864620 : w949342 := fun habc ↦
+  ⟨w374529 w943547 w644758 w360782
+      w808693 w241420 w566817 w110220
+      w272718 (w981136 habc).2.1 w383096
+      (w936172 (w145658 habc))
+      (w290565 w065003 w971090.1 w216172
+        w971090.2.2.1 (w575584 (w145658 habc))
+        w790736 w198442),
+    w609603 habc⟩
+
+end w387988

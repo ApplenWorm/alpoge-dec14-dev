@@ -1,0 +1,10 @@
+import P.M34928
+import P.M04839
+import P.M40077
+
+namespace w439130.v262029.w374723.w410618
+
+theorem w853136 : w994032 := fun G hG hO G' hle =>
+  w439130.V.w214750.w342179 w439130.v262029.w374723.w374404.w550878 G G' ⟨hG, hle⟩ hO
+
+end w439130.v262029.w374723.w410618

@@ -1,0 +1,54 @@
+import P.M90107
+import P.M94123
+import P.M24970
+import P.M82636
+import P.M06395
+import P.M32770
+import P.M92247
+import P.M73759
+import P.M85485
+import P.M64827
+import P.M64692
+import P.M97816
+import P.M13392
+import P.M72667
+import P.M31989
+import P.M69274
+import P.M36433
+import P.M52129
+import P.M89661
+import P.M72498
+import P.M99920
+import P.M63557
+import P.M40599
+import P.M23773
+import P.M12000
+import P.M87129
+import P.M65641
+import P.M55161
+import P.M72410
+import P.M70063
+import P.M57369
+import P.M91162
+import P.M67836
+import P.M37984
+import P.M58820
+import P.M05396
+import P.M35585
+import P.M79567
+import P.M98242
+import P.M60841
+import P.M55797
+import P.M42072
+import P.M39791
+import P.M05237
+
+namespace w439130.w893729.Loc
+
+theorem done : v483322 → v349236 :=
+  v524025 w492314 w185122 w205494 w735388 w521675 w596982 w389475 w714054 w256304 w441695 w654049 w274674
+    w928076 w582643 w244124 w013835 w646698 w566903 w043430 w109748 w653118 w041241 w911098 w849819
+    w035954 w538245 w367594 w065153 w687634 w751233 w435317 w932055 w060129 w846045 w115606 w272701
+    w394117 w439679 w172144 w618599 w218473 w975219 w422651
+
+end w439130.w893729.Loc

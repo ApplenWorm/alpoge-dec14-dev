@@ -1,0 +1,13 @@
+import P.M16548
+import P.M04279
+import P.M08118
+import P.M95158
+import P.M15524
+import P.M00639
+
+namespace w439130.w906888.w731238
+
+theorem w918741 : w232123 :=
+  w083305 (w780176 w188319 (w854375 w966967)) (w986556 w188319)
+
+end w439130.w906888.w731238

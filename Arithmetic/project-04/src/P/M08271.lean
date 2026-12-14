@@ -1,0 +1,21 @@
+import P.M71246
+import P.M33520
+import P.M00114
+import P.M31355
+import P.M53784
+import P.M33304
+import P.M66010
+import P.M54167
+import P.M17718
+import P.M16904
+
+namespace w439130.v850939.v567216
+
+open w387988.v622112
+
+theorem w270735 (B : ℕ → ℕ) (hB : w873721 B) : w472721 (w565234 B) :=
+  w794266 w878307 w155944 w659516
+    w270096 w134660 w982977 w824918 w996765
+    w558716 B hB
+
+end w439130.v850939.v567216

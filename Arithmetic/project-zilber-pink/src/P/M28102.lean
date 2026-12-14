@@ -1,0 +1,21 @@
+import Mathlib
+import P.M91288
+import P.M19232
+import P.M40213
+import P.M00326
+import P.M71239
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace w733392.V
+
+theorem w025830 : w733392.V.w248617 := w733392.V.w067687.w075783 w733392.V.w714755
+
+theorem w115739 : w733392.V.w163084 := w733392.V.w067687.w038920 w733392.V.w714755
+
+theorem w854282 : w733392.V.w740591 := w733392.V.w067687.w618611 w733392.V.w806826 w733392.V.w714755 w733392.V.w892847
+
+theorem w721931 : w733392.V.w838468 := w733392.V.w858550.w890108 w733392.V.w011929 w025830
+
+end w733392.V

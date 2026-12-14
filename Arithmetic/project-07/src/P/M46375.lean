@@ -1,0 +1,21 @@
+module
+public import P.M79366
+public import P.M87221
+public import P.M41811
+public import P.M66225
+public import P.M87959
+public import P.M95118
+public import P.M27038
+public import P.M90332
+
+@[expose] public section
+
+namespace w387988
+
+theorem w317922 : v287046 :=
+  w439130.v262029.v131027.w779365 w439130.v262029.v131027.w541009 w439130.v262029.v131027.w455361
+    (w439130.v262029.v131027.w193417 w439130.v262029.v131027.w232368
+      w439130.v262029.v131027.w460162)
+    (w439130.v262029.v131027.w637572 w439130.v262029.v131027.w793067)
+
+end w387988

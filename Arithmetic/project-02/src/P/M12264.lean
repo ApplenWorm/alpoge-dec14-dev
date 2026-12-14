@@ -1,0 +1,11 @@
+import P.M93281
+import P.M01549
+import P.M89434
+import P.M98665
+
+namespace w439130.w705092
+
+theorem w487505 : w086644 :=
+  w374723.w008134 w374723.w652370 w374723.v160903 w092761
+
+end w439130.w705092

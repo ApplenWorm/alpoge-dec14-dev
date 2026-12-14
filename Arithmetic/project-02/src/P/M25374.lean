@@ -1,0 +1,11 @@
+import P.M21881
+import P.M41463
+
+namespace w439130.Flat
+
+theorem w166037 : w702975 :=
+  One.w839296 w932901 w872524 v033979.w652370.w392772
+
+theorem w737428 : w906888.v992012.w311916 := One.w301214 w166037
+
+end w439130.Flat

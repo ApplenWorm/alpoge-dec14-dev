@@ -1,0 +1,15 @@
+import P.M67687
+import P.M56065
+import P.M35814
+import P.M19542
+import P.M61749
+import P.M50828
+
+set_option autoImplicit false
+namespace w810138
+
+theorem w927982 : w299695.w568835 := w983441 w550940 w085930
+theorem w016017 : w131997 ∧ w824895 ∧ w239677 ∧ w421812 ∧ w282969 ∧ w383857 ∧ w299695.w568835 :=
+  ⟨w389975, w132194, w614009, w394268, w397816, w989614 w550940 w495906 w085930, w927982⟩
+
+end w810138

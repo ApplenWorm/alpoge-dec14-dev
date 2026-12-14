@@ -1,0 +1,13 @@
+import P.M67417
+import P.M34317
+import P.M18812
+import P.M16906
+
+namespace w439130.w611278.w960669
+
+theorem w709253 : w571622 :=
+  w571622.w193670 (fun g M τ c hτ => (w556792 g M τ c hτ).1)
+    w571622.w969349 w571622.w645711 w571622.w870787
+
+
+end w439130.w611278.w960669

@@ -1,0 +1,46 @@
+import P.M92971
+import P.M27210
+import P.M89610
+import P.M82457
+import P.M42425
+import P.M41905
+import P.M00476
+import P.M58764
+import P.M53478
+import P.M53525
+import P.M99259
+import P.M24136
+import P.M22779
+import P.M46121
+import P.M69567
+import P.M34253
+import P.M26042
+import P.M10333
+import P.M55993
+import P.M73753
+import P.M07877
+import P.M51661
+import P.M73804
+import P.M91081
+import P.M98927
+import P.M33179
+import P.M14676
+import P.M01073
+import P.M19391
+import P.M24217
+import P.M19762
+import P.M09050
+set_option autoImplicit false
+namespace w756626.J
+theorem w035304 : w316072 := w756626.K.w827828
+theorem w801183 : w710439 := w756626.K.w154650
+theorem w014601 : w864303 := w756626.K.w384329
+theorem w842139 : w126738 := w756626.K.w444515 w014601 w035304
+theorem w409865 : w955294 := w756626.K.w012859 w014601 w842139 w035304
+theorem w571040 : w720146 := w756626.K.w435437 w409865 w801183
+theorem w565049 : w314714 := w756626.K.w592177 w571040 w409865 w842139 w801183 w035304
+theorem w313356 : w511577 := w756626.K.w842544 w035304 w571040 w409865 w565049 w801183
+theorem w137093 : w013658 := w756626.K.w082931 w409865 w842139
+theorem w673326 : w563564 := w756626.K.w347055 w313356
+theorem w535872 : w318483 := w756626.K.w617402
+end w756626.J

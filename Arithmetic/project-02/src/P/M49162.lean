@@ -1,0 +1,8 @@
+import P.M56606
+import P.M63603
+
+namespace w439130.w893729.v010040
+
+def w517584 : Prop := w110534 → w076735 → w527779 → Core → w679644 → w994404
+
+end w439130.w893729.v010040

@@ -1,0 +1,23 @@
+import P.M95494
+import P.M42885
+import P.M91360
+import P.M48466
+import P.M21142
+import P.M87854
+import P.M52121
+import P.M00431
+import P.M99236
+import P.M41942
+import P.M34306
+import P.M72445
+import P.M01244
+import P.M32766
+import P.M37283
+
+namespace w439130.w906888
+
+theorem w973043 (prime : w112421) : w422618 :=
+  w351831 w749658 w478982 w436314 w970749 w652110 w191183 prime
+    w791881 w517052 w370048 w771520 w988833 w802726 w215080 w471510
+
+end w439130.w906888

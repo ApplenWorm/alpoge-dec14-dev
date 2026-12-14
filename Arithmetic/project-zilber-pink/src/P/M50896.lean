@@ -1,0 +1,14 @@
+import P.M01190
+import P.M36253
+import P.M99294
+import P.M51129
+import P.M09823
+import P.M85173
+
+namespace w439130.w906888
+open w565755 w565755.v249888
+
+theorem w028551 : w017632 :=
+  w343948 w320743 w481762 w082958 w809327 w013370
+
+end w439130.w906888

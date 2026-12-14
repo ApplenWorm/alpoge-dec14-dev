@@ -1,0 +1,135 @@
+import P.M20675
+
+namespace w523715
+
+open CategoryTheory AlgebraicGeometry MonObj NumberField IsDedekindDomain IntermediateField Height Module Matrix
+
+abbrev v864631 := AlgebraicClosure ℚ
+
+abbrev w186652 := IntermediateField ℚ v864631
+
+structure w864268 (K : w186652) extends Grp (Over (Spec (.of K))) where
+  proper : IsProper X.hom
+  integral : GeometricallyIntegral X.hom
+
+variable {K : w186652} {R S : Type} [CommRing R] [CommRing S] {g h m : ℕ}
+
+noncomputable abbrev w756521 (i : R →+* S) : Spec (.of S) ⟶ Spec (.of R) := Spec.map (CommRingCat.ofHom i)
+
+open Classical in
+noncomputable def v080867 {Y : Scheme} (P : Spec (.of R) ⟶ Y) (U : Y.Opens) (s : Γ(Y, U)) : R :=
+  if h : ⊤ ≤ P ⁻¹ᵁ U then (Scheme.ΓSpecIso (.of R)).hom (P.appLE U ⊤ h s) else 0
+
+namespace w864268
+
+variable (A : w864268 K)
+
+abbrev v294081 (i : K →+* R) : Type := Over.mk (w756521 i) ⟶ A.X
+
+noncomputable def v931964 : ℕ := ((topologicalKrullDim A.X.left).unbotD 0).toNat
+
+def w966096 (w : HeightOneSpectrum (𝓞 K)) : Prop := ∀ (p : ℕ) [Fact p.Prime] (e : v864631 →+* PadicAlgCl p)
+  (s : v864631 ≃ₐ[K] v864631) (n : ℕ) (P : A.v294081 (algebraMap K v864631)),
+  (∀ z : 𝓞 K, z ∈ w.asIdeal ↔ ‖e (z : K)‖ < 1) → (∀ z, ‖e z‖ ≤ 1 → ‖e (s z - z)‖ < 1) → (n : 𝓞 K) ∉ w.asIdeal →
+    P ^ n = 1 → w756521 (s : v864631 →+* v864631) ≫ P.left = P.left
+
+def w967867 [NumberField K] (w : HeightOneSpectrum (𝓞 K)) : Prop := ∃ G : Grp (Over _), IsProper G.X.hom ∧
+  Nonempty (A.toGrp ≅ (Over.pullback (w756521 (w.valuation K).valuationSubring.subtype)).mapGrp.obj G)
+
+def w205631 (b n : ℕ) : Prop := A.v931964 ≤ b ∧ ∀ w, (n.factorial : 𝓞 K) ∉ w.asIdeal → A.w966096 w
+
+structure w874488 (m : ℕ) where
+  domain : Fin m → A.X.left.Opens
+  ratio : ∀ j, Fin m → Γ(A.X.left, domain j)
+  affine : ∀ j, IsAffineOpen (domain j)
+  cover : ⨆ j, domain j = ⊤
+  w614925 : ∀ j, ratio j j = 1
+  inf_eq : ∀ i j, domain j ⊓ domain i = A.X.left.basicOpen (ratio j i)
+  ratio_mul : ∀ (R : Type) [CommRing R] (P : Spec (.of R) ⟶ A.X.left) i j k, ⊤ ≤ P ⁻¹ᵁ domain i → ⊤ ≤ P ⁻¹ᵁ domain j →
+    v080867 P _ (ratio j k) = v080867 P _ (ratio j i) * v080867 P _ (ratio i k)
+  generate : ∀ j s, ∃ p : MvPolynomial (Fin m) K, ∀ (R : Type) [CommRing R] (e : K →+* R) (P : A.v294081 e),
+    ⊤ ≤ P.left ⁻¹ᵁ domain j → v080867 P.left (domain j) s = p.eval₂ e fun i => v080867 P.left _ (ratio j i)
+
+def w874488.w806029 {A : w864268 K} (c : A.w874488 m) (P : A.v294081 (algebraMap K v864631))
+    (y : Fin m → v864631) : Prop :=
+  ∃ j, ⊤ ≤ P.left ⁻¹ᵁ c.domain j ∧ IsUnit (y j) ∧ ∀ i, y i = y j * v080867 P.left _ (c.ratio j i)
+
+def w848504 (o : Fin m → v864631) (Z : Set (Fin m → v864631)) : Prop :=
+  ∃ c : A.w874488 m, c.w806029 1 o ∧ ∀ y, (∃ P, c.w806029 P y) ↔ y ≠ 0 ∧ y ∈ Z
+
+def w248542 (σ : K →+* ℂ) (Λ : AddSubgroup (Fin A.v931964 → ℂ)) : Prop :=
+  ∃ (u : _ →+ Additive (A.v294081 σ)) (U : _) (t : Fin A.v931964 → Γ(A.X.left, U)), u.ker = Λ ∧ Function.Surjective u ∧
+    (∀ V s, IsOpen {z | ⊤ ≤ (u z).toMul.left ⁻¹ᵁ V} ∧
+      DifferentiableOn ℂ (fun z => v080867 (u z).toMul.left V s) {z | ⊤ ≤ (u z).toMul.left ⁻¹ᵁ V}) ∧
+    ⊤ ≤ (u 0).toMul.left ⁻¹ᵁ U ∧ HasFDerivAt (fun z i => v080867 (u z).toMul.left U (t i)) (ContinuousLinearMap.id ℂ _) 0
+
+end w864268
+
+def w137641 (g : ℕ) : Type := {Ω : Matrix (Fin g) (Fin g) ℂ // Ω.IsSymm ∧ (Ω.map Complex.im).PosDef}
+
+def v610481 (Ω : w137641 g) : Set (Fin g → ℂ) := .range fun n : Fin g ⊕ Fin g → ℤ => fromCols Ω.1 1 *ᵥ fun j => (n j : ℂ)
+
+def w957564 (Λ : AddSubgroup (Fin g → ℂ)) (Ω : w137641 h) : Prop := ∃ (N : Matrix (Fin h) (Fin g) ℂ)
+  (Q : Matrix (Fin g) (Fin h) ℂ), Q * N = 1 ∧ (∀ z ∈ Λ, N *ᵥ z ∈ v610481 Ω) ∧ ∀ z ∈ v610481 Ω, Q *ᵥ z ∈ Λ
+
+def v665085 (Λ : AddSubgroup (Fin g → ℂ)) (Ω : w137641 g) (k : ℕ) : Prop := ∃ N : Matrix (Fin g) (Fin g) ℂ, N.det ≠ 0 ∧
+  (∀ z, N *ᵥ z ∈ Λ → z ∈ v610481 Ω) ∧ ∀ z ∈ v610481 Ω, k • N *ᵥ z ∈ Λ
+
+noncomputable def w252331 (Ω : w137641 g) (c : (Fin g → Fin 8) × (Fin g → Fin 8)) : ℂ :=
+  ∑' n : Fin g → ℤ, Complex.exp (Real.pi * Complex.I * ((fun i => n i + ((c.1 i : ℕ) : ℂ) / 8) ⬝ᵥ
+    (Ω.1 *ᵥ (fun i => n i + ((c.1 i : ℕ) : ℂ) / 8) + fun i => ((c.2 i : ℕ) : ℂ) / 4)))
+
+def w202907 (Ω : w137641 g) (D : ℕ) (H : ℝ) : Prop := ∃ (L : w186652) (_ : NumberField L) (i : L →+* ℂ) (y : _ → L)
+  (κ : ℂ), w252331 Ω = κ • (i ∘ y) ∧ finrank ℚ L ≤ D ∧ logHeight y ≤ H
+
+def v849713 (c : ℕ × ℕ × ℕ → ℕ) : Prop := ∀ (K : w186652) [NumberField K] (A : w864268 K) (S : Finset _) σ Λ k,
+  (∀ w ∉ S, A.w966096 w) → A.w248542 σ Λ → k ≠ 0 → let D := c (A.v931964, finrank ℚ K, k)
+    let H := D * (∑ w ∈ S, Real.log (Ideal.absNorm w.asIdeal) + Real.log |(discr K : ℝ)| + 1)
+    (∃ Ω : w137641 (8 * A.v931964), w957564 Λ Ω ∧ w202907 Ω D H) ∧ ∀ Ω, v665085 Λ Ω k → w202907 Ω D H
+
+def v721114 (b n : ℕ) (K : w186652) [NumberField K] : Prop := finrank ℚ K ≤ min b n ∧ (discr K).natAbs ≤ n
+
+def w990486 [NumberField K] (H : ℕ) (L : List (List ℤ)) (x : K) : Prop :=
+  logHeight₁ x ≤ H ∧ ∃ l ∈ L, (∃ a ∈ l, a ≠ 0) ∧ l.foldr (fun (a : ℤ) s => a + x * s) 0 = 0
+
+variable (β : ℕ → ℕ)
+
+def w161533 : Prop := ∃ (H : ℕ → ℕ) (L : ℕ → List (List ℤ)), Computable H ∧ Computable L ∧
+  ∀ n (K : w186652) [NumberField K] (A : w864268 K), v721114 (β n) n K → A.w205631 (β n) n →
+    ∃ m ≤ H n, ∃ d ≤ H n, ∃ (o : Fin m → K) (F : Set ((Fin d → Fin m) → K)), (∀ i, w990486 (H n) (L n) (o i)) ∧
+      (∀ Q ∈ F, ∀ t, w990486 (H n) (L n) (Q t)) ∧ A.w848504 (o ·) {y | ∀ Q ∈ F, ∑ t, Q t * ∏ j, y (t j) = 0}
+
+def v028199 : Prop := ∃ H : ℕ → ℕ, Computable H ∧ ∀ n (K : w186652) [NumberField K], v721114 (β n) n K →
+  ∃ l : List (w864268 K), l.length ≤ H n ∧ ∀ A : w864268 K, A.w205631 (β n) n →
+    ∃ B ∈ l, Nonempty (A.toGrp ≅ B.toGrp)
+
+def w133993 : Prop := ∃ H : ℕ → ℕ, Computable H ∧
+  ∀ n (K : w186652) [NumberField K] (A : w864268 K) σ Λ, v721114 (β n) n K → A.w205631 (β n) n →
+    A.w248542 σ Λ → ∃ Ω, v665085 Λ Ω (H n).factorial ∧ w202907 Ω (H n) (H n)
+
+def w731238 : Prop := (∀ (K : w186652) [NumberField K] (A : w864268 K), (∀ w, A.w967867 w → A.w966096 w) ∧
+  {w | ¬ A.w966096 w}.Finite ∧ (∀ σ, ∃ Λ, A.w248542 σ Λ) ∧
+    ∀ (B : w864268 K) m o (Z : Set (Fin m → _)), A.w848504 o Z → B.w848504 o Z → Nonempty (A.toGrp ≅ B.toGrp)) ∧
+  ∀ g, ∃ (K : w186652) (_ : NumberField K) (A : w864268 K), A.v931964 = g ∧
+    ∃ σ Λ Ω, A.w248542 σ Λ ∧ v665085 Λ Ω 1
+
+def v918386 : Prop := w731238 ∧
+  (w313156.v878938 → (∃ c, v849713 c) ∧ ∀ b, w161533 (fun _ => b) ∧ v028199 (fun _ => b) ∧ w133993 fun _ => b) ∧
+  (w313156.w547078 → (∃ c, Computable c ∧ v849713 c) ∧ w161533 id ∧ v028199 id ∧ w133993 id)
+
+def w807485 (x : List v864631 × List (List (v864631 × List ℕ))) (A : w864268 K) : Prop :=
+  (∀ a ∈ x.1, a ∈ K) ∧ (∀ Q ∈ x.2, ∀ t ∈ Q, t.1 ∈ K) ∧
+    A.w848504 x.1.get {y | ∀ Q ∈ x.2, (Q.map fun t => t.1 * (t.2.map ((List.ofFn y).getD · 0)).prod).sum = 0}
+
+def w162278 [Primcodable v864631] : Prop := ∃ L : v864631 × ℕ → List _, Computable L ∧
+  ∀ α n [NumberField ℚ⟮α⟯], 2 ≤ n → v721114 (β n) n ℚ⟮α⟯ →
+    (∀ x ∈ L (α, n), ∃ A : w864268 ℚ⟮α⟯, A.w205631 (β n) n ∧ w807485 x A) ∧
+      ∀ A : w864268 ℚ⟮α⟯, A.w205631 (β n) n → ∃ x ∈ L (α, n), w807485 x A
+
+def w196296 [Primcodable v864631] : Prop :=
+  (Computable₂ fun a b : v864631 => a + b) ∧ Computable₂ fun a b : v864631 => a * b
+
+def w910376 : Prop := (∃ _ : Primcodable v864631, w196296) ∧ ∀ [Primcodable v864631],
+  w196296 → (w313156.v878938 → ∀ b, w162278 fun _ => b) ∧ (w313156.w547078 → w162278 id)
+
+end w523715

@@ -1,0 +1,26 @@
+import P.M39117
+import P.M86607
+import P.M89441
+import P.M84500
+set_option synthInstance.maxSize 9999
+set_option exponentiation.threshold 999
+set_option linter.all false
+variable [w399838.w814828.w028937]
+set_option autoImplicit false
+namespace w581521.w380013.X
+theorem w424824 (w874362 : w476069.w334230) (w255345 : w205585) (w292208 : w824948) : w386815 (w185926 := (w399838.Y.v836415 7)) (Sₜ := w399838.Y.w632472.top) w539071 := w581521.w380013.X.w386815.up ( w749474.mono fun e h3 _ _ _ _ _ m f =>
+  let ⟨_, s⟩ := w569985 f; let ⟨v, u, t⟩ := B.w214139 s f.2.1 (B.w014646.1 (B.w717527 h3 w874362 w255345 m))
+  ⟨v, B.w789335 w292208 e.hH.1 (e.hH.2.1.symm ▸ u), t.symm ▸ rfl⟩)
+variable (ty : w372996) (nat : w123242) (w656176 : w186554) (fb : w010274) (w : w460388)
+include ty nat w656176 fb w
+theorem w156359 : w223634 := w083906 (w422338 ty nat w656176 fb w)
+theorem w413182 (w599590 : w755299) : w450873 → w030203 → w324113 := w100029 (w422338 ty nat w656176 fb w) (w494517 w w599590)
+variable (w105050 : w300258) (w005201 : w303756) (w292812 : w899183)
+include w105050 w005201 w292812
+variable (w756910 : w732125) (w520074 : w059330) (den : w522381)
+include w756910 w520074 den
+theorem w292577 : w008462 → w454640 := w906493 (w855462 (w445209 (w422338 ty nat w656176 fb w) w105050 w005201) w292812 w756910 w520074 den)
+theorem w328090 : w008462 → w450873 → w030203 → w843167 → w429244 := w569551 (w855462 (w445209 (w422338 ty nat w656176 fb w) w105050 w005201) w292812 w756910 w520074 den)
+theorem w563650 (exs : w008462) (w042884 : w030203) (w599590 : w755299) (aut : w476069.w271660) (w874362 : w476069.w334230) (w255345 : w205585) (w292208 : w824948) : w420433 :=
+  w466777 (w855462 (w445209 (w422338 ty nat w656176 fb w) w105050 w005201) w292812 w756910 w520074 den) exs w042884 (w494517 w w599590) (w452280 (w422338 ty nat w656176 fb w) aut) (w424824 w874362 w255345 w292208)
+end w581521.w380013.X

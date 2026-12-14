@@ -1,0 +1,125 @@
+import P.M19687
+import P.M65696
+import P.M14770
+import P.M32173
+import P.M91185
+import P.M33512
+import P.M14058
+import P.M22957
+import P.M64576
+import P.M57653
+import P.M17012
+import P.M26604
+import P.M86881
+import P.M63678
+import P.M92170
+import P.M38696
+import P.M27258
+import P.M78643
+import P.M55206
+import P.M70733
+import P.M04272
+import P.M63929
+import P.M52282
+import P.M37402
+import P.M59977
+import P.M28782
+import P.M77599
+import P.M22125
+import P.M34192
+import P.M63502
+import P.M28604
+import P.M92221
+import P.M67123
+import P.M91134
+import P.M10335
+import P.M20422
+import P.M15170
+import P.M21601
+import P.M93475
+import P.M32769
+import P.M40324
+import P.M07313
+import P.M75932
+import P.M95452
+import P.M99837
+import P.M26004
+import P.M32902
+import P.M88282
+import P.M39350
+import P.M18205
+import P.M36561
+import P.M44029
+import P.M54239
+import P.M40036
+import P.M15699
+import P.M50632
+import P.M70092
+import P.M34396
+import P.M74452
+
+namespace w439130.E.w816080
+
+theorem w652370 : w836271 where
+  w814129 := w515940
+  w758559 := w509832
+  w634836 := w895203
+  w667653 := w633035
+  w632069 := w354219
+  w223887 := w665506
+  w806775 := w083213
+  w693471 := w493073
+  w400779 := w656143
+  w433432 := w188490
+  w679892 := w378150
+  w257786 := w162663
+  w345452 := w270752
+  w868444 := w270583
+  upperBound := w468892
+  w190135 := w549109
+  w850199 := w579321
+  w497169 := w642009
+  w514295 := w872704
+  w322754 := w230969
+  w915770 := w885131
+  w664530 := w293919
+  w572488 := w341749
+  w680446 := w907385
+  w187365 := w533089
+  w706993 := w768730
+  w623706 := w278629
+  w930478 := w943989
+  w384570 := w272708
+  w235250 := w477296
+  w577953 := w118893
+  w430959 := w220075
+  w476028 := w891098
+  w641850 := w790557
+  w174446 := w707226
+  w343190 := w826987
+  w190585 := w178223
+  w061185 := w703825
+  w678402 := w624552
+  w267716 := w892042
+  w855470 := w381620
+  w791201 := w614420
+  w907312 := w565616
+  w060396 := w327784
+  corner := w669479
+  w295837 := w235320
+  w751383 := w539748
+  congruence := w443730
+  liouville := w477852
+  reduction := w358047
+  w968613 := w192609
+  w686176 := w456246
+  w490001 := w152318
+  w255193 := w168858
+  w247256 := w417016
+  w901489 := w638229
+
+theorem w837493 : w541061.w470919 w933082 := w598768 G.w148654 w763812 w652370
+
+theorem w009444 : w537860 w933082 := w541061.w873459 w933082 w837493
+
+end w439130.E.w816080

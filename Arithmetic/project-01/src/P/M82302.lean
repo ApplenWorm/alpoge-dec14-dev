@@ -1,0 +1,34 @@
+import P.M01710
+import P.M24301
+import P.M14565
+import P.M19168
+import P.M20381
+import P.M97884
+import P.M85272
+import P.M23240
+import P.M64089
+import P.M17231
+import P.M72563
+import P.M14237
+import P.M40589
+import P.M09028
+import P.M73004
+import P.M86263
+import P.M21228
+import P.M56654
+import P.M50029
+import P.M60958
+import P.M01916
+set_option autoImplicit false
+
+namespace w858682
+open w488568
+
+theorem v713283 : w759576 := Z.w292663 (w652122.w225675 w882135.w768951 v036057) (G.w683317 w114293.det) (w638482.w375114 w882135.w234448) M.w763651
+  (P.w042049 w139207.w301740 v784864 w944558.v675756 (w207268.v569334 v784864 w944558.w972899) (w105255.ht v784864 w095070 (Val.v807956 v784864 w466249.w761449) w338377.w573453 w114293.w565990 w466249.w272836))
+  (w139207.v054026 w114293.det) (w200878.v676901 w882135.w234448)
+theorem small : v721114 := Z.top (G.v040221 v036057) v713283
+theorem v656763 : v419420 := Z.v656763 small
+theorem w938749 : w551207 := Z.w938749 small
+
+end w858682

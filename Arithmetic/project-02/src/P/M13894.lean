@@ -1,0 +1,14 @@
+import P.M58621
+import P.M85789
+import P.M91356
+import P.M98281
+import P.M95463
+import P.M65371
+
+namespace w439130.w285463
+open w705092.Field
+
+theorem w436464 : w900437 := ⟨w300907, w084354.w025467 w300907, w246480,
+  w922372 w300907 w246480 (w705092.Field.w743845 w300907 w246480)⟩
+
+end w439130.w285463

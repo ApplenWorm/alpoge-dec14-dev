@@ -1,0 +1,171 @@
+import P.M84305
+import P.M02669
+import P.M69350
+import P.M52770
+import P.M82599
+import P.M82501
+import P.M06352
+import P.M36365
+import P.M51993
+import P.M25348
+import P.M98014
+import P.M06628
+import P.M98127
+import P.M33015
+import P.M20559
+import P.M47306
+import P.M95650
+import P.M29762
+import P.M74925
+import P.M18718
+import P.M02282
+import P.M26063
+import P.M59589
+import P.M34151
+import P.M95549
+import P.M28060
+import P.M94956
+import P.M02214
+import P.M00380
+import P.M58738
+import P.M89869
+import P.M58248
+import P.M26726
+import P.M58800
+import P.M41484
+import P.M08663
+import P.M18879
+import P.M48853
+import P.M75230
+import P.M42225
+import P.M42789
+import P.M06624
+import P.M86942
+import P.M72819
+import P.M16798
+import P.M32021
+import P.M31344
+import P.M90577
+import P.M78810
+import P.M25289
+import P.M25957
+import P.M77350
+import P.M46132
+import P.M16667
+import P.M49005
+import P.M73756
+import P.M99195
+import P.M85381
+import P.M76632
+import P.M62606
+import P.M63164
+import P.M73021
+import P.M01014
+import P.M20813
+import P.M31577
+import P.M73439
+import P.M02809
+import P.M23818
+import P.M49586
+import P.M38031
+import P.M79705
+import P.M88071
+import P.M60547
+import P.M03720
+import P.M76966
+import P.M89832
+import P.M20308
+import P.M12037
+import P.M98754
+import P.M53509
+import P.M40532
+import P.M74038
+
+namespace w439130.w902588.w984841
+
+theorem w652370 : w836271 where
+  w057063 := w656583
+  w643134 := w560496
+  w458015 := w237021
+  w063169 := w502488
+  w306441 := w619697
+  w919131 := w832546
+  w334939 := w770816
+  w144085 := w340131
+  w627070 := w446873
+  w758007 := w425910
+  w850148 := w652028
+  w880657 := w631570
+  w694446 := w957803
+  w782033 := w894700
+  w869219 := w403630
+  w536508 := w278519
+  w177437 := w811887
+  w176745 := w276243
+  w710818 := w876175
+  w774749 := w577838
+  w379829 := w741790
+  w438555 := w467724
+  w692448 := w281982
+  w129248 := w871383
+  w678274 := w137193
+  w962134 := w501042
+  w828880 := w003161
+  w984788 := w488555
+  w691051 := w661622
+  w185781 := w577119
+  w833328 := w366586
+  w795838 := w501599
+  w816063 := w452064
+  w133577 := w198600
+  w193544 := w172826
+  w892100 := w466119
+  w692768 := w244139
+  w149040 := w973544
+  w079139 := w526570
+  w754096 := w118319
+  w015804 := w934179
+  w721001 := w531893
+  w989911 := w768738
+  w516574 := w210909
+  w517567 := w245742
+  w882613 := w604209
+  w099639 := w749277
+  w120954 := w976553
+  w784630 := w736454
+  w598279 := w959835
+  w467959 := w908755
+  w190935 := w540578
+  w141008 := w629539
+  w712594 := w693287
+  w433737 := w982189
+  w382452 := w478067
+  w917523 := w462726
+  w143507 := w455487
+  w236517 := w930642
+  w114141 := w012849
+  w037110 := w055641
+  w712684 := w693587
+  w669472 := w413988
+  w754437 := w661911
+  w431020 := w116570
+  w087165 := w711729
+  w648291 := w669969
+  w115556 := w803392
+  w665679 := w441176
+  w586633 := w378450
+  w186113 := w683188
+  w309912 := w880882
+  w179814 := w159654
+  w649234 := w246447
+  w325525 := w696232
+  w207863 := w704065
+  w584134 := w263882
+  w295955 := w486652
+  w699904 := w504462
+  w445241 := w398464
+  w130350 := w606513
+
+theorem done : w325526 → w900823 → w290191 ∧ v381901 ∧ w740959 := v524025 w652370
+
+end w439130.w902588.w984841

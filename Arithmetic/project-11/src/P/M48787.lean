@@ -1,0 +1,15 @@
+import P.M22911
+import P.M60654
+import P.M72871
+
+noncomputable section
+
+namespace w403962.w683092
+
+theorem w658903 : w516825 :=
+  ⟨w574378, w210938, w223009, w684095,
+    w111468, w585814, w169732, w275075, w217423,
+    w653968, w628358, w057476, w272364,
+    w536628⟩
+
+end w403962.w683092

@@ -1,0 +1,121 @@
+import P.M84879
+import P.M62269
+import P.M73640
+import P.M89197
+import P.M42358
+import P.M76505
+import P.M19800
+import P.M02415
+import P.M38842
+import P.M41369
+import P.M41643
+import P.M72704
+import P.M71745
+import P.M42217
+import P.M41204
+import P.M25472
+import P.M77951
+import P.M49068
+import P.M59479
+import P.M32323
+import P.M98369
+import P.M78950
+import P.M20728
+import P.M37395
+import P.M07822
+import P.M94012
+import P.M95817
+import P.M00986
+import P.M02342
+import P.M63965
+import P.M28686
+import P.M31347
+import P.M81548
+import P.M21805
+import P.M51711
+import P.M50567
+import P.M56944
+import P.M92613
+import P.M50819
+import P.M45331
+import P.M10388
+import P.M21261
+import P.M90790
+import P.M37442
+import P.M45385
+import P.M58824
+import P.M87582
+import P.M34561
+import P.M76827
+import P.M35231
+import P.M49195
+import P.M47907
+import P.M23414
+
+set_option autoImplicit false
+namespace w872523
+
+theorem w713147 : w023956 := P.w210557
+theorem w287145 : w733392 := P.w647828 w713147
+theorem w473200 : w615041 := P.w030254 w713147 w287145
+theorem w606613 : w243231 := P.v179057 w713147
+theorem w736075 : w664723 := P.v588094 w713147 w287145 w606613
+theorem w614715 : w627975 := P.w313001 w713147
+theorem w190465 : w369628 := P.v233583 w614715
+theorem w646825 : w000681 := P.w456092 w713147 w287145 w606613
+theorem w623472 : w687109 := P.w844389 w287145 w606613
+theorem w707996 : w804198 := P.tor
+theorem w169066 : w456900 := P.v121055 w614715
+theorem w785076 : w721387 := P.w373349
+theorem w822210 : w411545 := P.w270717
+theorem w333057 : w780492 := P.w171392
+theorem w362368 : w883958 := P.v040221 w822210
+theorem w915243 : w933428 := P.w750059 w287145 w606613 w333057
+theorem w472129 : w802107 := P.gen
+theorem w349124 : w181703 := P.v952775
+theorem w803973 : w007594 := P.v939934 w287145 w362368 w915243 w472129 w349124
+theorem w552883 : w771909 := P.w739387
+theorem w789159 : w453838 := P.v121985 w287145 w606613 w362368 w333057 w552883 w349124
+theorem w477995 : w008321 := P.w361913
+theorem w016920 : w228005 := P.v072991
+theorem w311705 : w906669 := P.w641078 w349124
+theorem w900509 : w243048 := P.rel
+theorem w414833 : w167898 := P.w125672 w900509 w349124
+theorem w512987 : w191386 := P.w314679 w606613 w349124
+theorem w928674 : w689192 := P.v005014
+theorem w203266 : w150023 := P.w375690 w362368 w512987 w915243 w472129 w928674 w349124
+theorem w655274 : w030980 := P.w496204
+theorem w178738 : w014681 := P.w783170
+theorem w789744 : w480319 := P.w672774 w713147
+theorem w211960 : w355281 := P.w362200 w713147 (w647707.w425920 ⟨⟩)
+theorem w849905 : w663842 := P.w397363
+theorem w361388 : w335341 := P.up
+theorem w008218 : w411425 := P.v163401
+theorem w502850 : w707379 := P.w578772
+theorem w949033 : w973064 := P.w906726
+theorem w160883 : w112912 := P.w225839
+theorem w179166 : w790012 := P.v412161
+theorem w339984 : w613787 := P.w933038
+theorem w395860 : w731238 := P.w951711
+theorem w806415 : w518261 := P.w720009 w395860
+theorem w645705 : w846000 := P.w676138 w713147
+theorem w805454 : w316072 := P.w455305 w713147
+theorem w282598 : w013658 := P.v957874
+theorem w883548 : w905015 := P.w831843 w713147 w282598
+theorem w938901 : w674062 := P.w380683 w713147 w282598
+theorem w891408 : w611709 := P.w745928 w282598
+theorem w379524 : w907607 := P.w083164 w713147
+theorem w935217 : w453472 := P.w443008
+theorem w926195 : w772755 := ⟨w287145, w473200, w736075, w190465, w646825, w623472, w707996, w169066, w785076, w803973,
+  w789159, w349124, w311705, w414833, w512987, w203266, w655274, w178738, w789744, w211960⟩
+theorem w433116 : w130799 := ⟨w505831 w926195, w349124, w477995, w016920, w849905, w645705, w805454, w883548, w938901, w361388, w891408,
+  w379524, w008218, w935217, w502850, w949033, w160883, w179166, w339984, w806415⟩
+
+theorem w053387 : w251431 := w050250 w433116
+theorem w232100 : w177800 := w763725 w433116
+theorem w196243 : v227629 := w484720 w433116
+theorem w353915 (g : ℕ) : w630365.w307725 g fun _ => True :=
+  let ⟨K, n, X, _, _, _, _, _, _, d, _⟩ := w595962.w769606 g
+  ⟨K, n, ⟨@CategoryTheory.Grp.mk _ _ _ X.X X.grp, X.proper, X.integral⟩, d, trivial⟩
+
+end w872523

@@ -1,0 +1,9 @@
+import P.M34928
+import P.M32890
+
+namespace w439130.v262029.w374723.w410618
+open w439130.V.w618655
+
+theorem w494619 : w713627 := fun G hG _ G' h => w439130.w832602.w673938 G G' ⟨hG, h⟩
+
+end w439130.v262029.w374723.w410618

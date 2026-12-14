@@ -1,0 +1,50 @@
+import P.M14803
+import P.M13721
+import P.M96943
+import P.M77339
+import P.M70380
+import P.M94205
+import P.M78690
+import P.M99913
+import P.M57748
+import P.M36263
+import P.M25007
+import P.M08800
+import P.M84208
+import P.M60355
+import P.M86323
+import P.M69953
+import P.M05858
+import P.M32822
+import P.M94541
+import P.M99271
+import P.M40258
+import P.M04237
+import P.M66727
+import P.M70008
+import P.M28402
+import P.M46560
+import P.M76393
+import P.M63490
+
+namespace w439130.w197636
+open w439130.V.w052580 w439130.w777336
+
+theorem w784167 : (w762330 → w085488) ∧ (w989021 → w905754) :=
+  w743672 w052696 (w431038 w001613)
+    (w185554 (w074838 w993470 w974879) w745965
+      (w221877 (w185843 w693680
+        w072966 w514467)))
+    (fun _ _ _ => w684304) w207396
+    (w159721 v480369.sizes (w561113 v480369.sized)) w624317
+    (w858814 _ w624317)
+
+theorem w809274 : w085488 := w784167.1 w824586
+
+theorem w736305 : w316916 :=
+  w150433 (w982776 (w538884 w934060
+    w387224 w884930 w060455 w001613 w439284
+    w093331) w884930 w974879 w745965
+    w072966) _ w809274
+
+end w439130.w197636

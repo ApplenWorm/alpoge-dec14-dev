@@ -1,0 +1,40 @@
+module
+public import Mathlib
+
+@[expose] public section
+
+noncomputable section
+namespace w077334.w618655
+open MvPolynomial
+
+def v992012 (g : ℕ) {σ : Type} (P : MvPolynomial σ ℤ) : Prop :=
+  P.totalDegree ≤ g ∧ ∑ a ∈ P.support, (P.coeff a).natAbs ≤ 2 ^ g
+
+def w596923 (g : ℕ) {σ : Type} (q : Polynomial (MvPolynomial σ ℤ)) : Prop :=
+  q.natDegree ≤ g ∧ ∀ k, v992012 g (q.coeff k)
+
+def w536890 (e : ℕ) {σ F : Type} [CommRing F] (t : σ → F) : Prop :=
+  ∃ H : MvPolynomial σ ℤ, H ≠ 0 ∧ v992012 e H ∧ aeval t H = 0
+
+def w854558 (g : ℕ) {τ K : Type} [CommRing K] (y : τ → K) (x : K) : Prop :=
+  w536890 g fun o : Option τ => o.elim x y
+
+def w913216 (g : ℕ) {τ K : Type} [CommRing K] (w : τ → K) (x : K) : Prop :=
+  ∃ a b : MvPolynomial τ ℤ, v992012 g a ∧ v992012 g b ∧ aeval w b ≠ 0 ∧ aeval w b * x = aeval w a
+
+def w450958 : Prop := ∀ (σ τ : Type) (g g' : ℕ) (P Q : MvPolynomial σ ℤ),
+  (g ≤ g' → v992012 g P → v992012 g' P) ∧ v992012 g (0 : MvPolynomial σ ℤ) ∧ (∀ i : σ, v992012 1 (X i : MvPolynomial σ ℤ)) ∧
+  (∀ m : ℤ, m.natAbs ≤ 2 ^ g → v992012 g (C m : MvPolynomial σ ℤ)) ∧ (v992012 g P → v992012 g (-P)) ∧
+  (v992012 g P → v992012 g Q → v992012 (g + 1) (P + Q)) ∧ (v992012 g P → v992012 g' Q → v992012 (g + g') (P * Q)) ∧
+  (v992012 g P → ∀ k, v992012 (k * g) (P ^ k)) ∧ (v992012 g P → ∀ i, v992012 (2 * g) (pderiv i P)) ∧
+  (v992012 g P → ∀ f : σ → τ, v992012 g (rename f P)) ∧ (v992012 g P → P.support.card ≤ 2 ^ g) ∧
+  (v992012 g P → ∀ f : σ → MvPolynomial τ ℤ, (∀ i, v992012 g' (f i)) → v992012 (g + g * g') (aeval f P)) ∧
+  (∀ (s : Finset τ) (f : τ → MvPolynomial σ ℤ), (∀ i ∈ s, v992012 g (f i)) →
+    v992012 (g + s.card) (∑ i ∈ s, f i) ∧ v992012 (s.card * g) (∏ i ∈ s, f i)) ∧
+  (∀ [Fintype τ] [DecidableEq τ] (M : Matrix τ τ (MvPolynomial σ ℤ)), (∀ i j, v992012 g (M i j)) →
+    v992012 (Fintype.card τ * (g + Fintype.card τ)) M.det) ∧
+  (∀ R : MvPolynomial (σ ⊕ τ) ℤ, v992012 g R → ∀ a, v992012 g ((sumAlgEquiv ℤ σ τ R).coeff a)) ∧
+  (∀ R : MvPolynomial (Option σ) ℤ, v992012 g R → w596923 g (optionEquivLeft ℤ σ R)) ∧
+  ∀ R : MvPolynomial (Option σ) ℤ, w596923 g (optionEquivLeft ℤ σ R) → v992012 (2 * g + 1) R
+
+end w077334.w618655

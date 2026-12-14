@@ -1,0 +1,47 @@
+import P.M63085
+import P.M98669
+import P.M03547
+import P.M97642
+import P.M49615
+import P.M67116
+import P.M94895
+import P.M25859
+import P.M14466
+import P.M33321
+import P.M94619
+import P.M98254
+import P.M54583
+import P.M67555
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace w018216
+
+theorem v568754.w913308 : v568754.w238049 where
+  m0 := M.w776136
+  m1 := M.w187230
+  w066881 := M.w481962
+  w894543 := v568754.w894543
+  w258653 := M.w309309
+  w743280 := M.w880060
+  w399601 := M.w112995
+  w617312 := M.w048621
+  w708603 := M.w761269
+  w844132 := M.w420051
+  w475316 := M.w644160
+  w745251 _ := M.w064545
+  f1 := v568754.v414535
+  f2 := v568754.v725549
+  w270089 := v568754.w270089
+  w896826 := v568754.w896826
+  w493812 := v568754.w493812
+  w207706 := v568754.w207706
+
+theorem w920414 (de : ℕ) : w576900 de := v568754.w256891 v568754.w137436 v568754.w913308 de
+
+theorem w599685 (de : ℕ) : w790083 de :=
+  have w894543 := v568754.w894543 M.w776136 (M.w481962 C.w063494 M.w776136)
+  v568754.w798317 M.w776136 w894543 (v568754.w493812 w894543 (M.w309309 M.w776136 w894543)) de (w920414 de)
+
+end w018216

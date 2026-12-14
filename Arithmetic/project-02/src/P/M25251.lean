@@ -1,0 +1,40 @@
+import P.M13677
+import P.M00971
+import P.M69399
+import P.M48524
+import P.M69920
+import P.M80310
+import P.M20663
+import P.M63073
+import P.M12882
+import P.M72317
+import P.M26708
+import P.M21550
+import P.M98356
+import P.M86918
+import P.M53731
+import P.M29302
+import P.M63271
+import P.M08074
+import P.M07274
+import P.M59565
+import P.M39267
+import P.M68964
+import P.M06442
+import P.M17557
+import P.M73506
+import P.M18544
+import P.M71045
+import P.M87821
+import P.M03179
+import P.M15679
+import P.M73684
+
+namespace w439130.w902588.w647378
+
+theorem done : w325526 → v436139 → (Core → v475981) ∧ w080846 ∧ w453361 :=
+  v524025 w955734 w050806 w749697 w658357 w801989 w193816 w964340 w241089 w037487 w320330 w166787 w038796
+    w111998 w666968 w961877 w713793 w017257 w082976 w471884 w636930 w690952 w504682 w232814
+    w869050 w458487 w728561 w246773 w793632 w624220 w445505
+
+end w439130.w902588.w647378

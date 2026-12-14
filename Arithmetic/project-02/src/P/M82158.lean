@@ -1,0 +1,74 @@
+import P.M01783
+import P.M56810
+import P.M13718
+import P.M02310
+import P.M43870
+import P.M31002
+import P.M86172
+import P.M50042
+import P.M48365
+import P.M60699
+import P.M33076
+import P.M16146
+import P.M87346
+import P.M78485
+import P.M05567
+import P.M52292
+import P.M44690
+import P.M32052
+import P.M14371
+import P.M17495
+import P.M57814
+import P.M63262
+import P.M88217
+import P.M87337
+import P.M45501
+import P.M58452
+import P.M88717
+import P.M27569
+import P.M96668
+import P.M58023
+import P.M64899
+import P.M41001
+import P.M11264
+import P.M79591
+import P.M63531
+import P.M15230
+import P.M69300
+import P.M10004
+import P.M16136
+import P.M66949
+import P.M23557
+import P.M10023
+import P.M40890
+import P.M53382
+import P.M58317
+import P.M75317
+import P.M39418
+import P.M53360
+import P.M75760
+
+namespace w439130.w893729.v024315
+
+theorem w570199 (k : w032377) (w265582 : w606030) (w743629 : w440473.w420940) : w386538.v119115 :=
+  have w881442 := w401914 k
+  have w731930 := w002132 k w265582
+  have keep := w573197 k w265582
+  have can := w853310 k w265582
+  have w574403 := w338555 k
+  have w301740 := w744437 k w265582 w574403
+  have w907786 := w310985 k w265582 can (w214834 k w265582) w574403 w301740
+  { k := k, w265582 := w265582, gen := w784236, w488897 := w158705 k, w529383 := w663048 k, w630835 := w021636 k
+    flags := w240382 k (w865705 k (w021636 k)) (w351710 k) (w686627 k w265582 w881442), w881442 := w881442
+    w225906 := w442297 k w265582, w287394 := w985125 k w265582 w784236
+    thin := w605818 k w265582 w784236 (w195060 w743629 w384411 w523367), flag := w818078 k w265582 w784236
+    w018851 := w882224 k w265582 w784236, twist := w731930, w016175 := can, mean := w633706 k w265582
+    adapted := w024372 k w265582 (w633706 k w265582), frames := w469570 k w265582 (w633706 k w265582) (w126933 k w265582)
+    w022751 := w241206 k w265582 (w113082 k w265582 w731930) keep, span := w679490 k w265582 keep, ideal := w492600 k w265582
+    w721986 := w396289 k w265582 w731930 (w679490 k w265582 keep) (w492600 k w265582) (w594845 k w265582), w745534 := w494427 k w265582 can
+    zeros := w379266 k w265582, w486707 := w932560 k, w370779 := w264464 k w265582, closure := w165303 k
+    w929870 := w634338 k, w914355 := w770758 k, bounded := w756273 k w265582 w574403
+    w262378 := w585617 k w265582 w574403, glue := w046060 k, w312279 := w214834 k w265582, w251863 := w960754, w574403 := w574403
+    w038159 := w301740, w281403 := w907786, vert := w170612 k (w165303 k) w574403 (w344050 k w960754 w574403 (w488027 k w265582 w574403)) w301740 w907786 }
+
+end w439130.w893729.v024315

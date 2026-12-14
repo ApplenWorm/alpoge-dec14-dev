@@ -1,0 +1,42 @@
+import P.M80078
+import P.M45668
+import P.M67226
+import P.M42441
+import P.M28132
+import P.M54371
+import P.M44383
+import P.M23819
+import P.M91683
+import P.M84141
+import P.M57268
+import P.M01445
+import P.M67498
+
+noncomputable section
+namespace w439130.w056610
+
+open w439130.V w439130.V.w618655 w439130.V.w214750 w351061
+
+theorem w246461 (w810432 : v518328.w585111) (transfer : v518328.w085989)
+    (sections : w805659.w101074) (w109543 : w011933)
+    (w421671 : w211980) : v689195 :=
+  (v569708 w810432 transfer sections w109543 w962329 w451230 w297602 w875029
+    w429650 w838851 w942611).1 w421671
+
+theorem w388078 (w810432 : v518328.w585111) (transfer : v518328.w085989)
+    (sections : w805659.w101074) (w109543 : w011933)
+    (w421671 : w313652) : w564828 :=
+  (v569708 w810432 transfer sections w109543 w962329 w451230 w297602 w875029
+    w429650 w838851 w942611).2 w421671
+
+theorem w537848 (h : v689195) : w620450 ∧ w604355 :=
+  ⟨(w851182 w067544 w685127).1 h.2.1, (w851182 w067544 w685127).2.2 h.2.2.1⟩
+
+theorem w712305 (good : w767388 w093235) (h : w564828) : w818979 :=
+  (w851182 w067544 w093235).2.1 good h.2.1
+
+theorem w150405 (named : v861911.w451509) (bound : v861911.w990257)
+    (h : w313156.w299671 w723117 fun g d => w723117 (g + d)) : w274153 :=
+  ⟨w433487, w498015, w685096 w328506 named bound h⟩
+
+end w439130.w056610

@@ -1,0 +1,8 @@
+import P.M52355
+import P.M58971
+
+namespace w439130.w440473
+
+theorem w985433 : w420940 := w928540.w402300 w691679.w147919
+
+end w439130.w440473

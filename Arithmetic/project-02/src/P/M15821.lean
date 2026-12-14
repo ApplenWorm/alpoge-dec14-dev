@@ -1,0 +1,92 @@
+import P.M78609
+import P.M94879
+import P.M91072
+import P.M91738
+import P.M16275
+import P.M32801
+import P.M08277
+import P.M34028
+import P.M00455
+import P.M13616
+import P.M88812
+import P.M49286
+import P.M55139
+import P.M99290
+import P.M84639
+import P.M98339
+import P.M99157
+import P.M63333
+import P.M74151
+import P.M18523
+import P.M83366
+import P.M52741
+import P.M40591
+import P.M43742
+import P.M17817
+import P.M82659
+import P.M50851
+import P.M17491
+import P.M72593
+import P.M00586
+import P.M52750
+import P.M83170
+import P.M26749
+import P.M78695
+import P.M78979
+import P.M86268
+import P.M17226
+import P.M61064
+import P.M66269
+import P.M77639
+import P.M24883
+import P.M85477
+import P.M27920
+import P.M48631
+import P.M78786
+import P.M44733
+import P.M81719
+import P.M19524
+import P.M45355
+import P.M27377
+import P.M25454
+import P.M90915
+import P.M72624
+import P.M42195
+import P.M92862
+import P.M99260
+import P.M02378
+import P.M41058
+import P.M26745
+import P.M76148
+import P.M87761
+import P.M25310
+import P.M51736
+import P.M41244
+import P.M03689
+import P.M22664
+import P.M20342
+import P.M12927
+import P.M23060
+import P.M82958
+import P.M40942
+import P.M15651
+import P.M17653
+import P.M23161
+import P.M52099
+import P.M11944
+import P.M94597
+import P.M56789
+
+namespace w439130.w618655
+
+theorem w652370 : w836271 :=
+  ⟨w393531, w101226, w752112, w941708, w502314, w547211, w255749, w516669, w400707, w149707,
+    w672547, w816428, w329704, w058594, w858122, w958836, w133114, w240587, w031340, w635045,
+    w346374, w764604, w804528, w213738, w014231, w945949, w632517, w837032, w778759,
+    w604204, w573049, w761696, w684431, w704786, w529141, w902554, w850527, w909643, w289676,
+    w725522, w460585, w771215, w307627, w579879, w957156, w158430, w207655, w899845, w159177, w457091,
+    w758354, w479920, w569436, w928458, w841126, w961752, w086404, w224706, w410131,
+    w414512, w144576, w651836, w783270, w407103, w676810, w726006, w332759, w415989,
+    w811143, w507162, w153632, w458228, w395712, w701530, w173494, w413277, w905454⟩
+
+end w439130.w618655

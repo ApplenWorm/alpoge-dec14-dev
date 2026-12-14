@@ -1,0 +1,28 @@
+import P.M53203
+import P.M10011
+import P.M46372
+import P.M66303
+import P.M01074
+import P.M21947
+import P.M16453
+import P.M13563
+import P.M65842
+import P.M22566
+import P.M62548
+import P.M49647
+import P.M18486
+import P.M56644
+import P.M00930
+import P.M82371
+import P.M49371
+import P.M40515
+
+namespace w403962.w820376.v477383
+
+theorem w234184 : w820376.w552837.w055664 :=
+  w020501 ⟨w975100, w444820, v479796, w780225,
+    w325973, w922357, w071665, w617173, w520816, w477998, w346697,
+    w182030, w376496, w152639, w358618,
+        w763029⟩ w003258.w086888
+
+end w403962.w820376.v477383

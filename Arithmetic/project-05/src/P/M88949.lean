@@ -1,0 +1,16 @@
+import P.M06603
+import P.M67475
+import P.M07858
+import P.M50054
+import P.M83304
+import P.M77289
+import P.M77768
+import P.M02898
+
+namespace w439130.v861911
+
+theorem w731394 : w028464 := fun hN =>
+  v006515.w817821 hN v006515.w250784 v006515.w723716 v006515.w677580 v006515.w326619
+    v006515.w423654 v006515.w177110
+
+end w439130.v861911

@@ -1,0 +1,8 @@
+import P.M20961
+
+namespace w439130.w078010
+open w439130.V.v817492
+
+def w983436 : Prop := w575420 → w515276
+
+end w439130.w078010

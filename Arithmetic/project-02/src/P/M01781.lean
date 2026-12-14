@@ -1,0 +1,26 @@
+import P.M74211
+import P.M98300
+import P.M59630
+import P.M35426
+import P.M35092
+import P.M77006
+import P.M82007
+import P.M90174
+import P.M78524
+import P.M10712
+import P.M01105
+import P.M84858
+import P.M53782
+import P.M58006
+import P.M87903
+import P.M05520
+
+noncomputable section
+namespace w439130.w906888.w565755
+open w439130.w906888
+
+theorem w001472 : w257092 :=
+  w200813 w481549 w072237 w559507 w008703 w529553 w856879 w492899 w689555 w039581
+    w945047 w232082 w714345 w311178 w051482 w181402
+
+end w439130.w906888.w565755

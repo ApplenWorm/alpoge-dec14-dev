@@ -1,0 +1,52 @@
+import P.M45779
+import P.M66505
+import P.M86581
+import P.M58593
+import P.M59401
+import P.M23760
+import P.M48197
+import P.M25176
+import P.M39399
+import P.M81995
+import P.M85949
+import P.M88163
+import P.M87007
+import P.M69886
+import P.M13839
+import P.M84444
+import P.M73129
+import P.M42584
+import P.M74720
+import P.M40858
+import P.M47157
+import P.M68014
+import P.M73968
+import P.M73760
+import P.M65751
+import P.M84423
+import P.M00963
+import P.M51602
+import P.M89461
+import P.M60652
+import P.M04837
+import P.M74558
+import P.M13301
+import P.M33091
+import P.M21231
+import P.M01909
+import P.M53730
+import P.M64579
+import P.M01008
+import P.M30106
+import P.M61317
+
+namespace w439130.w902588
+
+theorem w277209 (c : w325526) : w900823 :=
+  w168612 ⟨w267310, w916555, w386744, w200768, w346113, w637256, w391970, w844262, w484909,
+    w248724, w715894, w987645, w915798, w286035, w728971, w962014, w336278, w800741, w282305, w064784,
+    w482464, w675991, v183875, w037216, w007382, w102325, w755162, w064436, w270099, w439897,
+    w979835, w935131, w177197, w294266, w632103, w034145, w920007, w577472,
+    w936232, w862238⟩ c
+
+end w439130.w902588
