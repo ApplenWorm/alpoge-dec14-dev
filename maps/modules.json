@@ -1,4 +1,454 @@
 {
+  "P.M01175": {
+    "confidence": "high",
+    "path": "Core.ValLattice.Defs",
+    "projects": 15,
+    "relpath": "P/M01175.lean",
+    "source": "core",
+    "summary": "lattice valuation classes (val, rel, totalVal), complete and ranked variants",
+    "topo_layer": 0,
+    "variants": 1
+  },
+  "P.M01398": {
+    "confidence": "medium",
+    "path": "Corollaries.Elliptic.Comparisons",
+    "projects": 4,
+    "relpath": "P/M01398.lean",
+    "source": "core",
+    "summary": "Weierstrass isomorphisms and isogenies from period data, lattice bounds, conductor-height bounds, j-invariant, and analytic data existence",
+    "topo_layer": 9,
+    "variants": 3
+  },
+  "P.M01722": {
+    "confidence": "high",
+    "path": "Core.Random.Probability",
+    "projects": 15,
+    "relpath": "P/M01722.lean",
+    "source": "core",
+    "summary": "probability of predicates under uniform assignment measure: monotonicity, union bound, independence product rule, averaging/Markov bounds, permutation approximations",
+    "topo_layer": 53,
+    "variants": 2
+  },
+  "P.M03434": {
+    "confidence": "medium",
+    "path": "Core.RelSubSystem.Def",
+    "projects": 15,
+    "relpath": "P/M03434.lean",
+    "source": "core",
+    "summary": "relational submodule-system tower: rel, sequential completeness, finiteness",
+    "topo_layer": 3,
+    "variants": 2
+  },
+  "P.M06321": {
+    "confidence": "medium",
+    "path": "Corollaries.Curves.RatFun",
+    "projects": 6,
+    "relpath": "P/M06321.lean",
+    "source": "core",
+    "summary": "rational-function field lemmas: aeval injectivity for transcendental generators, adjoin membership, valuation bounds",
+    "topo_layer": 127,
+    "variants": 1
+  },
+  "P.M09985": {
+    "confidence": "medium",
+    "path": "Corollaries.Curves.Basis",
+    "projects": 6,
+    "relpath": "P/M09985.lean",
+    "source": "core",
+    "summary": "basis/trace-dual existence, integrality transfer, derivations and the w861408 statement",
+    "topo_layer": 127,
+    "variants": 1
+  },
+  "P.M10593": {
+    "confidence": "high",
+    "path": "Corollaries.LogCotangent.NumberFieldModel",
+    "projects": 2,
+    "relpath": "P/M10593.lean",
+    "source": "core",
+    "summary": "number-field model structure w192698 (base number field, homogeneous family, homogeneous base, group law, algebraic closure) plus divisibility, specialization/Zariski-closure and valuation-integrality predicates",
+    "topo_layer": 137,
+    "variants": 1
+  },
+  "P.M10674": {
+    "confidence": "high",
+    "path": "Core.ConeMetric.API",
+    "projects": 15,
+    "relpath": "P/M10674.lean",
+    "source": "core",
+    "summary": "full API of the cone metric: inner product, box addition, midpoint, projections, barycenters",
+    "topo_layer": 15,
+    "variants": 2
+  },
+  "P.M12838": {
+    "confidence": "medium",
+    "path": "Corollaries.Curves.TraceForm",
+    "projects": 6,
+    "relpath": "P/M12838.lean",
+    "source": "core",
+    "summary": "trace form and integrality: dual basis, integrality of basis elements, Kähler differentials, linear independence",
+    "topo_layer": 126,
+    "variants": 1
+  },
+  "P.M14500": {
+    "confidence": "high",
+    "path": "Core.WittPoly.Weighted.Index",
+    "projects": 14,
+    "relpath": "P/M14500.lean",
+    "source": "core",
+    "summary": "indexing of Witt component variables, coefficients of varWitt, truncation agreement",
+    "topo_layer": 6,
+    "variants": 2
+  },
+  "P.M25666": {
+    "confidence": "high",
+    "path": "Corollaries.Elliptic.WeierstrassData",
+    "projects": 4,
+    "relpath": "P/M25666.lean",
+    "source": "core",
+    "summary": "period pairs from τ, Weierstrass ℘ and g₂/g₃/Δ/j data, Eisenstein-type functions and their modularity, j-invariant and divisor-polynomial statements",
+    "topo_layer": 10,
+    "variants": 2
+  },
+  "P.M27881": {
+    "confidence": "high",
+    "path": "Core.InnerCone.Defs",
+    "projects": 15,
+    "relpath": "P/M27881.lean",
+    "source": "core",
+    "summary": "inner-product cone class w593988, its API, subtype inheritance, Gram-matrix linear combinations",
+    "topo_layer": 38,
+    "variants": 2
+  },
+  "P.M28137": {
+    "confidence": "high",
+    "path": "Core.WittPoly.Weighted.Membership",
+    "projects": 14,
+    "relpath": "P/M28137.lean",
+    "source": "core",
+    "summary": "weighted-degree submodules on Witt polynomial rings: weight function, membership predicates and closure, Filtration transfer, duality",
+    "topo_layer": 9,
+    "variants": 2
+  },
+  "P.M28661": {
+    "confidence": "medium",
+    "path": "Core.Random.CondExp",
+    "projects": 15,
+    "relpath": "P/M28661.lean",
+    "source": "core",
+    "summary": "conditional expectation in cone metrics: measurable/factored points, metric projections, mean convergence over independent copies and renamings",
+    "topo_layer": 55,
+    "variants": 2
+  },
+  "P.M29757": {
+    "confidence": "high",
+    "path": "Corollaries.ClassicalStatements",
+    "projects": 1,
+    "relpath": "P/M29757.lean",
+    "source": "core",
+    "summary": "classical number-theory statements (radical bounds, abc/Thue/S-unit inequalities, Brocard, Fibonacci, divisor estimates) and the reduction net from the master statement to concrete finiteness and bound corollaries",
+    "topo_layer": 3,
+    "variants": 1
+  },
+  "P.M31420": {
+    "confidence": "low",
+    "path": "Corollaries.ModularHeights",
+    "projects": 4,
+    "relpath": "P/M31420.lean",
+    "source": "core",
+    "summary": "modular-form Galois representations, q-expansion valuation bounds, Gauss sums, theta kernels, Weierstrass frames and the torsion-height assembly",
+    "topo_layer": 7,
+    "variants": 1
+  },
+  "P.M39924": {
+    "confidence": "medium",
+    "path": "Corollaries.Elliptic.Assembly",
+    "projects": 1,
+    "relpath": "P/M39924.lean",
+    "source": "core",
+    "summary": "torsion bounds, good-curve existence, period comparisons, analytic conductor bound, and their final assembly",
+    "topo_layer": 11,
+    "variants": 1
+  },
+  "P.M43764": {
+    "confidence": "medium",
+    "path": "Corollaries.Curves.UniformBoundsStatements",
+    "projects": 5,
+    "relpath": "P/M43764.lean",
+    "source": "core",
+    "summary": "statement net for uniform bounds on curves: model transfer, Kähler-rank preservation, effective height bounds, cardinality comparisons, and the final assembly proving the main implications statement v918386",
+    "topo_layer": 126,
+    "variants": 1
+  },
+  "P.M44118": {
+    "confidence": "high",
+    "path": "Core.WittPoly.Weighted.Evaluations",
+    "projects": 14,
+    "relpath": "P/M44118.lean",
+    "source": "core",
+    "summary": "evaluation ev at Witt coefficients, coefficient extraction D and its algebra, translation endomorphisms",
+    "topo_layer": 8,
+    "variants": 2
+  },
+  "P.M44698": {
+    "confidence": "medium",
+    "path": "Core.MidpointConvex.Def",
+    "projects": 15,
+    "relpath": "P/M44698.lean",
+    "source": "core",
+    "summary": "complete metric spaces with the CAT(0) midpoint inequality",
+    "topo_layer": 0,
+    "variants": 1
+  },
+  "P.M44924": {
+    "confidence": "high",
+    "path": "Corollaries.LogCotangent.Derivations.Basis",
+    "projects": 2,
+    "relpath": "P/M44924.lean",
+    "source": "core",
+    "summary": "multivariate chain rule for derivations, vanishing on algebraic elements, fixed fields, extension/restriction along a field tower, and a basis of the derivation space",
+    "topo_layer": 133,
+    "variants": 1
+  },
+  "P.M48503": {
+    "confidence": "low",
+    "path": "Corollaries.LogCotangent.EffectiveAssembly",
+    "projects": 2,
+    "relpath": "P/M48503.lean",
+    "source": "core",
+    "summary": "tracking data, good parameters, solution families and the chain of uniform height/field bounds assembled into the effective statements",
+    "topo_layer": 139,
+    "variants": 1
+  },
+  "P.M50030": {
+    "confidence": "medium",
+    "path": "Core.Random.BoxArith",
+    "projects": 15,
+    "relpath": "P/M50030.lean",
+    "source": "core",
+    "summary": "box-addition arithmetic in cone metrics, finset box sums, orthogonal families, projection-pair predicates and their distance bounds",
+    "topo_layer": 66,
+    "variants": 2
+  },
+  "P.M52362": {
+    "confidence": "medium",
+    "path": "Corollaries.Curves.UniformBounds",
+    "projects": 6,
+    "relpath": "P/M52362.lean",
+    "source": "core",
+    "summary": "separating elements, Kähler differentials of integral elements, two-variable models and uniform Kähler/model/height bounds",
+    "topo_layer": 123,
+    "variants": 1
+  },
+  "P.M52415": {
+    "confidence": "high",
+    "path": "Core.SubSystem.Def",
+    "projects": 15,
+    "relpath": "P/M52415.lean",
+    "source": "core",
+    "summary": "submodule system v747052: Sub lattice, map/comap/sum/prod, Hom, generated predicate",
+    "topo_layer": 1,
+    "variants": 2
+  },
+  "P.M53349": {
+    "confidence": "medium",
+    "path": "Corollaries.LogCotangent.HomogeneousBaseAPI",
+    "projects": 2,
+    "relpath": "P/M53349.lean",
+    "source": "core",
+    "summary": "homogeneous families, projective solution sets with group law, tangent maps, height on points, and uniform bound statements",
+    "topo_layer": 132,
+    "variants": 1
+  },
+  "P.M58801": {
+    "confidence": "medium",
+    "path": "Core.WittPoly.Weighted.WittLength",
+    "projects": 14,
+    "relpath": "P/M58801.lean",
+    "source": "core",
+    "summary": "Witt-length maps and their interaction with weighted-degree ideals and spans",
+    "topo_layer": 18,
+    "variants": 2
+  },
+  "P.M60378": {
+    "confidence": "medium",
+    "path": "Corollaries.LogCotangent.NumberFieldModelAPI",
+    "projects": 2,
+    "relpath": "P/M60378.lean",
+    "source": "core",
+    "summary": "number-field model S API: subgroup/permutation actions, derivations, bases, integrality criteria",
+    "topo_layer": 140,
+    "variants": 1
+  },
+  "P.M62182": {
+    "confidence": "medium",
+    "path": "Corollaries.PeterssonNorms",
+    "projects": 1,
+    "relpath": "P/M62182.lean",
+    "source": "core",
+    "summary": "Petersson norms of weight-2 forms, slash invariance, Eisenstein–Selberg decomposition, period-set openness/countability, Hecke eigenvalue bounds and their assembly",
+    "topo_layer": 6,
+    "variants": 1
+  },
+  "P.M62551": {
+    "confidence": "medium",
+    "path": "Core.Random.CondExpAPI",
+    "projects": 15,
+    "relpath": "P/M62551.lean",
+    "source": "core",
+    "summary": "conditional expectation as mean-zero orthogonal projection: box decomposition, Pythagorean identities, orthogonal families, Gaussian-law facts",
+    "topo_layer": 62,
+    "variants": 2
+  },
+  "P.M64137": {
+    "confidence": "medium",
+    "path": "Core.EntropyFiltration.Def",
+    "projects": 15,
+    "relpath": "P/M64137.lean",
+    "source": "core",
+    "summary": "sized index types, assignment setoids, entropy filtrations, matrix systems, additive/Gaussian functionals",
+    "topo_layer": 0,
+    "variants": 1
+  },
+  "P.M65979": {
+    "confidence": "high",
+    "path": "Corollaries.Heights.Extension",
+    "projects": 10,
+    "relpath": "P/M65979.lean",
+    "source": "core",
+    "summary": "heights of algebraic extensions: infinite-place products, height invariance under algebraMap, root height bounds",
+    "topo_layer": 4,
+    "variants": 1
+  },
+  "P.M68071": {
+    "confidence": "high",
+    "path": "Core.Random.GaussianLaw",
+    "projects": 15,
+    "relpath": "P/M68071.lean",
+    "source": "core",
+    "summary": "kernels of random variables, entropy H, Gaussian law of the canonical variable, independence box decomposition",
+    "topo_layer": 57,
+    "variants": 2
+  },
+  "P.M70436": {
+    "confidence": "high",
+    "path": "Core.ConeMetric.Def",
+    "projects": 15,
+    "relpath": "P/M70436.lean",
+    "source": "core",
+    "summary": "cone-metric class, polarization inner product, box addition and closed cones",
+    "topo_layer": 3,
+    "variants": 1
+  },
+  "P.M71103": {
+    "confidence": "medium",
+    "path": "Core.LatticeVar.Structure",
+    "projects": 15,
+    "relpath": "P/M71103.lean",
+    "source": "core",
+    "summary": "L² structure on lattice variables: measures on step functions, means as integrals, indicator inner products, norm bounds, pushforward isometries",
+    "topo_layer": 18,
+    "variants": 2
+  },
+  "P.M74183": {
+    "confidence": "high",
+    "path": "Core.Random.Independence",
+    "projects": 15,
+    "relpath": "P/M74183.lean",
+    "source": "core",
+    "summary": "uniform random variables, independence, measure algebra identities and finset dependence measures",
+    "topo_layer": 47,
+    "variants": 2
+  },
+  "P.M77116": {
+    "confidence": "medium",
+    "path": "Core.Circuit.Val",
+    "projects": 15,
+    "relpath": "P/M77116.lean",
+    "source": "core",
+    "summary": "Val gadget opening Q Perm/Comp/Kernel; bounded sum-product decompositions of SignType-valued atom evaluations",
+    "topo_layer": 10,
+    "variants": 1
+  },
+  "P.M79179": {
+    "confidence": "low",
+    "path": "Core.Random.FieldModel",
+    "projects": 15,
+    "relpath": "P/M79179.lean",
+    "source": "core",
+    "summary": "IsDense over field models; elements of M.F from random variables/finsets; Gaussian moment predicate",
+    "topo_layer": 56,
+    "variants": 2
+  },
+  "P.M81211": {
+    "confidence": "high",
+    "path": "Core.WittPoly.Weighted.Renaming",
+    "projects": 14,
+    "relpath": "P/M81211.lean",
+    "source": "core",
+    "summary": "renaming along index maps, weight transfers, and Filtration membership for degree/Witt-vector filtrations",
+    "topo_layer": 10,
+    "variants": 2
+  },
+  "P.M81685": {
+    "confidence": "high",
+    "path": "Core.LatticeVar.Def",
+    "projects": 15,
+    "relpath": "P/M81685.lean",
+    "source": "core",
+    "summary": "lattice random variables w560912 via level-set step functions; relIntegral/couplingDist",
+    "topo_layer": 2,
+    "variants": 2
+  },
+  "P.M82827": {
+    "confidence": "medium",
+    "path": "Core.Flat.Def",
+    "projects": 15,
+    "relpath": "P/M82827.lean",
+    "source": "core",
+    "summary": "Flat valuations on Euclidean-plane packages; homogeneous functionals; minimal-Liouville structure",
+    "topo_layer": 1,
+    "variants": 1
+  },
+  "P.M84136": {
+    "confidence": "medium",
+    "path": "Core.Rank.Defs",
+    "projects": 15,
+    "relpath": "P/M84136.lean",
+    "source": "core",
+    "summary": "rank functionals w141786/w879198 on preorder pairs, Tag, exp-homogeneity, realizations w256928 in w961244 lattices",
+    "topo_layer": 38,
+    "variants": 2
+  },
+  "P.M88122": {
+    "confidence": "high",
+    "path": "Core.LatticeVar.Centering",
+    "projects": 15,
+    "relpath": "P/M88122.lean",
+    "source": "core",
+    "summary": "centering map on w560912, Pythagorean decompositions, and the midpoint-convexity inequality",
+    "topo_layer": 19,
+    "variants": 2
+  },
+  "P.M89781": {
+    "confidence": "medium",
+    "path": "Core.Random.Dense",
+    "projects": 15,
+    "relpath": "P/M89781.lean",
+    "source": "core",
+    "summary": "density of field models, IsRat range/height predicates and their approximation lemmas, projection (res) compatibility",
+    "topo_layer": 93,
+    "variants": 2
+  },
+  "P.M99787": {
+    "confidence": "high",
+    "path": "Corollaries.Heights.Basic",
+    "projects": 11,
+    "relpath": "P/M99787.lean",
+    "source": "core",
+    "summary": "absolute height ht on number fields: elementary laws, integer height, finite support, and S-weighted height bounds",
+    "topo_layer": 3,
+    "variants": 1
+  },
   "Q.M01956": {
     "confidence": "high",
     "path": "Q.Perm.SortingSpec",

@@ -65,11 +65,179 @@
     "notes": "Suffix-aligned anchor prefix; e.g. AbcInequalityFields.AbcStatement.SharpInequalityAllDegrees = w351061.w247849",
     "source": "anchor"
   },
+  "w357961": {
+    "confidence": "medium",
+    "name": "Core",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.Flat": {
+    "confidence": "exact",
+    "name": "Core.Flat",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.v174784": {
+    "confidence": "low",
+    "name": "Core.Rank",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.v174784.w141786": {
+    "confidence": "low",
+    "name": "Core.Rank.Functional",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.v174784.w256928": {
+    "confidence": "low",
+    "name": "Core.Rank.Realization",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.v747052": {
+    "confidence": "medium",
+    "name": "Core.SubSystem",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.v810778": {
+    "confidence": "low",
+    "name": "Core.Circuit",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w058570": {
+    "confidence": "low",
+    "name": "Core.FieldModel",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w075803": {
+    "confidence": "medium",
+    "name": "Core.InnerCone",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w075803.w420173": {
+    "confidence": "medium",
+    "name": "Core.InnerCone.LinearComb",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w075803.w593988": {
+    "confidence": "medium",
+    "name": "Core.InnerCone.InnerProductCone",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w080701": {
+    "confidence": "medium",
+    "name": "Core.Random",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w080701.IsRat": {
+    "confidence": "medium",
+    "name": "Core.Random.IsRat",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w080701.v724198": {
+    "confidence": "medium",
+    "name": "Core.Random.Prob",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w080701.w063112": {
+    "confidence": "low",
+    "name": "Core.Random.Loc",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w080701.w352282": {
+    "confidence": "low",
+    "name": "Core.Random.Box",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w142571": {
+    "confidence": "medium",
+    "name": "Core.EntropyFiltration",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w534253": {
+    "confidence": "low",
+    "name": "Core.ZilberShim",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w534253.w357961": {
+    "confidence": "low",
+    "name": "Core.ZilberShim.Wrapped",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w560388": {
+    "confidence": "medium",
+    "name": "Core.WittPoly",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w560388.w846893": {
+    "confidence": "medium",
+    "name": "Core.WittPoly.Witt",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w560388.w846893.w270500": {
+    "confidence": "medium",
+    "name": "Core.WittPolynomial.Weighted.Renaming",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w560388.w846893.w711854": {
+    "confidence": "medium",
+    "name": "Core.WittPolynomial.Weighted.Index",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w560912": {
+    "confidence": "medium",
+    "name": "Core.LatticeVar",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w903466": {
+    "confidence": "medium",
+    "name": "Core.ConeMetric",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w911996": {
+    "confidence": "medium",
+    "name": "Core.MatrixSystem",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w357961.w919496": {
+    "confidence": "medium",
+    "name": "Core.ValLattice",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
   "w387988": {
     "confidence": "exact",
     "name": "Corollaries",
     "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.Corollaries.GeneratedCotangent.specialise = w387988.w607049.w809924",
     "source": "anchor"
+  },
+  "w387988.v622112": {
+    "confidence": "medium",
+    "name": "Corollaries.Elliptic",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
   },
   "w387988.w007212": {
     "confidence": "exact",
@@ -77,11 +245,35 @@
     "notes": "Suffix-aligned anchor prefix; e.g. SzpiroConjecture.Corollaries.ConductorCount.HasCoefficientOrders = w387988.w007212.w022120",
     "source": "anchor"
   },
+  "w387988.w206840": {
+    "confidence": "low",
+    "name": "Corollaries.Heights",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
   "w387988.w430892": {
     "confidence": "exact",
     "name": "Corollaries.LogCotangent",
     "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.Corollaries.LogCotangent.Homogeneous = w387988.w430892.v178736",
     "source": "anchor"
+  },
+  "w387988.w430892.w192698": {
+    "confidence": "medium",
+    "name": "Corollaries.LogCotangent.NumberFieldModel",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w387988.w430892.w473788": {
+    "confidence": "medium",
+    "name": "Corollaries.LogCotangent.HomogeneousBasis",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w387988.w430892.w671996": {
+    "confidence": "medium",
+    "name": "Corollaries.LogCotangent.Derivations",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
   },
   "w387988.w607049": {
     "confidence": "exact",
@@ -89,11 +281,35 @@
     "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.Corollaries.GeneratedCotangent.specialise = w387988.w607049.w809924",
     "source": "anchor"
   },
+  "w387988.w894528": {
+    "confidence": "medium",
+    "name": "Corollaries.SIntegral",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
   "w387988.w897473": {
     "confidence": "exact",
     "name": "Corollaries.Curves",
     "notes": "Suffix-aligned anchor prefix; e.g. UniformMordellCountSharp.Corollaries.Curves.DegreeLe = w387988.w897473.w027929",
     "source": "anchor"
+  },
+  "w387988.w897473.w187995": {
+    "confidence": "low",
+    "name": "Corollaries.Curves.W18",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w387988.w897473.w260052": {
+    "confidence": "low",
+    "name": "Corollaries.Curves.W26",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
+  },
+  "w387988.w897473.w861408": {
+    "confidence": "low",
+    "name": "Corollaries.Curves.W86",
+    "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
+    "source": "core"
   },
   "w387988.w898504": {
     "confidence": "exact",

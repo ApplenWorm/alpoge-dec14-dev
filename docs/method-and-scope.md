@@ -123,3 +123,50 @@ No Lean build (per plan, `lean`/`lake` are unavailable here), no renaming (Phase
 no semantic proof checking of the anchor equalities beyond the recorded `rfl` occurrences
 in the source. Declaration signatures in the index are regex-derived (see limits above);
 exact statements for Phase 3/4 work should be read in the source files.
+
+## Phase 3: core engine (`w357961` + `w387988`)
+
+Rebuild order extends the Phase 1-2 chain:
+
+```bash
+python3 tools/build_index.py
+python3 tools/extract_anchors.py
+python3 tools/curate_q.py
+python3 tools/dump_core.py      # index/core_* structural dump (read-only)
+python3 tools/curate_core.py    # applies tools/core_names.py on top of anchors + Q
+```
+
+`tools/dump_core.py` defines the structural vocabulary (defining module per root,
+primary depth<=3 cluster, hub in-degree, export boundary by primary consumer
+cluster). `tools/curate_core.py` mirrors `curate_q.py` with three protections: it
+never overwrites anchor-exact or Q-curated entries (their core alternatives are
+recorded in `core_alternatives`), it tags its own entries `source: core` and prunes
+and rewrites them on each run, so `maps/*.json` is a pure function of
+`tools/core_names.py` plus the anchor/Q entries. The locked scope is 45 modules
+(`SCOPE_MODULES` in `tools/core_names.py`): top-10 hubs per root, top-5 export-boundary
+modules per (consumer, core root) pair, and the class-defining/foundation modules
+read bottom-up. That is 1,863 declaration rows across all content variants (1,158
+canonical at scope lock; alternate-variant helpers are included). Final checks: 0
+missing names, 0 full-name collisions, 0 namespace gaps, 0 namespace readable-path
+collisions, module coverage exactly the locked scope.
+
+Findings that matter for later phases:
+
+- **Leaf ids are not names.** The same leaf means different things in different
+  roots or even clusters: `w560912` is Q's `Filtration` class but in `w357961` it is
+  also a whole `LatticeVar` namespace; `w731930` is Q's `shiftWitt` in one place and a
+  component-weight function in the `w560388` cluster; `w296260` is Q's `wtSeries` but
+  `totalVal` in the lattice-valuation cluster. A renamer must resolve by full path,
+  never by bare leaf (this repeats the Phase 2 conclusion at larger scale).
+- **`w357961.w534253` is a shim, not a theory**: it wraps copies of `w357961` namespaces
+  for project-zilber-pink (1 project). It inflates variant counts (1,368 variants) and
+  must not be read as an independent mathematical cluster.
+- **Anchor-exact names exist for `w387988`**: the `rfl` anchors give `Corollaries`
+  (root), `ConductorCount`, `LogCotangent`, `GeneratedCotangent`, `Curves`,
+  `SumProduct`, `SumProduct.ExplicitConstantsForm`. All other core names are
+  proposals with per-symbol confidence in `maps/symbols.json`.
+- **The `Arithmetic` interface is concentrated**: `w439130` imports `P.M28137` from
+  45 primary modules (the weighted Witt-polynomial membership API), and `w920300`
+  imports `P.M74183` from 146 (the probability/independence API); project-zeros
+  imports no `w387988` module directly. Details in `docs/core-engine.md`.
+
