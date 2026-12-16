@@ -1,0 +1,622 @@
+{
+  "Q.M01956": {
+    "confidence": "high",
+    "path": "Q.Perm.SortingSpec",
+    "projects": 15,
+    "relpath": "Q/M01956.lean",
+    "source": "file",
+    "summary": "comparator step, sorts predicate, sorting-existence statement",
+    "topo_layer": 4,
+    "variants": 1
+  },
+  "Q.M04127": {
+    "confidence": "high",
+    "path": "Q.W.Bit",
+    "projects": 15,
+    "relpath": "Q/M04127.lean",
+    "source": "file",
+    "summary": "W.F = ZMod 2",
+    "topo_layer": 0,
+    "variants": 1
+  },
+  "Q.M04138": {
+    "confidence": "low",
+    "path": "Q.Perm.Labels",
+    "projects": 15,
+    "relpath": "Q/M04138.lean",
+    "source": "file",
+    "summary": "label/quad/triple types and their permutations for the encoding",
+    "topo_layer": 6,
+    "variants": 2
+  },
+  "Q.M04940": {
+    "confidence": "high",
+    "path": "Q.Kernel.EqLog",
+    "projects": 15,
+    "relpath": "Q/M04940.lean",
+    "source": "file",
+    "summary": "eqInd/eqLog, subset product expansions, the quadruple condition for d",
+    "topo_layer": 8,
+    "variants": 2
+  },
+  "Q.M05996": {
+    "confidence": "medium",
+    "path": "Q.Perm.PermBasics",
+    "projects": 15,
+    "relpath": "Q/M05996.lean",
+    "source": "file",
+    "summary": "Lift for permutation systems, a coloring lemma, counting/Cauchy-Schwarz lemmas",
+    "topo_layer": 5,
+    "variants": 2
+  },
+  "Q.M07981": {
+    "confidence": "high",
+    "path": "Q.Witt.Resultant",
+    "projects": 14,
+    "relpath": "Q/M07981.lean",
+    "source": "file",
+    "summary": "resultant bounds under Taylor shifts and Sylvester matrices",
+    "topo_layer": 3,
+    "variants": 2
+  },
+  "Q.M09019": {
+    "confidence": "high",
+    "path": "Q.Kernel.Nu",
+    "projects": 15,
+    "relpath": "Q/M09019.lean",
+    "source": "file",
+    "summary": "nu' seminorm from subordination counts and the domination bound",
+    "topo_layer": 7,
+    "variants": 2
+  },
+  "Q.M10576": {
+    "confidence": "medium",
+    "path": "Q.Perm.ProdPerm",
+    "projects": 15,
+    "relpath": "Q/M10576.lean",
+    "source": "file",
+    "summary": "product permutations via embeddings and a port choice function",
+    "topo_layer": 7,
+    "variants": 2
+  },
+  "Q.M11001": {
+    "confidence": "high",
+    "path": "Q.Witt.IsolateVar",
+    "projects": 14,
+    "relpath": "Q/M11001.lean",
+    "source": "file",
+    "summary": "isolateVar/isolateMap and coefficient degree bounds",
+    "topo_layer": 3,
+    "variants": 2
+  },
+  "Q.M11302": {
+    "confidence": "high",
+    "path": "Q.Kernel.Base",
+    "projects": 15,
+    "relpath": "Q/M11302.lean",
+    "source": "file",
+    "summary": "Base distances from multiplicative seminorms, closure and geodesic extension",
+    "topo_layer": 9,
+    "variants": 2
+  },
+  "Q.M11462": {
+    "confidence": "medium",
+    "path": "Q.FinField.WalkStatement",
+    "projects": 15,
+    "relpath": "Q/M11462.lean",
+    "source": "file",
+    "summary": "the walkStatement Prop (w830890)",
+    "topo_layer": 15,
+    "variants": 1
+  },
+  "Q.M15210": {
+    "confidence": "high",
+    "path": "Q.Witt.Series",
+    "projects": 14,
+    "relpath": "Q/M15210.lean",
+    "source": "file",
+    "summary": "ENNReal geometric-series inequalities for wtSeries",
+    "topo_layer": 2,
+    "variants": 2
+  },
+  "Q.M15507": {
+    "confidence": "high",
+    "path": "Q.Kernel.WalshFourier",
+    "projects": 15,
+    "relpath": "Q/M15507.lean",
+    "source": "file",
+    "summary": "Walsh orthogonality over R, Fourier expansion, shift existence",
+    "topo_layer": 6,
+    "variants": 2
+  },
+  "Q.M15940": {
+    "confidence": "high",
+    "path": "Q.Kernel.Basic",
+    "projects": 15,
+    "relpath": "Q/M15940.lean",
+    "source": "file",
+    "summary": "subord relation, sumOf, Cube abbrev, Walsh matrix",
+    "topo_layer": 0,
+    "variants": 1
+  },
+  "Q.M17382": {
+    "confidence": "high",
+    "path": "Q.Comp.Basic",
+    "projects": 15,
+    "relpath": "Q/M17382.lean",
+    "source": "file",
+    "summary": "Comp indicator, one-coordinate dependence, binary encoding",
+    "topo_layer": 1,
+    "variants": 2
+  },
+  "Q.M18194": {
+    "confidence": "high",
+    "path": "Q.Witt.WeightDegree",
+    "projects": 14,
+    "relpath": "Q/M18194.lean",
+    "source": "file",
+    "summary": "wtDegLE/wtDegGE algebra, homogenization, mvFiltration, aeval membership",
+    "topo_layer": 2,
+    "variants": 2
+  },
+  "Q.M19235": {
+    "confidence": "high",
+    "path": "Q.Kernel.Cone",
+    "projects": 15,
+    "relpath": "Q/M19235.lean",
+    "source": "file",
+    "summary": "Cone structure and slice/multiplicative existence lemmas",
+    "topo_layer": 0,
+    "variants": 2
+  },
+  "Q.M19258": {
+    "confidence": "high",
+    "path": "Q.Witt.ThetaDeriv",
+    "projects": 14,
+    "relpath": "Q/M19258.lean",
+    "source": "file",
+    "summary": "isolateVar, coefficient subalgebras, coefficientwise derivation",
+    "topo_layer": 2,
+    "variants": 2
+  },
+  "Q.M28248": {
+    "confidence": "high",
+    "path": "Q.Witt.PolyFiltration",
+    "projects": 14,
+    "relpath": "Q/M28248.lean",
+    "source": "file",
+    "summary": "polyFiltration on polynomials in X and SubstSystem consequences",
+    "topo_layer": 3,
+    "variants": 2
+  },
+  "Q.M28478": {
+    "confidence": "high",
+    "path": "Q.Witt.DegreeFactor",
+    "projects": 14,
+    "relpath": "Q/M28478.lean",
+    "source": "file",
+    "summary": "weighted-degree power/one lemmas and the gen/split factorizations",
+    "topo_layer": 3,
+    "variants": 2
+  },
+  "Q.M28486": {
+    "confidence": "high",
+    "path": "Q.Witt.BoundedFiltration",
+    "projects": 14,
+    "relpath": "Q/M28486.lean",
+    "source": "file",
+    "summary": "boundedFiltration and memI/memR membership of variable Witt vectors",
+    "topo_layer": 5,
+    "variants": 2
+  },
+  "Q.M29380": {
+    "confidence": "high",
+    "path": "Q.Kernel.LogDist",
+    "projects": 15,
+    "relpath": "Q/M29380.lean",
+    "source": "file",
+    "summary": "triple-equality indicator, log-distance g/d and their metric properties",
+    "topo_layer": 2,
+    "variants": 2
+  },
+  "Q.M31110": {
+    "confidence": "high",
+    "path": "Q.Witt.WittSubring",
+    "projects": 14,
+    "relpath": "Q/M31110.lean",
+    "source": "file",
+    "summary": "coeffScale/teichmuller multiplication, graded subrings, memI closure lemmas",
+    "topo_layer": 3,
+    "variants": 2
+  },
+  "Q.M32042": {
+    "confidence": "high",
+    "path": "Q.Witt.Defs",
+    "projects": 14,
+    "relpath": "Q/M32042.lean",
+    "source": "file",
+    "summary": "Filtration, weights on V n = Fin n x Nat, Witt-vector defs, SubstSystem, counting series",
+    "topo_layer": 1,
+    "variants": 1
+  },
+  "Q.M36501": {
+    "confidence": "medium",
+    "path": "Q.Witt.EliminationBound",
+    "projects": 14,
+    "relpath": "Q/M36501.lean",
+    "source": "file",
+    "summary": "one numeric bound (8 (M+1)^2) used by the elimination theorem",
+    "topo_layer": 1,
+    "variants": 2
+  },
+  "Q.M38002": {
+    "confidence": "high",
+    "path": "Q.Witt.LocalFiltration",
+    "projects": 14,
+    "relpath": "Q/M38002.lean",
+    "source": "file",
+    "summary": "local filtration at a point of RatFunc, Loc structure, divisibility of coefficients",
+    "topo_layer": 3,
+    "variants": 2
+  },
+  "Q.M38184": {
+    "confidence": "high",
+    "path": "Q.Kernel.PowTwoCast",
+    "projects": 15,
+    "relpath": "Q/M38184.lean",
+    "source": "file",
+    "summary": "one cast lemma for powers of two",
+    "topo_layer": 4,
+    "variants": 2
+  },
+  "Q.M38425": {
+    "confidence": "high",
+    "path": "Q.Kernel.Seminorm",
+    "projects": 15,
+    "relpath": "Q/M38425.lean",
+    "source": "file",
+    "summary": "subordination lemmas, indicator, bundled kernels, Subadditive/Multiplicative seminorms",
+    "topo_layer": 1,
+    "variants": 2
+  },
+  "Q.M43683": {
+    "confidence": "medium",
+    "path": "Q.Witt.TruncatePow",
+    "projects": 14,
+    "relpath": "Q/M43683.lean",
+    "source": "file",
+    "summary": "truncation of powers of Witt vectors",
+    "topo_layer": 5,
+    "variants": 2
+  },
+  "Q.M46942": {
+    "confidence": "medium",
+    "path": "Q.Perm.Config",
+    "projects": 15,
+    "relpath": "Q/M46942.lean",
+    "source": "file",
+    "summary": "Config record and the boundFn capacity estimates",
+    "topo_layer": 4,
+    "variants": 2
+  },
+  "Q.M49307": {
+    "confidence": "high",
+    "path": "Q.Kernel.Extension",
+    "projects": 15,
+    "relpath": "Q/M49307.lean",
+    "source": "file",
+    "summary": "up/push for kernels and extension of multiplicative seminorms",
+    "topo_layer": 6,
+    "variants": 2
+  },
+  "Q.M49862": {
+    "confidence": "medium",
+    "path": "Q.Witt.SeriesKernel",
+    "projects": 14,
+    "relpath": "Q/M49862.lean",
+    "source": "file",
+    "summary": "tail series identities and a kernel-vector existence lemma",
+    "topo_layer": 2,
+    "variants": 2
+  },
+  "Q.M50374": {
+    "confidence": "low",
+    "path": "Q.Perm.IndicatorAgree",
+    "projects": 15,
+    "relpath": "Q/M50374.lean",
+    "source": "file",
+    "summary": "indicator nonzero implies the proposition; the agreeBelow encoding predicate",
+    "topo_layer": 3,
+    "variants": 2
+  },
+  "Q.M51274": {
+    "confidence": "high",
+    "path": "Q.Kernel.SumOf",
+    "projects": 15,
+    "relpath": "Q/M51274.lean",
+    "source": "file",
+    "summary": "sumOf closure under sums of card-many P-elements",
+    "topo_layer": 3,
+    "variants": 2
+  },
+  "Q.M54146": {
+    "confidence": "high",
+    "path": "Q.Witt.Elimination",
+    "projects": 14,
+    "relpath": "Q/M54146.lean",
+    "source": "file",
+    "summary": "the elim theorem: a common structured factor at lower rank",
+    "topo_layer": 4,
+    "variants": 2
+  },
+  "Q.M54411": {
+    "confidence": "high",
+    "path": "Q.Witt.Basis",
+    "projects": 14,
+    "relpath": "Q/M54411.lean",
+    "source": "file",
+    "summary": "Verschiebung basis Witt vectors, Z predicate, memI/memR transfers",
+    "topo_layer": 4,
+    "variants": 2
+  },
+  "Q.M56457": {
+    "confidence": "medium",
+    "path": "Q.Witt.ProdBounds",
+    "projects": 14,
+    "relpath": "Q/M56457.lean",
+    "source": "file",
+    "summary": "double-factorial/product bounds and wtSeries comparisons at z^(2T)=2^-1",
+    "topo_layer": 3,
+    "variants": 2
+  },
+  "Q.M56470": {
+    "confidence": "high",
+    "path": "Q.Witt.DerivationMain",
+    "projects": 14,
+    "relpath": "Q/M56470.lean",
+    "source": "file",
+    "summary": "the derivation D on Witt variables: support, independence, kernel consequences",
+    "topo_layer": 3,
+    "variants": 2
+  },
+  "Q.M57844": {
+    "confidence": "medium",
+    "path": "Q.Witt.SeriesBounds",
+    "projects": 14,
+    "relpath": "Q/M57844.lean",
+    "source": "file",
+    "summary": "wtSeries monotonicity/nonvanishing and the exists_wtSeries_bound statement",
+    "topo_layer": 4,
+    "variants": 2
+  },
+  "Q.M58372": {
+    "confidence": "high",
+    "path": "Q.Perm.FiberDecomp",
+    "projects": 15,
+    "relpath": "Q/M58372.lean",
+    "source": "file",
+    "summary": "fiberPerms centralizer, fiberDecomp predicate, the unfold (Lift) lemma",
+    "topo_layer": 8,
+    "variants": 2
+  },
+  "Q.M59716": {
+    "confidence": "high",
+    "path": "Q.Metric.Spec",
+    "projects": 15,
+    "relpath": "Q/M59716.lean",
+    "source": "file",
+    "summary": "Spec = closure(Base); Spec is MetricLike; norm-like consequences",
+    "topo_layer": 10,
+    "variants": 3
+  },
+  "Q.M62093": {
+    "confidence": "high",
+    "path": "Q.Witt.RenameDegree",
+    "projects": 14,
+    "relpath": "Q/M62093.lean",
+    "source": "file",
+    "summary": "descending a bounded-degree polynomial to fewer variables",
+    "topo_layer": 7,
+    "variants": 2
+  },
+  "Q.M63624": {
+    "confidence": "high",
+    "path": "Q.Witt.Shift",
+    "projects": 14,
+    "relpath": "Q/M63624.lean",
+    "source": "file",
+    "summary": "shift/trans systems, homogeneousFiltration, derivOfShift, SubstSystem instance",
+    "topo_layer": 5,
+    "variants": 2
+  },
+  "Q.M63675": {
+    "confidence": "medium",
+    "path": "Q.FinField.Walk",
+    "projects": 15,
+    "relpath": "Q/M63675.lean",
+    "source": "file",
+    "summary": "sampling shifts on the cube and the iterated walk bound proving walkStatement",
+    "topo_layer": 16,
+    "variants": 2
+  },
+  "Q.M63779": {
+    "confidence": "medium",
+    "path": "Q.Witt.PoleWeight",
+    "projects": 14,
+    "relpath": "Q/M63779.lean",
+    "source": "file",
+    "summary": "shifted pole weight and the ev membership theorem at a Loc",
+    "topo_layer": 6,
+    "variants": 2
+  },
+  "Q.M64183": {
+    "confidence": "medium",
+    "path": "Q.Metric.Marginal",
+    "projects": 15,
+    "relpath": "Q/M64183.lean",
+    "source": "file",
+    "summary": "marginal/restrictV kernels and CAT-style inequalities for Spec",
+    "topo_layer": 12,
+    "variants": 2
+  },
+  "Q.M65999": {
+    "confidence": "high",
+    "path": "Q.Metric.Axioms",
+    "projects": 15,
+    "relpath": "Q/M65999.lean",
+    "source": "file",
+    "summary": "MetricLike axioms, isometric lines, distance profiles, tangent quotient, flattening",
+    "topo_layer": 0,
+    "variants": 2
+  },
+  "Q.M67946": {
+    "confidence": "high",
+    "path": "Q.Kernel.IndicatorZero",
+    "projects": 15,
+    "relpath": "Q/M67946.lean",
+    "source": "file",
+    "summary": "indicator of a false proposition is 0",
+    "topo_layer": 5,
+    "variants": 2
+  },
+  "Q.M72748": {
+    "confidence": "high",
+    "path": "Q.Perm.Depends",
+    "projects": 15,
+    "relpath": "Q/M72748.lean",
+    "source": "file",
+    "summary": "dependsLE (<= A coordinates) and cardPowLE predicate families",
+    "topo_layer": 2,
+    "variants": 2
+  },
+  "Q.M76212": {
+    "confidence": "medium",
+    "path": "Q.Metric.Counting",
+    "projects": 15,
+    "relpath": "Q/M76212.lean",
+    "source": "file",
+    "summary": "levelSet cardinalities, the key inequality, parallelogram law",
+    "topo_layer": 11,
+    "variants": 2
+  },
+  "Q.M77866": {
+    "confidence": "medium",
+    "path": "Q.Witt.ExistsH",
+    "projects": 14,
+    "relpath": "Q/M77866.lean",
+    "source": "file",
+    "summary": "exists D/H with vanishing constant-coefficient control",
+    "topo_layer": 5,
+    "variants": 2
+  },
+  "Q.M79276": {
+    "confidence": "high",
+    "path": "Q.Kernel.Walsh",
+    "projects": 15,
+    "relpath": "Q/M79276.lean",
+    "source": "file",
+    "summary": "sign function and Walsh matrix bicharacter/orthogonality lemmas",
+    "topo_layer": 4,
+    "variants": 2
+  },
+  "Q.M82482": {
+    "confidence": "high",
+    "path": "Q.Comp.Decode",
+    "projects": 15,
+    "relpath": "Q/M82482.lean",
+    "source": "file",
+    "summary": "decode inverse to encode and a residue-counting bound",
+    "topo_layer": 2,
+    "variants": 2
+  },
+  "Q.M84779": {
+    "confidence": "high",
+    "path": "Q.FinField.Rank",
+    "projects": 15,
+    "relpath": "Q/M84779.lean",
+    "source": "file",
+    "summary": "rankOf enumeration of a subtype and its injectivity",
+    "topo_layer": 14,
+    "variants": 2
+  },
+  "Q.M85062": {
+    "confidence": "medium",
+    "path": "Q.Witt.Counting",
+    "projects": 14,
+    "relpath": "Q/M85062.lean",
+    "source": "file",
+    "summary": "bounded exponents, polyOf, constraint types, exists_goodPoly",
+    "topo_layer": 6,
+    "variants": 2
+  },
+  "Q.M87013": {
+    "confidence": "high",
+    "path": "Q.Kernel.Sort",
+    "projects": 15,
+    "relpath": "Q/M87013.lean",
+    "source": "file",
+    "summary": "comparator lists: pairList/sortList/mergeList sorting proof",
+    "topo_layer": 5,
+    "variants": 2
+  },
+  "Q.M90070": {
+    "confidence": "high",
+    "path": "Q.Witt.GhostCoeff",
+    "projects": 14,
+    "relpath": "Q/M90070.lean",
+    "source": "file",
+    "summary": "Witt ghost-component coefficient identities",
+    "topo_layer": 2,
+    "variants": 2
+  },
+  "Q.M92097": {
+    "confidence": "high",
+    "path": "Q.Metric.CAT",
+    "projects": 15,
+    "relpath": "Q/M92097.lean",
+    "source": "file",
+    "summary": "exact saturation and the CAT(0)-style betweenness inequality",
+    "topo_layer": 13,
+    "variants": 2
+  },
+  "Q.M94296": {
+    "confidence": "high",
+    "path": "Q.Witt.CoeffZero",
+    "projects": 14,
+    "relpath": "Q/M94296.lean",
+    "source": "file",
+    "summary": "two trivial MvPolynomial coefficient lemmas in the Witt root namespace",
+    "topo_layer": 0,
+    "variants": 2
+  },
+  "Q.M96161": {
+    "confidence": "medium",
+    "path": "Q.Metric.CoeffDecomp",
+    "projects": 15,
+    "relpath": "Q/M96161.lean",
+    "source": "file",
+    "summary": "permanent-like matrix coefficients, H polynomials, identity decomposition",
+    "topo_layer": 0,
+    "variants": 2
+  },
+  "Q.M96863": {
+    "confidence": "high",
+    "path": "Q.FinField.Val",
+    "projects": 15,
+    "relpath": "Q/M96863.lean",
+    "source": "file",
+    "summary": "Val class packaging a finite field; opens Comp/W",
+    "topo_layer": 13,
+    "variants": 1
+  },
+  "Q.M97701": {
+    "confidence": "high",
+    "path": "Q.Witt.EvalCompat",
+    "projects": 14,
+    "relpath": "Q/M97701.lean",
+    "source": "file",
+    "summary": "ev/trans/shift/matAct compatibility under ring maps",
+    "topo_layer": 4,
+    "variants": 2
+  }
+}

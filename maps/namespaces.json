@@ -1,0 +1,638 @@
+{
+  "Comp": {
+    "confidence": "exact",
+    "name": "Comp",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "W": {
+    "confidence": "exact",
+    "name": "W",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "v921748": {
+    "confidence": "medium",
+    "name": "Metric",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "v921748.M": {
+    "confidence": "medium",
+    "name": "Metric.M",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w249175": {
+    "confidence": "exact",
+    "name": "CanonicalHeights",
+    "notes": "Suffix-aligned anchor prefix; e.g. LangSilvermanConjecture.CanonicalHeights.Ground = w249175.w186652",
+    "source": "anchor"
+  },
+  "w258468": {
+    "confidence": "exact",
+    "name": "UniformPoints",
+    "notes": "Suffix-aligned anchor prefix; e.g. UniformBombieriLang.UniformPoints.PointBounds.Count = w258468.v819083.v028199",
+    "source": "anchor"
+  },
+  "w258468.v819083": {
+    "confidence": "exact",
+    "name": "UniformPoints.PointBounds",
+    "notes": "Suffix-aligned anchor prefix; e.g. UniformBombieriLang.UniformPoints.PointBounds.Count = w258468.v819083.v028199",
+    "source": "anchor"
+  },
+  "w341306": {
+    "confidence": "exact",
+    "name": "SmoothHypersurfaces",
+    "notes": "Suffix-aligned anchor prefix; e.g. ShafarevichVarieties.SmoothHypersurfaces.EffectiveCase.Count = w341306.w063834.v028199",
+    "source": "anchor"
+  },
+  "w341306.v690086": {
+    "confidence": "exact",
+    "name": "SmoothHypersurfaces.Quantitative",
+    "notes": "Suffix-aligned anchor prefix; e.g. ShafarevichVarieties.SmoothHypersurfaces.Quantitative.GoodReduction = w341306.v690086.w060234",
+    "source": "anchor"
+  },
+  "w341306.w063834": {
+    "confidence": "exact",
+    "name": "SmoothHypersurfaces.EffectiveCase",
+    "notes": "Suffix-aligned anchor prefix; e.g. ShafarevichVarieties.SmoothHypersurfaces.EffectiveCase.Count = w341306.w063834.v028199",
+    "source": "anchor"
+  },
+  "w351061": {
+    "confidence": "exact",
+    "name": "AbcStatement",
+    "notes": "Suffix-aligned anchor prefix; e.g. AbcInequalityFields.AbcStatement.SharpInequalityAllDegrees = w351061.w247849",
+    "source": "anchor"
+  },
+  "w387988": {
+    "confidence": "exact",
+    "name": "Corollaries",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.Corollaries.GeneratedCotangent.specialise = w387988.w607049.w809924",
+    "source": "anchor"
+  },
+  "w387988.w007212": {
+    "confidence": "exact",
+    "name": "Corollaries.ConductorCount",
+    "notes": "Suffix-aligned anchor prefix; e.g. SzpiroConjecture.Corollaries.ConductorCount.HasCoefficientOrders = w387988.w007212.w022120",
+    "source": "anchor"
+  },
+  "w387988.w430892": {
+    "confidence": "exact",
+    "name": "Corollaries.LogCotangent",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.Corollaries.LogCotangent.Homogeneous = w387988.w430892.v178736",
+    "source": "anchor"
+  },
+  "w387988.w607049": {
+    "confidence": "exact",
+    "name": "Corollaries.GeneratedCotangent",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.Corollaries.GeneratedCotangent.specialise = w387988.w607049.w809924",
+    "source": "anchor"
+  },
+  "w387988.w897473": {
+    "confidence": "exact",
+    "name": "Corollaries.Curves",
+    "notes": "Suffix-aligned anchor prefix; e.g. UniformMordellCountSharp.Corollaries.Curves.DegreeLe = w387988.w897473.w027929",
+    "source": "anchor"
+  },
+  "w387988.w898504": {
+    "confidence": "exact",
+    "name": "Corollaries.SumProduct",
+    "notes": "Suffix-aligned anchor prefix; e.g. ErdosSzemeredi.Corollaries.SumProduct.ExplicitConstantsForm.ManyFoldWith = w387988.w898504.w363232.w496674",
+    "source": "anchor"
+  },
+  "w387988.w898504.w363232": {
+    "confidence": "exact",
+    "name": "Corollaries.SumProduct.ExplicitConstantsForm",
+    "notes": "Suffix-aligned anchor prefix; e.g. ErdosSzemeredi.Corollaries.SumProduct.ExplicitConstantsForm.ManyFoldWith = w387988.w898504.w363232.w496674",
+    "source": "anchor"
+  },
+  "w403962": {
+    "confidence": "exact",
+    "name": "ExplicitBounds",
+    "notes": "Suffix-aligned anchor prefix; e.g. ClassGroupsAndFields.ExplicitBounds.CountingFieldsBounds.AllCountsWith = w403962.w179356.w932337",
+    "source": "anchor"
+  },
+  "w403962.w179356": {
+    "confidence": "exact",
+    "name": "ExplicitBounds.CountingFieldsBounds",
+    "notes": "Suffix-aligned anchor prefix; e.g. ClassGroupsAndFields.ExplicitBounds.CountingFieldsBounds.AllCountsWith = w403962.w179356.w932337",
+    "source": "anchor"
+  },
+  "w403962.w179356.v298554": {
+    "confidence": "exact",
+    "name": "ExplicitBounds.CountingFieldsBounds.TowerConstants",
+    "notes": "Suffix-aligned anchor prefix; e.g. ClassGroupsAndFields.ExplicitBounds.CountingFieldsBounds.TowerConstants.CountsFiveExponentials = w403962.w179356.v298554.w756217",
+    "source": "anchor"
+  },
+  "w403962.w926509": {
+    "confidence": "exact",
+    "name": "ExplicitBounds.RothTheorem",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveRoth.ExplicitBounds.RothTheorem.rothExplicitThreshold = w403962.w926509.w943374",
+    "source": "anchor"
+  },
+  "w439130": {
+    "confidence": "exact",
+    "name": "Arithmetic",
+    "notes": "Suffix-aligned anchor prefix; e.g. AbcInequalityFields.Arithmetic.AllDegreesForm.BoundedDegree.InequalityFixedDegree = w439130.w906888.v992012.w311916",
+    "source": "anchor"
+  },
+  "w439130.D": {
+    "confidence": "exact",
+    "name": "Arithmetic.D",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveMordellSharp.Arithmetic.D.Smooth = w439130.D.v374654",
+    "source": "anchor"
+  },
+  "w439130.E": {
+    "confidence": "exact",
+    "name": "Arithmetic.BoundConstants",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.Arithmetic.BoundConstants.ConstantFamily.comparisonConstant = w439130.E.w497490.w472919",
+    "source": "anchor"
+  },
+  "w439130.E.w497490": {
+    "confidence": "exact",
+    "name": "Arithmetic.BoundConstants.ConstantFamily",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.Arithmetic.BoundConstants.ConstantFamily.comparisonConstant = w439130.E.w497490.w472919",
+    "source": "anchor"
+  },
+  "w439130.Flat": {
+    "confidence": "exact",
+    "name": "Arithmetic.ConstantSlope",
+    "notes": "Suffix-aligned anchor prefix; e.g. AbcInequalityRelative.Arithmetic.ConstantSlope.AllFieldsAt = w439130.Flat.w297938",
+    "source": "anchor"
+  },
+  "w439130.V": {
+    "confidence": "exact",
+    "name": "Arithmetic.VojtaInequality",
+    "notes": "Suffix-aligned anchor prefix; e.g. BombieriLangConjecture.Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize = w439130.V.w618655.w854558",
+    "source": "anchor"
+  },
+  "w439130.V.w052580": {
+    "confidence": "exact",
+    "name": "Arithmetic.VojtaInequality.SchemeSetting",
+    "notes": "Suffix-aligned anchor prefix; e.g. BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.BigDivisorial = w439130.V.w052580.w736076",
+    "source": "anchor"
+  },
+  "w439130.V.w052580.v107705": {
+    "confidence": "exact",
+    "name": "Arithmetic.VojtaInequality.SchemeSetting.SearchProcedure",
+    "notes": "Suffix-aligned anchor prefix; e.g. BombieriLangHeights.Arithmetic.VojtaInequality.SchemeSetting.SearchProcedure.val = w439130.V.w052580.v107705.val",
+    "source": "anchor"
+  },
+  "w439130.V.w618655": {
+    "confidence": "exact",
+    "name": "Arithmetic.VojtaInequality.EffectiveForm",
+    "notes": "Suffix-aligned anchor prefix; e.g. BombieriLangConjecture.Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize = w439130.V.w618655.w854558",
+    "source": "anchor"
+  },
+  "w439130.v262029": {
+    "confidence": "exact",
+    "name": "Arithmetic.Variants",
+    "notes": "Suffix-aligned anchor prefix; e.g. ClassGroupsAndFields.Arithmetic.Variants.ExplicitInequalities.Torsion.ClassGroupTorsionWith = w439130.v262029.w451509.v502029.w547393",
+    "source": "anchor"
+  },
+  "w439130.v262029.w451509": {
+    "confidence": "exact",
+    "name": "Arithmetic.Variants.ExplicitInequalities",
+    "notes": "Suffix-aligned anchor prefix; e.g. ClassGroupsAndFields.Arithmetic.Variants.ExplicitInequalities.Torsion.ClassGroupTorsionWith = w439130.v262029.w451509.v502029.w547393",
+    "source": "anchor"
+  },
+  "w439130.v262029.w451509.v502029": {
+    "confidence": "exact",
+    "name": "Arithmetic.Variants.ExplicitInequalities.Torsion",
+    "notes": "Suffix-aligned anchor prefix; e.g. ClassGroupsAndFields.Arithmetic.Variants.ExplicitInequalities.Torsion.ClassGroupTorsionWith = w439130.v262029.w451509.v502029.w547393",
+    "source": "anchor"
+  },
+  "w439130.v274497": {
+    "confidence": "exact",
+    "name": "Arithmetic.RelativeForm",
+    "notes": "Suffix-aligned anchor prefix; e.g. AbcInequalityRelative.Arithmetic.RelativeForm.RelativeAt = w439130.v274497.w412950",
+    "source": "anchor"
+  },
+  "w439130.v447140": {
+    "confidence": "exact",
+    "name": "Arithmetic.Roth",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveRidout.Arithmetic.Roth.RidoutBound = w439130.v447140.w589546",
+    "source": "anchor"
+  },
+  "w439130.v447140.v204334": {
+    "confidence": "exact",
+    "name": "Arithmetic.Roth.Positivity",
+    "notes": "Suffix-aligned anchor prefix; e.g. SkolemPositivity.Arithmetic.Roth.Positivity.ClassDichotomyEffective = w439130.v447140.v204334.w081435",
+    "source": "anchor"
+  },
+  "w439130.v447140.v804606": {
+    "confidence": "exact",
+    "name": "Arithmetic.Roth.Subspace",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveSubspace.Arithmetic.Roth.Subspace.Frames = w439130.v447140.v804606.v249888",
+    "source": "anchor"
+  },
+  "w439130.v518328": {
+    "confidence": "exact",
+    "name": "Arithmetic.HeightTransfer",
+    "notes": "Suffix-aligned anchor prefix; e.g. BombieriLangHeights.Arithmetic.HeightTransfer.Data = w439130.v518328.v999155",
+    "source": "anchor"
+  },
+  "w439130.v648205": {
+    "confidence": "exact",
+    "name": "Arithmetic.Deduction",
+    "notes": "Suffix-aligned anchor prefix; e.g. FueterPolyaConjecture.Arithmetic.Deduction.BinaryValues.BinaryPolynomial = w439130.v648205.w626428.w260135",
+    "source": "anchor"
+  },
+  "w439130.v648205.w308999": {
+    "confidence": "exact",
+    "name": "Arithmetic.Deduction.RationalValues",
+    "notes": "Suffix-aligned anchor prefix; e.g. FueterPolyaConjecture.Arithmetic.Deduction.RationalValues.NoRatPairing = w439130.v648205.w308999.w906681",
+    "source": "anchor"
+  },
+  "w439130.v648205.w519749": {
+    "confidence": "exact",
+    "name": "Arithmetic.Deduction.SectorPacking",
+    "notes": "Suffix-aligned anchor prefix; e.g. PolynomialValues.Arithmetic.Deduction.SectorPacking.SectorPacking = w439130.v648205.w519749.w519749",
+    "source": "anchor"
+  },
+  "w439130.v648205.w540248": {
+    "confidence": "exact",
+    "name": "Arithmetic.Deduction.AnySector",
+    "notes": "Suffix-aligned anchor prefix; e.g. PolynomialValues.Arithmetic.Deduction.AnySector.DegreeTwo = w439130.v648205.w540248.w857601",
+    "source": "anchor"
+  },
+  "w439130.v648205.w626428": {
+    "confidence": "exact",
+    "name": "Arithmetic.Deduction.BinaryValues",
+    "notes": "Suffix-aligned anchor prefix; e.g. FueterPolyaConjecture.Arithmetic.Deduction.BinaryValues.BinaryPolynomial = w439130.v648205.w626428.w260135",
+    "source": "anchor"
+  },
+  "w439130.w078010": {
+    "confidence": "exact",
+    "name": "Arithmetic.FixedDegree",
+    "notes": "Suffix-aligned anchor prefix; e.g. AbcInequalityFields.Arithmetic.FixedDegree.SharpInequalityFixedDegree = w439130.w078010.w754962",
+    "source": "anchor"
+  },
+  "w439130.w180618": {
+    "confidence": "exact",
+    "name": "Arithmetic.CurveHeights",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveMordellSharp.Arithmetic.CurveHeights.SmoothPlane = w439130.w180618.w906751",
+    "source": "anchor"
+  },
+  "w439130.w242815": {
+    "confidence": "exact",
+    "name": "Arithmetic.PlaneOctic",
+    "notes": "Suffix-aligned anchor prefix; e.g. FourTermEquation.Arithmetic.PlaneOctic.HeightLe = w439130.w242815.w493557",
+    "source": "anchor"
+  },
+  "w439130.w285463": {
+    "confidence": "exact",
+    "name": "Arithmetic.SmoothCurve",
+    "notes": "Suffix-aligned anchor prefix; e.g. UniformMordellCountSharp.Arithmetic.SmoothCurve.constants = w439130.w285463.v996365",
+    "source": "anchor"
+  },
+  "w439130.w363232": {
+    "confidence": "exact",
+    "name": "Arithmetic.ExplicitConstantsForm",
+    "notes": "Suffix-aligned anchor prefix; e.g. SzpiroConjecture.Arithmetic.ExplicitConstantsForm.integerConstant = w439130.w363232.w704592",
+    "source": "anchor"
+  },
+  "w439130.w408040": {
+    "confidence": "exact",
+    "name": "Arithmetic.AmpleCotangent",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.Arithmetic.AmpleCotangent.Tangent = w439130.w408040.v732650",
+    "source": "anchor"
+  },
+  "w439130.w494928": {
+    "confidence": "exact",
+    "name": "Arithmetic.Brody",
+    "notes": "Suffix-aligned anchor prefix; e.g. BombieriLangHeights.Arithmetic.Brody.IsForm = w439130.w494928.w232148",
+    "source": "anchor"
+  },
+  "w439130.w559789": {
+    "confidence": "exact",
+    "name": "Arithmetic.LevelSeven",
+    "notes": "Suffix-aligned anchor prefix; e.g. FourTermEquation.Arithmetic.LevelSeven.NumberFieldForm.count = w439130.w559789.Field.v655071",
+    "source": "anchor"
+  },
+  "w439130.w559789.Field": {
+    "confidence": "exact",
+    "name": "Arithmetic.LevelSeven.NumberFieldForm",
+    "notes": "Suffix-aligned anchor prefix; e.g. FourTermEquation.Arithmetic.LevelSeven.NumberFieldForm.count = w439130.w559789.Field.v655071",
+    "source": "anchor"
+  },
+  "w439130.w611278": {
+    "confidence": "exact",
+    "name": "Arithmetic.AbelianHeights",
+    "notes": "Suffix-aligned anchor prefix; e.g. LangSilvermanConjecture.Arithmetic.AbelianHeights.AbelianVariety.IsInertiaAt = w439130.w611278.w864268.w432164",
+    "source": "anchor"
+  },
+  "w439130.w611278.w681870": {
+    "confidence": "exact",
+    "name": "Arithmetic.AbelianHeights.Neron",
+    "notes": "Suffix-aligned anchor prefix; e.g. LangSilvermanConjecture.Arithmetic.AbelianHeights.Neron.Eventually = w439130.w611278.w681870.v133500",
+    "source": "anchor"
+  },
+  "w439130.w611278.w864268": {
+    "confidence": "exact",
+    "name": "Arithmetic.AbelianHeights.AbelianVariety",
+    "notes": "Suffix-aligned anchor prefix; e.g. LangSilvermanConjecture.Arithmetic.AbelianHeights.AbelianVariety.IsInertiaAt = w439130.w611278.w864268.w432164",
+    "source": "anchor"
+  },
+  "w439130.w660845": {
+    "confidence": "exact",
+    "name": "Arithmetic.IntegralPoints",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveMordellSharp.Arithmetic.IntegralPoints.AllDegrees.Mordell = w439130.w660845.w517469.w092545",
+    "source": "anchor"
+  },
+  "w439130.w660845.w517469": {
+    "confidence": "exact",
+    "name": "Arithmetic.IntegralPoints.AllDegrees",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveMordellSharp.Arithmetic.IntegralPoints.AllDegrees.Mordell = w439130.w660845.w517469.w092545",
+    "source": "anchor"
+  },
+  "w439130.w680124": {
+    "confidence": "exact",
+    "name": "Arithmetic.ProjectiveHeights",
+    "notes": "Suffix-aligned anchor prefix; e.g. BombieriLangHeights.Arithmetic.ProjectiveHeights.zerosAt = w439130.w680124.w097496",
+    "source": "anchor"
+  },
+  "w439130.w772194": {
+    "confidence": "exact",
+    "name": "Arithmetic.Hyperbolic",
+    "notes": "Suffix-aligned anchor prefix; e.g. BombieriLangConjecture.Arithmetic.Hyperbolic.HyperbolicFinite = w439130.w772194.w536342",
+    "source": "anchor"
+  },
+  "w439130.w772194.v795747": {
+    "confidence": "exact",
+    "name": "Arithmetic.Hyperbolic.Log",
+    "notes": "Suffix-aligned anchor prefix; e.g. BombieriLangConjecture.Arithmetic.Hyperbolic.Log.IsLogGeneralType = w439130.w772194.v795747.w015583",
+    "source": "anchor"
+  },
+  "w439130.w824234": {
+    "confidence": "exact",
+    "name": "Arithmetic.SearchHeights",
+    "notes": "Suffix-aligned anchor prefix; e.g. BombieriLangHeights.Arithmetic.SearchHeights.zerosOf = w439130.w824234.w410638",
+    "source": "anchor"
+  },
+  "w439130.w832602": {
+    "confidence": "exact",
+    "name": "Arithmetic.VojtaEffective",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.Arithmetic.VojtaEffective.vojtaConst = w439130.w832602.w048771",
+    "source": "anchor"
+  },
+  "w439130.w839823": {
+    "confidence": "exact",
+    "name": "Arithmetic.CurveBounds",
+    "notes": "Suffix-aligned anchor prefix; e.g. UniformMordellCount.Arithmetic.CurveBounds.degreeBound = w439130.w839823.w565234",
+    "source": "anchor"
+  },
+  "w439130.w845435": {
+    "confidence": "exact",
+    "name": "Arithmetic.PlaneModel",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveMordellSharp.Arithmetic.PlaneModel.Genus = w439130.w845435.w541206",
+    "source": "anchor"
+  },
+  "w439130.w906888": {
+    "confidence": "exact",
+    "name": "Arithmetic.AllDegreesForm",
+    "notes": "Suffix-aligned anchor prefix; e.g. AbcInequalityFields.Arithmetic.AllDegreesForm.BoundedDegree.InequalityFixedDegree = w439130.w906888.v992012.w311916",
+    "source": "anchor"
+  },
+  "w439130.w906888.v992012": {
+    "confidence": "exact",
+    "name": "Arithmetic.AllDegreesForm.BoundedDegree",
+    "notes": "Suffix-aligned anchor prefix; e.g. AbcInequalityFields.Arithmetic.AllDegreesForm.BoundedDegree.InequalityFixedDegree = w439130.w906888.v992012.w311916",
+    "source": "anchor"
+  },
+  "w439130.w949381": {
+    "confidence": "exact",
+    "name": "Arithmetic.ConstantTuple",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.Arithmetic.ConstantTuple.constantSizeC = w439130.w949381.w468242",
+    "source": "anchor"
+  },
+  "w451774": {
+    "confidence": "low",
+    "name": "Sat",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w451774.w207321": {
+    "confidence": "low",
+    "name": "Sat.Line",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559": {
+    "confidence": "medium",
+    "name": "Witt",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.v028199": {
+    "confidence": "medium",
+    "name": "Witt.SeriesBounds",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.v463352": {
+    "confidence": "medium",
+    "name": "Witt.Subring",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w023155": {
+    "confidence": "medium",
+    "name": "Witt.ProdBounds",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w071471": {
+    "confidence": "medium",
+    "name": "Witt.Degree",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w107842": {
+    "confidence": "medium",
+    "name": "Witt.Local",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w137641": {
+    "confidence": "low",
+    "name": "Witt.Summing",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w204929": {
+    "confidence": "medium",
+    "name": "Witt.Weight",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w207321": {
+    "confidence": "medium",
+    "name": "Witt.Series",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w544864": {
+    "confidence": "medium",
+    "name": "Witt.PolyFil",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w557959": {
+    "confidence": "medium",
+    "name": "Witt.Bounded",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w582300": {
+    "confidence": "medium",
+    "name": "Witt.Basis",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w613796": {
+    "confidence": "medium",
+    "name": "Witt.Ghost",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w647649": {
+    "confidence": "medium",
+    "name": "Witt.Shift",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w683905": {
+    "confidence": "medium",
+    "name": "Witt.Rename",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w711835": {
+    "confidence": "medium",
+    "name": "Witt.Elimination",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w786859": {
+    "confidence": "medium",
+    "name": "Witt.Pole",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w867448": {
+    "confidence": "medium",
+    "name": "Witt.Truncate",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w903179": {
+    "confidence": "medium",
+    "name": "Witt.Deriv",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w548559.w992120": {
+    "confidence": "medium",
+    "name": "Witt.Count",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w552359": {
+    "confidence": "medium",
+    "name": "Kernel",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w552359.w105355": {
+    "confidence": "medium",
+    "name": "Kernel.Sort",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w630365": {
+    "confidence": "exact",
+    "name": "AbelianSetting",
+    "notes": "Suffix-aligned anchor prefix; e.g. EffectiveFaltingsCosets.AbelianSetting.Algebraic = w630365.v864631",
+    "source": "anchor"
+  },
+  "w675311": {
+    "confidence": "exact",
+    "name": "ProjectiveVarieties",
+    "notes": "Suffix-aligned anchor prefix; e.g. ShafarevichVarieties.ProjectiveVarieties.BirationalCase.Birational = w675311.w785506.v405209",
+    "source": "anchor"
+  },
+  "w675311.w124916": {
+    "confidence": "exact",
+    "name": "ProjectiveVarieties.GeneralTypeCase",
+    "notes": "Suffix-aligned anchor prefix; e.g. ShafarevichVarieties.ProjectiveVarieties.GeneralTypeCase.Generate = w675311.w124916.w363542",
+    "source": "anchor"
+  },
+  "w675311.w335229": {
+    "confidence": "exact",
+    "name": "ProjectiveVarieties.FieldCase",
+    "notes": "Suffix-aligned anchor prefix; e.g. ShafarevichVarieties.ProjectiveVarieties.FieldCase.GoodOutside = w675311.w335229.w774226",
+    "source": "anchor"
+  },
+  "w675311.w785506": {
+    "confidence": "exact",
+    "name": "ProjectiveVarieties.BirationalCase",
+    "notes": "Suffix-aligned anchor prefix; e.g. ShafarevichVarieties.ProjectiveVarieties.BirationalCase.Birational = w675311.w785506.v405209",
+    "source": "anchor"
+  },
+  "w702762": {
+    "confidence": "exact",
+    "name": "CountingFields",
+    "notes": "Suffix-aligned anchor prefix; e.g. ClassGroupsAndFields.CountingFields.AtMost = w702762.w468562",
+    "source": "anchor"
+  },
+  "w803620": {
+    "confidence": "exact",
+    "name": "UniformBounds",
+    "notes": "Suffix-aligned anchor prefix; e.g. UniformBombieriLang.UniformBounds.GeneralPosition.CutOutInWeight = w803620.v893965.v468098",
+    "source": "anchor"
+  },
+  "w803620.v893965": {
+    "confidence": "exact",
+    "name": "UniformBounds.GeneralPosition",
+    "notes": "Suffix-aligned anchor prefix; e.g. UniformBombieriLang.UniformBounds.GeneralPosition.CutOutInWeight = w803620.v893965.v468098",
+    "source": "anchor"
+  },
+  "w848704": {
+    "confidence": "exact",
+    "name": "DynamicalSetting",
+    "notes": "Suffix-aligned anchor prefix; e.g. UniformBombieriLang.DynamicalSetting.Closed = w848704.v556251",
+    "source": "anchor"
+  },
+  "w872523": {
+    "confidence": "exact",
+    "name": "TorsionPoints",
+    "notes": "Suffix-aligned anchor prefix; e.g. TorsionConjecture.TorsionPoints.CMFieldProperties = w872523.w731238",
+    "source": "anchor"
+  },
+  "w908563": {
+    "confidence": "exact",
+    "name": "GaloisImages",
+    "notes": "Suffix-aligned anchor prefix; e.g. SerreUniformityQuestion.GaloisImages.ContainsSpecialLinear = w908563.w524132",
+    "source": "anchor"
+  },
+  "w920300": {
+    "confidence": "exact",
+    "name": "ExtendedRiemannHypothesis",
+    "notes": "Suffix-aligned anchor prefix; e.g. ExtendedRiemannHypothesis.Statement = w920300.w740790",
+    "source": "anchor"
+  },
+  "w933934": {
+    "confidence": "medium",
+    "name": "Perm",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  },
+  "w983227": {
+    "confidence": "low",
+    "name": "FinField",
+    "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
+    "source": "file"
+  }
+}

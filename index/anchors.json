@@ -1,0 +1,3450 @@
+[
+  {
+    "file": "Statements/BombieriLangConjectureProvedB.lean",
+    "line_no": 7,
+    "obfuscated": "w439130.V.w052580.w172914",
+    "project": "project-01",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.wedgeD",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.wedgeD"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedB.lean",
+    "line_no": 8,
+    "obfuscated": "w439130.V.w052580.w187923",
+    "project": "project-01",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.PluriForm",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.PluriForm"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedB.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.V.w052580.w502629",
+    "project": "project-01",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.HasTrdeg",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.HasTrdeg"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedB.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.V.w052580.w816067",
+    "project": "project-01",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.IndependentRatios",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IndependentRatios"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedB.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.w772194.v795747.w193029",
+    "project": "project-01",
+    "readable": "BombieriLangConjecture.Arithmetic.Hyperbolic.Log.OffBoundary",
+    "readable_suffix": "Arithmetic.Hyperbolic.Log.OffBoundary"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedB.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.w772194.v795747.w311490",
+    "project": "project-01",
+    "readable": "BombieriLangConjecture.Arithmetic.Hyperbolic.Log.IsLogOn",
+    "readable_suffix": "Arithmetic.Hyperbolic.Log.IsLogOn"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedB.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.w772194.v795747.w015583",
+    "project": "project-01",
+    "readable": "BombieriLangConjecture.Arithmetic.Hyperbolic.Log.IsLogGeneralType",
+    "readable_suffix": "Arithmetic.Hyperbolic.Log.IsLogGeneralType"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedB.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.w772194.w536342",
+    "project": "project-01",
+    "readable": "BombieriLangConjecture.Arithmetic.Hyperbolic.HyperbolicFinite",
+    "readable_suffix": "Arithmetic.Hyperbolic.HyperbolicFinite"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.w611278.w316878",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.placeOrder",
+    "readable_suffix": "Arithmetic.AbelianHeights.placeOrder"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.w611278.w886516",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.IsAbovePlace",
+    "readable_suffix": "Arithmetic.AbelianHeights.IsAbovePlace"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.w611278.w823236",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.normalizedLogAbs",
+    "readable_suffix": "Arithmetic.AbelianHeights.normalizedLogAbs"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.w611278.w052957",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.InLogLattice",
+    "readable_suffix": "Arithmetic.AbelianHeights.InLogLattice"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.w611278.w864268.w189154",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.AbelianVariety.specOver",
+    "readable_suffix": "Arithmetic.AbelianHeights.AbelianVariety.specOver"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.w611278.w864268.w331436",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.AbelianVariety.sectionValue",
+    "readable_suffix": "Arithmetic.AbelianHeights.AbelianVariety.sectionValue"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 16,
+    "obfuscated": "w439130.w611278.w864268.w432164",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.AbelianVariety.IsInertiaAt",
+    "readable_suffix": "Arithmetic.AbelianHeights.AbelianVariety.IsInertiaAt"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 17,
+    "obfuscated": "w439130.w611278.w765773",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.IsCompositum",
+    "readable_suffix": "Arithmetic.AbelianHeights.IsCompositum"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 18,
+    "obfuscated": "w439130.w611278.w681870.w620455",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.Neron.RegularOn",
+    "readable_suffix": "Arithmetic.AbelianHeights.Neron.RegularOn"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 19,
+    "obfuscated": "w439130.w611278.w681870.w605109",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.Neron.IsSmoothPlace",
+    "readable_suffix": "Arithmetic.AbelianHeights.Neron.IsSmoothPlace"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 20,
+    "obfuscated": "w439130.w611278.w681870.w170831",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.Neron.smoothMultipliers",
+    "readable_suffix": "Arithmetic.AbelianHeights.Neron.smoothMultipliers"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 21,
+    "obfuscated": "w439130.w611278.w681870.v133500",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.Arithmetic.AbelianHeights.Neron.Eventually",
+    "readable_suffix": "Arithmetic.AbelianHeights.Neron.Eventually"
+  },
+  {
+    "file": "Statements/LangSilvermanConjectureProved.lean",
+    "line_no": 22,
+    "obfuscated": "w249175.w186652",
+    "project": "project-01",
+    "readable": "LangSilvermanConjecture.CanonicalHeights.Ground",
+    "readable_suffix": "CanonicalHeights.Ground"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedA.lean",
+    "line_no": 5,
+    "obfuscated": "w341306.w209013",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.SmoothHypersurfaces.IsSmoothForm",
+    "readable_suffix": "SmoothHypersurfaces.IsSmoothForm"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedA.lean",
+    "line_no": 6,
+    "obfuscated": "w341306.subst",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.SmoothHypersurfaces.subst",
+    "readable_suffix": "SmoothHypersurfaces.subst"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedA.lean",
+    "line_no": 7,
+    "obfuscated": "w341306.v690086.w060234",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.SmoothHypersurfaces.Quantitative.GoodReduction",
+    "readable_suffix": "SmoothHypersurfaces.Quantitative.GoodReduction"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedA.lean",
+    "line_no": 8,
+    "obfuscated": "w341306.w063834.v966035",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.SmoothHypersurfaces.EffectiveCase.cond",
+    "readable_suffix": "SmoothHypersurfaces.EffectiveCase.cond"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedA.lean",
+    "line_no": 9,
+    "obfuscated": "w341306.w063834.w321121",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.SmoothHypersurfaces.EffectiveCase.Szpiro",
+    "readable_suffix": "SmoothHypersurfaces.EffectiveCase.Szpiro"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedA.lean",
+    "line_no": 10,
+    "obfuscated": "w341306.w063834.v028199",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.SmoothHypersurfaces.EffectiveCase.Count",
+    "readable_suffix": "SmoothHypersurfaces.EffectiveCase.Count"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 7,
+    "obfuscated": "w341306.subst",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.SmoothHypersurfaces.subst",
+    "readable_suffix": "SmoothHypersurfaces.subst"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 8,
+    "obfuscated": "w341306.w063834.v966035",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.SmoothHypersurfaces.EffectiveCase.cond",
+    "readable_suffix": "SmoothHypersurfaces.EffectiveCase.cond"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 11,
+    "obfuscated": "w675311.v795985",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.ProjectiveVarieties.IsSaturated",
+    "readable_suffix": "ProjectiveVarieties.IsSaturated"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 12,
+    "obfuscated": "w675311.v466447",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.ProjectiveVarieties.tangent",
+    "readable_suffix": "ProjectiveVarieties.tangent"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 13,
+    "obfuscated": "w675311.move",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.ProjectiveVarieties.move",
+    "readable_suffix": "ProjectiveVarieties.move"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 14,
+    "obfuscated": "w675311.w785506.w199692",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.ProjectiveVarieties.BirationalCase.IsFunctionField",
+    "readable_suffix": "ProjectiveVarieties.BirationalCase.IsFunctionField"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 15,
+    "obfuscated": "w675311.w785506.v405209",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.ProjectiveVarieties.BirationalCase.Birational",
+    "readable_suffix": "ProjectiveVarieties.BirationalCase.Birational"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 16,
+    "obfuscated": "w675311.w335229.v374654",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.ProjectiveVarieties.FieldCase.Smooth",
+    "readable_suffix": "ProjectiveVarieties.FieldCase.Smooth"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 17,
+    "obfuscated": "w675311.w335229.w774226",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.ProjectiveVarieties.FieldCase.GoodOutside",
+    "readable_suffix": "ProjectiveVarieties.FieldCase.GoodOutside"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 18,
+    "obfuscated": "w675311.w124916.v349236",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.ProjectiveVarieties.GeneralTypeCase.Local",
+    "readable_suffix": "ProjectiveVarieties.GeneralTypeCase.Local"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 19,
+    "obfuscated": "w675311.w124916.w590309",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.ProjectiveVarieties.GeneralTypeCase.SameModel",
+    "readable_suffix": "ProjectiveVarieties.GeneralTypeCase.SameModel"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 20,
+    "obfuscated": "w675311.w124916.w363542",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.ProjectiveVarieties.GeneralTypeCase.Generate",
+    "readable_suffix": "ProjectiveVarieties.GeneralTypeCase.Generate"
+  },
+  {
+    "file": "Statements/ShafarevichVarietiesProvedB.lean",
+    "line_no": 21,
+    "obfuscated": "w675311.w124916.w926949",
+    "project": "project-01",
+    "readable": "ShafarevichVarieties.ProjectiveVarieties.GeneralTypeCase.Isomorphic",
+    "readable_suffix": "ProjectiveVarieties.GeneralTypeCase.Isomorphic"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 9,
+    "obfuscated": "w351061.ht",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.AbcStatement.absoluteLogHeight",
+    "readable_suffix": "AbcStatement.absoluteLogHeight"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 10,
+    "obfuscated": "w387988.w601363",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.DivAt",
+    "readable_suffix": "Corollaries.DivAt"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 11,
+    "obfuscated": "w387988.w737083",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.IntegralAt",
+    "readable_suffix": "Corollaries.IntegralAt"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 12,
+    "obfuscated": "w387988.w116968",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.IsModelAt",
+    "readable_suffix": "Corollaries.IsModelAt"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 13,
+    "obfuscated": "w387988.w029572",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.minDiscOrd",
+    "readable_suffix": "Corollaries.minDiscOrd"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 14,
+    "obfuscated": "w387988.v405730",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.condExp",
+    "readable_suffix": "Corollaries.condExp"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 15,
+    "obfuscated": "w387988.w072606",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.logMinDisc",
+    "readable_suffix": "Corollaries.logMinDisc"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 16,
+    "obfuscated": "w387988.w372971",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.logTameCond",
+    "readable_suffix": "Corollaries.logTameCond"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 17,
+    "obfuscated": "w387988.w420111",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.jInv",
+    "readable_suffix": "Corollaries.jInv"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 18,
+    "obfuscated": "w387988.w021869",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.naiveCurveHeight",
+    "readable_suffix": "Corollaries.naiveCurveHeight"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 21,
+    "obfuscated": "w387988.w482761",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.SzpiroFieldSharpWith",
+    "readable_suffix": "Corollaries.SzpiroFieldSharpWith"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 23,
+    "obfuscated": "w387988.w547942",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.JInvariantHeightFieldSharpWith",
+    "readable_suffix": "Corollaries.JInvariantHeightFieldSharpWith"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedF.lean",
+    "line_no": 25,
+    "obfuscated": "w387988.w405191",
+    "project": "project-01",
+    "readable": "SzpiroConjectureSharp.Corollaries.GeneralisedSzpiroFieldSharpWith",
+    "readable_suffix": "Corollaries.GeneralisedSzpiroFieldSharpWith"
+  },
+  {
+    "file": "Statements/TorsionConjectureProved.lean",
+    "line_no": 9,
+    "obfuscated": "w630365.v864631",
+    "project": "project-01",
+    "readable": "TorsionConjecture.AbelianSetting.Algebraic",
+    "readable_suffix": "AbelianSetting.Algebraic"
+  },
+  {
+    "file": "Statements/TorsionConjectureProved.lean",
+    "line_no": 10,
+    "obfuscated": "w630365.w186652",
+    "project": "project-01",
+    "readable": "TorsionConjecture.AbelianSetting.Ground",
+    "readable_suffix": "AbelianSetting.Ground"
+  },
+  {
+    "file": "Statements/TorsionConjectureProved.lean",
+    "line_no": 11,
+    "obfuscated": "w630365.w756521",
+    "project": "project-01",
+    "readable": "TorsionConjecture.AbelianSetting.specMap",
+    "readable_suffix": "AbelianSetting.specMap"
+  },
+  {
+    "file": "Statements/TorsionConjectureProved.lean",
+    "line_no": 12,
+    "obfuscated": "w872523.bound",
+    "project": "project-01",
+    "readable": "TorsionConjecture.TorsionPoints.bound",
+    "readable_suffix": "TorsionPoints.bound"
+  },
+  {
+    "file": "Statements/TorsionConjectureProved.lean",
+    "line_no": 13,
+    "obfuscated": "w872523.w974330",
+    "project": "project-01",
+    "readable": "TorsionConjecture.TorsionPoints.IsCM",
+    "readable_suffix": "TorsionPoints.IsCM"
+  },
+  {
+    "file": "Statements/TorsionConjectureProved.lean",
+    "line_no": 14,
+    "obfuscated": "w872523.w731238",
+    "project": "project-01",
+    "readable": "TorsionConjecture.TorsionPoints.CMFieldProperties",
+    "readable_suffix": "TorsionPoints.CMFieldProperties"
+  },
+  {
+    "file": "Statements/AbcInequalityRelativeProvedB.lean",
+    "line_no": 10,
+    "obfuscated": "w351061.ht",
+    "project": "project-02",
+    "readable": "AbcInequalityRelative.AbcStatement.absoluteLogHeight",
+    "readable_suffix": "AbcStatement.absoluteLogHeight"
+  },
+  {
+    "file": "Statements/AbcInequalityRelativeProvedB.lean",
+    "line_no": 11,
+    "obfuscated": "w351061.w647290",
+    "project": "project-02",
+    "readable": "AbcInequalityRelative.AbcStatement.logarithmicRadical",
+    "readable_suffix": "AbcStatement.logarithmicRadical"
+  },
+  {
+    "file": "Statements/AbcInequalityRelativeProvedB.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.Flat.w297938",
+    "project": "project-02",
+    "readable": "AbcInequalityRelative.Arithmetic.ConstantSlope.AllFieldsAt",
+    "readable_suffix": "Arithmetic.ConstantSlope.AllFieldsAt"
+  },
+  {
+    "file": "Statements/AbcInequalityRelativeProvedB.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.Flat.w780692",
+    "project": "project-02",
+    "readable": "AbcInequalityRelative.Arithmetic.ConstantSlope.SlopeTwoWith",
+    "readable_suffix": "Arithmetic.ConstantSlope.SlopeTwoWith"
+  },
+  {
+    "file": "Statements/AbcInequalityRelativeProvedB.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.Flat.w915987",
+    "project": "project-02",
+    "readable": "AbcInequalityRelative.Arithmetic.ConstantSlope.SlopeOneWith",
+    "readable_suffix": "Arithmetic.ConstantSlope.SlopeOneWith"
+  },
+  {
+    "file": "Statements/AbcInequalityRelativeProvedB.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.Flat.w377971",
+    "project": "project-02",
+    "readable": "AbcInequalityRelative.Arithmetic.ConstantSlope.SlopeTwoExplicit",
+    "readable_suffix": "Arithmetic.ConstantSlope.SlopeTwoExplicit"
+  },
+  {
+    "file": "Statements/AbcInequalityRelativeProvedB.lean",
+    "line_no": 16,
+    "obfuscated": "w439130.Flat.w702975",
+    "project": "project-02",
+    "readable": "AbcInequalityRelative.Arithmetic.ConstantSlope.SlopeOneExplicit",
+    "readable_suffix": "Arithmetic.ConstantSlope.SlopeOneExplicit"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedA.lean",
+    "line_no": 10,
+    "obfuscated": "w351061.ht",
+    "project": "project-03",
+    "readable": "EffectiveMordellSharp.AbcStatement.absoluteLogHeight",
+    "readable_suffix": "AbcStatement.absoluteLogHeight"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedA.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.D.v374654",
+    "project": "project-03",
+    "readable": "EffectiveMordellSharp.Arithmetic.D.Smooth",
+    "readable_suffix": "Arithmetic.D.Smooth"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedA.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.D.w732003",
+    "project": "project-03",
+    "readable": "EffectiveMordellSharp.Arithmetic.D.SuperellipticCondition",
+    "readable_suffix": "Arithmetic.D.SuperellipticCondition"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedA.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.D.v088786",
+    "project": "project-03",
+    "readable": "EffectiveMordellSharp.Arithmetic.D.hP",
+    "readable_suffix": "Arithmetic.D.hP"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedA.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.D.v074802",
+    "project": "project-03",
+    "readable": "EffectiveMordellSharp.Arithmetic.D.hU",
+    "readable_suffix": "Arithmetic.D.hU"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedA.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.w180618.w443143",
+    "project": "project-03",
+    "readable": "EffectiveMordellSharp.Arithmetic.CurveHeights.Superelliptic",
+    "readable_suffix": "Arithmetic.CurveHeights.Superelliptic"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedA.lean",
+    "line_no": 16,
+    "obfuscated": "w439130.w180618.w906751",
+    "project": "project-03",
+    "readable": "EffectiveMordellSharp.Arithmetic.CurveHeights.SmoothPlane",
+    "readable_suffix": "Arithmetic.CurveHeights.SmoothPlane"
+  },
+  {
+    "file": "Statements/EffectiveRidoutProved.lean",
+    "line_no": 5,
+    "obfuscated": "w439130.v447140.v804937",
+    "project": "project-03",
+    "readable": "EffectiveRidout.Arithmetic.Roth.coefficientNorm",
+    "readable_suffix": "Arithmetic.Roth.coefficientNorm"
+  },
+  {
+    "file": "Statements/EffectiveRidoutProved.lean",
+    "line_no": 6,
+    "obfuscated": "w439130.v447140.w990363",
+    "project": "project-03",
+    "readable": "EffectiveRidout.Arithmetic.Roth.logSum",
+    "readable_suffix": "Arithmetic.Roth.logSum"
+  },
+  {
+    "file": "Statements/EffectiveRidoutProved.lean",
+    "line_no": 7,
+    "obfuscated": "w439130.v447140.w589546",
+    "project": "project-03",
+    "readable": "EffectiveRidout.Arithmetic.Roth.RidoutBound",
+    "readable_suffix": "Arithmetic.Roth.RidoutBound"
+  },
+  {
+    "file": "Statements/EffectiveRidoutProved.lean",
+    "line_no": 8,
+    "obfuscated": "w439130.v447140.w066673",
+    "project": "project-03",
+    "readable": "EffectiveRidout.Arithmetic.Roth.RidoutWith",
+    "readable_suffix": "Arithmetic.Roth.RidoutWith"
+  },
+  {
+    "file": "Statements/EffectiveRidoutProved.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.v447140.w121076",
+    "project": "project-03",
+    "readable": "EffectiveRidout.Arithmetic.Roth.ridoutExplicit",
+    "readable_suffix": "Arithmetic.Roth.ridoutExplicit"
+  },
+  {
+    "file": "Statements/ErdosSzemerediProved.lean",
+    "line_no": 6,
+    "obfuscated": "w387988.w898504.w903181",
+    "project": "project-03",
+    "readable": "ErdosSzemeredi.Corollaries.SumProduct.sums",
+    "readable_suffix": "Corollaries.SumProduct.sums"
+  },
+  {
+    "file": "Statements/ErdosSzemerediProved.lean",
+    "line_no": 7,
+    "obfuscated": "w387988.w898504.v347419",
+    "project": "project-03",
+    "readable": "ErdosSzemeredi.Corollaries.SumProduct.prods",
+    "readable_suffix": "Corollaries.SumProduct.prods"
+  },
+  {
+    "file": "Statements/ErdosSzemerediProved.lean",
+    "line_no": 8,
+    "obfuscated": "w351061.w719260",
+    "project": "project-03",
+    "readable": "ErdosSzemeredi.AbcStatement.tower",
+    "readable_suffix": "AbcStatement.tower"
+  },
+  {
+    "file": "Statements/ErdosSzemerediProved.lean",
+    "line_no": 9,
+    "obfuscated": "w387988.w898504.w363232.w227842",
+    "project": "project-03",
+    "readable": "ErdosSzemeredi.Corollaries.SumProduct.ExplicitConstantsForm.SumProductWith",
+    "readable_suffix": "Corollaries.SumProduct.ExplicitConstantsForm.SumProductWith"
+  },
+  {
+    "file": "Statements/ErdosSzemerediProved.lean",
+    "line_no": 10,
+    "obfuscated": "w387988.w898504.w363232.w159041",
+    "project": "project-03",
+    "readable": "ErdosSzemeredi.Corollaries.SumProduct.ExplicitConstantsForm.ThreeSets",
+    "readable_suffix": "Corollaries.SumProduct.ExplicitConstantsForm.ThreeSets"
+  },
+  {
+    "file": "Statements/ErdosSzemerediProved.lean",
+    "line_no": 11,
+    "obfuscated": "w387988.w898504.w363232.w496674",
+    "project": "project-03",
+    "readable": "ErdosSzemeredi.Corollaries.SumProduct.ExplicitConstantsForm.ManyFoldWith",
+    "readable_suffix": "Corollaries.SumProduct.ExplicitConstantsForm.ManyFoldWith"
+  },
+  {
+    "file": "Statements/ErdosSzemerediProved.lean",
+    "line_no": 12,
+    "obfuscated": "w387988.w898504.w363232.w906684",
+    "project": "project-03",
+    "readable": "ErdosSzemeredi.Corollaries.SumProduct.ExplicitConstantsForm.ManyTerms",
+    "readable_suffix": "Corollaries.SumProduct.ExplicitConstantsForm.ManyTerms"
+  },
+  {
+    "file": "Statements/FueterPolyaExplicitProved.lean",
+    "line_no": 5,
+    "obfuscated": "w439130.v648205.w308999.w920831",
+    "project": "project-03",
+    "readable": "FueterPolyaExplicit.Arithmetic.Deduction.RationalValues.InjectiveFrom",
+    "readable_suffix": "Arithmetic.Deduction.RationalValues.InjectiveFrom"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 6,
+    "obfuscated": "w439130.v447140.v804606.w806292",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Subspace.IsLinearRecurrence",
+    "readable_suffix": "Arithmetic.Roth.Subspace.IsLinearRecurrence"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 7,
+    "obfuscated": "w439130.v447140.v804606.w643889",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Subspace.recurrenceCharPoly",
+    "readable_suffix": "Arithmetic.Roth.Subspace.recurrenceCharPoly"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 8,
+    "obfuscated": "w439130.v447140.v804606.w026530",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Subspace.torsionBound",
+    "readable_suffix": "Arithmetic.Roth.Subspace.torsionBound"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.v447140.v804606.w321188",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Subspace.expPolySum",
+    "readable_suffix": "Arithmetic.Roth.Subspace.expPolySum"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.v447140.v804606.w558593",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Subspace.skolemPeriod",
+    "readable_suffix": "Arithmetic.Roth.Subspace.skolemPeriod"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.v447140.v804606.w867768",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Subspace.recurrenceStep",
+    "readable_suffix": "Arithmetic.Roth.Subspace.recurrenceStep"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.v447140.v804606.w875853",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Subspace.listRecurrence",
+    "readable_suffix": "Arithmetic.Roth.Subspace.listRecurrence"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.v447140.v804606.w622670",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Subspace.IsSimpleList",
+    "readable_suffix": "Arithmetic.Roth.Subspace.IsSimpleList"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.v447140.v204334.w733343",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.IsRecurrence",
+    "readable_suffix": "Arithmetic.Roth.Positivity.IsRecurrence"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.v447140.v204334.w467722",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.IsClassForm",
+    "readable_suffix": "Arithmetic.Roth.Positivity.IsClassForm"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 16,
+    "obfuscated": "w439130.v447140.v204334.w820725",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.IsRecList",
+    "readable_suffix": "Arithmetic.Roth.Positivity.IsRecList"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 17,
+    "obfuscated": "w439130.v447140.v204334.w966123",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.dominantModulus",
+    "readable_suffix": "Arithmetic.Roth.Positivity.dominantModulus"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 18,
+    "obfuscated": "w439130.v447140.v204334.w141269",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.dominantIndices",
+    "readable_suffix": "Arithmetic.Roth.Positivity.dominantIndices"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 19,
+    "obfuscated": "w439130.v447140.v204334.w035868",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.dominantPart",
+    "readable_suffix": "Arithmetic.Roth.Positivity.dominantPart"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 20,
+    "obfuscated": "w439130.v447140.v204334.w146320",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.dominantDegree",
+    "readable_suffix": "Arithmetic.Roth.Positivity.dominantDegree"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 21,
+    "obfuscated": "w439130.v447140.v204334.w570454",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.dominantLead",
+    "readable_suffix": "Arithmetic.Roth.Positivity.dominantLead"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 22,
+    "obfuscated": "w439130.v447140.v204334.w612299",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.dominantCount",
+    "readable_suffix": "Arithmetic.Roth.Positivity.dominantCount"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 23,
+    "obfuscated": "w439130.v447140.v204334.w389237",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.IsStableClass",
+    "readable_suffix": "Arithmetic.Roth.Positivity.IsStableClass"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 24,
+    "obfuscated": "w439130.v447140.v204334.w643925",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.IsOscillatingClass",
+    "readable_suffix": "Arithmetic.Roth.Positivity.IsOscillatingClass"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 25,
+    "obfuscated": "w439130.v447140.v204334.w940569",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.IsCriticalClass",
+    "readable_suffix": "Arithmetic.Roth.Positivity.IsCriticalClass"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 26,
+    "obfuscated": "w439130.v447140.v204334.w800532",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.IsTameClass",
+    "readable_suffix": "Arithmetic.Roth.Positivity.IsTameClass"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 27,
+    "obfuscated": "w439130.v447140.v204334.w368302",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.ClassesSatisfy",
+    "readable_suffix": "Arithmetic.Roth.Positivity.ClassesSatisfy"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 28,
+    "obfuscated": "w439130.v447140.v204334.w609207",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.ClassFormExists",
+    "readable_suffix": "Arithmetic.Roth.Positivity.ClassFormExists"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 29,
+    "obfuscated": "w439130.v447140.v204334.w354126",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.ClassFormCount",
+    "readable_suffix": "Arithmetic.Roth.Positivity.ClassFormCount"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 30,
+    "obfuscated": "w439130.v447140.v204334.w691623",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.SignThresholdWith",
+    "readable_suffix": "Arithmetic.Roth.Positivity.SignThresholdWith"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 31,
+    "obfuscated": "w439130.v447140.v204334.w276568",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.SignThresholdEffective",
+    "readable_suffix": "Arithmetic.Roth.Positivity.SignThresholdEffective"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 32,
+    "obfuscated": "w439130.v447140.v204334.w604360",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.ClassDichotomyWith",
+    "readable_suffix": "Arithmetic.Roth.Positivity.ClassDichotomyWith"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 33,
+    "obfuscated": "w439130.v447140.v204334.w081435",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.ClassDichotomyEffective",
+    "readable_suffix": "Arithmetic.Roth.Positivity.ClassDichotomyEffective"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 34,
+    "obfuscated": "w439130.v447140.v204334.w155325",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.PositivityDecisionOn",
+    "readable_suffix": "Arithmetic.Roth.Positivity.PositivityDecisionOn"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 35,
+    "obfuscated": "w439130.v447140.v204334.w782307",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.UltimatePositivityDecisionOn",
+    "readable_suffix": "Arithmetic.Roth.Positivity.UltimatePositivityDecisionOn"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 36,
+    "obfuscated": "w439130.v447140.v204334.w572746",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.PositivityStableOrOscillating",
+    "readable_suffix": "Arithmetic.Roth.Positivity.PositivityStableOrOscillating"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 37,
+    "obfuscated": "w439130.v447140.v204334.w762158",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.PositivitySimpleDominant",
+    "readable_suffix": "Arithmetic.Roth.Positivity.PositivitySimpleDominant"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 38,
+    "obfuscated": "w439130.v447140.v204334.w647727",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.PositivityTame",
+    "readable_suffix": "Arithmetic.Roth.Positivity.PositivityTame"
+  },
+  {
+    "file": "Statements/SkolemPositivityProved.lean",
+    "line_no": 39,
+    "obfuscated": "w439130.v447140.v204334.w295832",
+    "project": "project-03",
+    "readable": "SkolemPositivity.Arithmetic.Roth.Positivity.PositivityOrderFive",
+    "readable_suffix": "Arithmetic.Roth.Positivity.PositivityOrderFive"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 10,
+    "obfuscated": "w351061.w719260",
+    "project": "project-03",
+    "readable": "SkolemProblem.AbcStatement.tower",
+    "readable_suffix": "AbcStatement.tower"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.v447140.v804606.w240287",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.recStep",
+    "readable_suffix": "Arithmetic.Roth.Subspace.recStep"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.v447140.v804606.w449845",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.recSeq",
+    "readable_suffix": "Arithmetic.Roth.Subspace.recSeq"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.v447140.v804606.w859300",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.SkolemBound",
+    "readable_suffix": "Arithmetic.Roth.Subspace.SkolemBound"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.v447140.v804606.w242764",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.recSeqList",
+    "readable_suffix": "Arithmetic.Roth.Subspace.recSeqList"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.v447140.v804606.w903774",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.SkolemDecidable",
+    "readable_suffix": "Arithmetic.Roth.Subspace.SkolemDecidable"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 16,
+    "obfuscated": "w439130.v447140.v804606.w328611",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.SkolemZeroSet",
+    "readable_suffix": "Arithmetic.Roth.Subspace.SkolemZeroSet"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 17,
+    "obfuscated": "w439130.v447140.v804606.w806292",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.IsLinearRecurrence",
+    "readable_suffix": "Arithmetic.Roth.Subspace.IsLinearRecurrence"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 18,
+    "obfuscated": "w439130.v447140.v804606.w643889",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.recurrenceCharPoly",
+    "readable_suffix": "Arithmetic.Roth.Subspace.recurrenceCharPoly"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 19,
+    "obfuscated": "w439130.v447140.v804606.w019829",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.IsSimpleRecurrence",
+    "readable_suffix": "Arithmetic.Roth.Subspace.IsSimpleRecurrence"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 20,
+    "obfuscated": "w439130.v447140.v804606.w026530",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.torsionBound",
+    "readable_suffix": "Arithmetic.Roth.Subspace.torsionBound"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 21,
+    "obfuscated": "w439130.v447140.v804606.w905459",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.ZerosPeriodicFrom",
+    "readable_suffix": "Arithmetic.Roth.Subspace.ZerosPeriodicFrom"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 22,
+    "obfuscated": "w439130.v447140.v804606.w558593",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.skolemPeriod",
+    "readable_suffix": "Arithmetic.Roth.Subspace.skolemPeriod"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 23,
+    "obfuscated": "w439130.v447140.v804606.w619953",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.SkolemZerosPeriodic",
+    "readable_suffix": "Arithmetic.Roth.Subspace.SkolemZerosPeriodic"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 24,
+    "obfuscated": "w439130.v447140.v804606.w490258",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.skolemExplicit",
+    "readable_suffix": "Arithmetic.Roth.Subspace.skolemExplicit"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 25,
+    "obfuscated": "w439130.v447140.v804606.w438141",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.PositivityThresholdWith",
+    "readable_suffix": "Arithmetic.Roth.Subspace.PositivityThresholdWith"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 26,
+    "obfuscated": "w439130.v447140.v804606.w682054",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.PositivityFiniteWith",
+    "readable_suffix": "Arithmetic.Roth.Subspace.PositivityFiniteWith"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 27,
+    "obfuscated": "w439130.v447140.v804606.w867768",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.recurrenceStep",
+    "readable_suffix": "Arithmetic.Roth.Subspace.recurrenceStep"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 28,
+    "obfuscated": "w439130.v447140.v804606.w875853",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.listRecurrence",
+    "readable_suffix": "Arithmetic.Roth.Subspace.listRecurrence"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 29,
+    "obfuscated": "w439130.v447140.v804606.w622670",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.IsSimpleList",
+    "readable_suffix": "Arithmetic.Roth.Subspace.IsSimpleList"
+  },
+  {
+    "file": "Statements/SkolemProblemProved.lean",
+    "line_no": 30,
+    "obfuscated": "w439130.v447140.v804606.w494064",
+    "project": "project-03",
+    "readable": "SkolemProblem.Arithmetic.Roth.Subspace.signsExplicit",
+    "readable_suffix": "Arithmetic.Roth.Subspace.signsExplicit"
+  },
+  {
+    "file": "Statements/UniformMordellCountSharpProvedC.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.w285463.w334086",
+    "project": "project-03",
+    "readable": "UniformMordellCountSharp.Arithmetic.SmoothCurve.formsOn",
+    "readable_suffix": "Arithmetic.SmoothCurve.formsOn"
+  },
+  {
+    "file": "Statements/UniformMordellCountSharpProvedC.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.w285463.v996365",
+    "project": "project-03",
+    "readable": "UniformMordellCountSharp.Arithmetic.SmoothCurve.constants",
+    "readable_suffix": "Arithmetic.SmoothCurve.constants"
+  },
+  {
+    "file": "Statements/UniformMordellCountSharpProvedC.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.w285463.w461946",
+    "project": "project-03",
+    "readable": "UniformMordellCountSharp.Arithmetic.SmoothCurve.localRing",
+    "readable_suffix": "Arithmetic.SmoothCurve.localRing"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 8,
+    "obfuscated": "w439130.V.w618655.v992012",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.EffectiveForm.Bounded",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Bounded"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.V.w618655.w536890",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.EffectiveForm.Exceptional",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Exceptional"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.V.w618655.w854558",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.V.w618655.w440010",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.EffectiveForm.Specialises",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Specialises"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.V.w052580.w172914",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.SchemeSetting.wedgeD",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.wedgeD"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.V.w052580.w187923",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.SchemeSetting.PluriForm",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.PluriForm"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.V.w052580.w818004",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.SchemeSetting.IsRegularOn",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IsRegularOn"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.V.w052580.w502629",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.SchemeSetting.HasTrdeg",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.HasTrdeg"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 16,
+    "obfuscated": "w439130.V.w052580.w556954",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.SchemeSetting.IsDivisorial",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IsDivisorial"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 17,
+    "obfuscated": "w439130.V.w052580.w816067",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.SchemeSetting.IndependentRatios",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IndependentRatios"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 18,
+    "obfuscated": "w439130.V.w052580.w776944",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.SchemeSetting.IsGeneralType",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IsGeneralType"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 19,
+    "obfuscated": "w439130.v518328.v655071",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.HeightTransfer.count",
+    "readable_suffix": "Arithmetic.HeightTransfer.count"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 20,
+    "obfuscated": "w439130.v518328.v999155",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.HeightTransfer.Data",
+    "readable_suffix": "Arithmetic.HeightTransfer.Data"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 21,
+    "obfuscated": "w439130.w772194.v506607",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.Hyperbolic.Space",
+    "readable_suffix": "Arithmetic.Hyperbolic.Space"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 22,
+    "obfuscated": "w439130.w772194.w450912",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.Hyperbolic.NoEntireCurve",
+    "readable_suffix": "Arithmetic.Hyperbolic.NoEntireCurve"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 23,
+    "obfuscated": "w439130.w772194.v795747.w193029",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.Hyperbolic.Log.OffBoundary",
+    "readable_suffix": "Arithmetic.Hyperbolic.Log.OffBoundary"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 24,
+    "obfuscated": "w439130.w772194.v795747.w311490",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.Hyperbolic.Log.IsLogOn",
+    "readable_suffix": "Arithmetic.Hyperbolic.Log.IsLogOn"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 25,
+    "obfuscated": "w439130.w772194.v795747.w015583",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.Hyperbolic.Log.IsLogGeneralType",
+    "readable_suffix": "Arithmetic.Hyperbolic.Log.IsLogGeneralType"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 26,
+    "obfuscated": "w439130.w494928.v080867",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.Brody.value",
+    "readable_suffix": "Arithmetic.Brody.value"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 27,
+    "obfuscated": "w439130.w494928.w232148",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.Brody.IsForm",
+    "readable_suffix": "Arithmetic.Brody.IsForm"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 28,
+    "obfuscated": "w439130.w494928.v439092",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.Brody.cone",
+    "readable_suffix": "Arithmetic.Brody.cone"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 29,
+    "obfuscated": "w439130.w494928.v064836",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.Brody.boundary",
+    "readable_suffix": "Arithmetic.Brody.boundary"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedA.lean",
+    "line_no": 30,
+    "obfuscated": "w439130.w680124.w097496",
+    "project": "project-04",
+    "readable": "BombieriLangHeights.Arithmetic.ProjectiveHeights.zerosAt",
+    "readable_suffix": "Arithmetic.ProjectiveHeights.zerosAt"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 8,
+    "obfuscated": "w439130.V.w618655.v992012",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.EffectiveForm.Bounded",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Bounded"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.V.w618655.w536890",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.EffectiveForm.Exceptional",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Exceptional"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.V.w618655.w854558",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.V.w618655.w913216",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.EffectiveForm.QuotOfSize",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.QuotOfSize"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.V.w052580.w172914",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.SchemeSetting.wedgeD",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.wedgeD"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.V.w052580.w187923",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.SchemeSetting.PluriForm",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.PluriForm"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.V.w052580.w818004",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.SchemeSetting.IsRegularOn",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IsRegularOn"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.V.w052580.w502629",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.SchemeSetting.HasTrdeg",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.HasTrdeg"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 16,
+    "obfuscated": "w439130.V.w052580.w556954",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.SchemeSetting.IsDivisorial",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IsDivisorial"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 17,
+    "obfuscated": "w439130.V.w052580.w816067",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.SchemeSetting.IndependentRatios",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IndependentRatios"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 18,
+    "obfuscated": "w439130.V.w052580.w776944",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.SchemeSetting.IsGeneralType",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IsGeneralType"
+  },
+  {
+    "file": "Statements/BombieriLangHypersurfaceProved.lean",
+    "line_no": 19,
+    "obfuscated": "w439130.V.w052580.w736076",
+    "project": "project-04",
+    "readable": "BombieriLangHypersurface.Arithmetic.VojtaInequality.SchemeSetting.BigDivisorial",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.BigDivisorial"
+  },
+  {
+    "file": "Statements/UniformBombieriLangProved.lean",
+    "line_no": 5,
+    "obfuscated": "w848704.v556251",
+    "project": "project-04",
+    "readable": "UniformBombieriLang.DynamicalSetting.Closed",
+    "readable_suffix": "DynamicalSetting.Closed"
+  },
+  {
+    "file": "Statements/UniformBombieriLangProved.lean",
+    "line_no": 6,
+    "obfuscated": "w848704.w508020",
+    "project": "project-04",
+    "readable": "UniformBombieriLang.DynamicalSetting.Irred",
+    "readable_suffix": "DynamicalSetting.Irred"
+  },
+  {
+    "file": "Statements/UniformBombieriLangProved.lean",
+    "line_no": 7,
+    "obfuscated": "w258468.v819083.w805659",
+    "project": "project-04",
+    "readable": "UniformBombieriLang.UniformPoints.PointBounds.Lang",
+    "readable_suffix": "UniformPoints.PointBounds.Lang"
+  },
+  {
+    "file": "Statements/UniformBombieriLangProved.lean",
+    "line_no": 10,
+    "obfuscated": "w803620.v893965.v468098",
+    "project": "project-04",
+    "readable": "UniformBombieriLang.UniformBounds.GeneralPosition.CutOutInWeight",
+    "readable_suffix": "UniformBounds.GeneralPosition.CutOutInWeight"
+  },
+  {
+    "file": "Statements/UniformBombieriLangProved.lean",
+    "line_no": 11,
+    "obfuscated": "w803620.v893965.w685947",
+    "project": "project-04",
+    "readable": "UniformBombieriLang.UniformBounds.GeneralPosition.Dominates",
+    "readable_suffix": "UniformBounds.GeneralPosition.Dominates"
+  },
+  {
+    "file": "Statements/UniformBombieriLangProved.lean",
+    "line_no": 12,
+    "obfuscated": "w803620.v893965.v566686",
+    "project": "project-04",
+    "readable": "UniformBombieriLang.UniformBounds.GeneralPosition.points",
+    "readable_suffix": "UniformBounds.GeneralPosition.points"
+  },
+  {
+    "file": "Statements/UniformBombieriLangProved.lean",
+    "line_no": 13,
+    "obfuscated": "w258468.v819083.w096640",
+    "project": "project-04",
+    "readable": "UniformBombieriLang.UniformPoints.PointBounds.Uniformly",
+    "readable_suffix": "UniformPoints.PointBounds.Uniformly"
+  },
+  {
+    "file": "Statements/UniformBombieriLangProved.lean",
+    "line_no": 14,
+    "obfuscated": "w258468.v819083.v419420",
+    "project": "project-04",
+    "readable": "UniformBombieriLang.UniformPoints.PointBounds.Uniform",
+    "readable_suffix": "UniformPoints.PointBounds.Uniform"
+  },
+  {
+    "file": "Statements/UniformBombieriLangProved.lean",
+    "line_no": 15,
+    "obfuscated": "w258468.v819083.v028199",
+    "project": "project-04",
+    "readable": "UniformBombieriLang.UniformPoints.PointBounds.Count",
+    "readable_suffix": "UniformPoints.PointBounds.Count"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 7,
+    "obfuscated": "w439130.V.w618655.v992012",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.EffectiveForm.Bounded",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Bounded"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 8,
+    "obfuscated": "w439130.V.w618655.w536890",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.EffectiveForm.Exceptional",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Exceptional"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.V.w618655.w854558",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.V.w618655.w913216",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.EffectiveForm.QuotOfSize",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.QuotOfSize"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.V.w052580.w172914",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.wedgeD",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.wedgeD"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.V.w052580.w187923",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.PluriForm",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.PluriForm"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.V.w052580.w818004",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.IsRegularOn",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IsRegularOn"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.V.w052580.w502629",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.HasTrdeg",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.HasTrdeg"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.V.w052580.w556954",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.IsDivisorial",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IsDivisorial"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 16,
+    "obfuscated": "w439130.V.w052580.w816067",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.IndependentRatios",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IndependentRatios"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 17,
+    "obfuscated": "w439130.V.w052580.w776944",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.IsGeneralType",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IsGeneralType"
+  },
+  {
+    "file": "Statements/BombieriLangConjectureProvedA.lean",
+    "line_no": 18,
+    "obfuscated": "w439130.V.w052580.w736076",
+    "project": "project-05",
+    "readable": "BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.BigDivisorial",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.BigDivisorial"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedC.lean",
+    "line_no": 7,
+    "obfuscated": "w439130.V.w618655.v992012",
+    "project": "project-05",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.EffectiveForm.Bounded",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Bounded"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedC.lean",
+    "line_no": 8,
+    "obfuscated": "w439130.V.w618655.w536890",
+    "project": "project-05",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.EffectiveForm.Exceptional",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Exceptional"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedC.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.V.w618655.w854558",
+    "project": "project-05",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedC.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.V.w618655.w913216",
+    "project": "project-05",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.EffectiveForm.QuotOfSize",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.QuotOfSize"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedC.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.V.w618655.w440010",
+    "project": "project-05",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.EffectiveForm.Specialises",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Specialises"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedC.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.V.w052580.w556954",
+    "project": "project-05",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.SchemeSetting.IsDivisorial",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.IsDivisorial"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 14,
+    "obfuscated": "w630365.v864631",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.AbelianSetting.Algebraic",
+    "readable_suffix": "AbelianSetting.Algebraic"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 15,
+    "obfuscated": "w630365.w186652",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.AbelianSetting.Ground",
+    "readable_suffix": "AbelianSetting.Ground"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 16,
+    "obfuscated": "w630365.w756521",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.AbelianSetting.specMap",
+    "readable_suffix": "AbelianSetting.specMap"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 17,
+    "obfuscated": "w630365.v080867",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.AbelianSetting.value",
+    "readable_suffix": "AbelianSetting.value"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 18,
+    "obfuscated": "w439130.V.w618655.w126701",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.VojtaInequality.EffectiveForm.jump",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.jump"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 19,
+    "obfuscated": "w439130.V.w618655.v992012",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.VojtaInequality.EffectiveForm.Bounded",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Bounded"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 20,
+    "obfuscated": "w439130.V.w618655.w536890",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.VojtaInequality.EffectiveForm.Exceptional",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.Exceptional"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 21,
+    "obfuscated": "w439130.V.w618655.w854558",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.AlgOfSize"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 22,
+    "obfuscated": "w439130.w408040.v732650",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.AmpleCotangent.Tangent",
+    "readable_suffix": "Arithmetic.AmpleCotangent.Tangent"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 23,
+    "obfuscated": "w387988.w607049.w809924",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Corollaries.GeneratedCotangent.specialise",
+    "readable_suffix": "Corollaries.GeneratedCotangent.specialise"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 24,
+    "obfuscated": "w387988.w430892.v178736",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Corollaries.LogCotangent.Homogeneous",
+    "readable_suffix": "Corollaries.LogCotangent.Homogeneous"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 25,
+    "obfuscated": "w387988.w430892.w728480",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Corollaries.LogCotangent.Interior",
+    "readable_suffix": "Corollaries.LogCotangent.Interior"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 26,
+    "obfuscated": "w387988.w430892.w398704",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Corollaries.LogCotangent.logValue",
+    "readable_suffix": "Corollaries.LogCotangent.logValue"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 27,
+    "obfuscated": "w387988.w430892.v686540",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Corollaries.LogCotangent.Sized",
+    "readable_suffix": "Corollaries.LogCotangent.Sized"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 28,
+    "obfuscated": "w387988.w430892.w913095",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Corollaries.LogCotangent.coeffHeight",
+    "readable_suffix": "Corollaries.LogCotangent.coeffHeight"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 110,
+    "obfuscated": "w439130.w949381.w468242",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.ConstantTuple.constantSizeC",
+    "readable_suffix": "Arithmetic.ConstantTuple.constantSizeC"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 112,
+    "obfuscated": "w439130.E.w497490.w472919",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.BoundConstants.ConstantFamily.comparisonConstant",
+    "readable_suffix": "Arithmetic.BoundConstants.ConstantFamily.comparisonConstant"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 114,
+    "obfuscated": "w439130.E.w497490.w780137",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.BoundConstants.ConstantFamily.comparisonConstantDiagonal",
+    "readable_suffix": "Arithmetic.BoundConstants.ConstantFamily.comparisonConstantDiagonal"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 118,
+    "obfuscated": "w439130.E.w933082",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.BoundConstants.auxiliaryConstant",
+    "readable_suffix": "Arithmetic.BoundConstants.auxiliaryConstant"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 120,
+    "obfuscated": "w439130.E.w815907",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.BoundConstants.constantM",
+    "readable_suffix": "Arithmetic.BoundConstants.constantM"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 122,
+    "obfuscated": "w439130.E.w305122",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.BoundConstants.constantC",
+    "readable_suffix": "Arithmetic.BoundConstants.constantC"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 126,
+    "obfuscated": "w439130.E.w295084",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.BoundConstants.constantH",
+    "readable_suffix": "Arithmetic.BoundConstants.constantH"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 128,
+    "obfuscated": "w439130.E.w963279",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.BoundConstants.derivativeConstant",
+    "readable_suffix": "Arithmetic.BoundConstants.derivativeConstant"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 132,
+    "obfuscated": "w439130.E.w858269",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.BoundConstants.constantZero",
+    "readable_suffix": "Arithmetic.BoundConstants.constantZero"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 136,
+    "obfuscated": "w439130.w066321",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.primitiveElementConstant",
+    "readable_suffix": "Arithmetic.primitiveElementConstant"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 138,
+    "obfuscated": "w439130.w148855",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.normFormConstant",
+    "readable_suffix": "Arithmetic.normFormConstant"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 140,
+    "obfuscated": "w439130.w330191",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.cRel",
+    "readable_suffix": "Arithmetic.cRel"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 142,
+    "obfuscated": "w439130.w949398",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.blockSize",
+    "readable_suffix": "Arithmetic.blockSize"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 146,
+    "obfuscated": "w439130.V.w618655.w126701",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.VojtaInequality.EffectiveForm.jump",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.jump"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 148,
+    "obfuscated": "w439130.V.w618655.w347205",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.VojtaInequality.EffectiveForm.baseBound",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.baseBound"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 150,
+    "obfuscated": "w439130.V.w618655.w235124",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.VojtaInequality.EffectiveForm.vojtaBound",
+    "readable_suffix": "Arithmetic.VojtaInequality.EffectiveForm.vojtaBound"
+  },
+  {
+    "file": "Statements/EffectiveFaltingsCosetsProved.lean",
+    "line_no": 154,
+    "obfuscated": "w439130.w832602.w048771",
+    "project": "project-05",
+    "readable": "EffectiveFaltingsCosets.Arithmetic.VojtaEffective.vojtaConst",
+    "readable_suffix": "Arithmetic.VojtaEffective.vojtaConst"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 5,
+    "obfuscated": "w439130.v648205.w308999.w906681",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Deduction.RationalValues.NoRatPairing",
+    "readable_suffix": "Arithmetic.Deduction.RationalValues.NoRatPairing"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 6,
+    "obfuscated": "w439130.v648205.w308999.w061301",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Deduction.RationalValues.RatInjective",
+    "readable_suffix": "Arithmetic.Deduction.RationalValues.RatInjective"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.w949381.w468242",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.ConstantTuple.constantSizeC",
+    "readable_suffix": "Arithmetic.ConstantTuple.constantSizeC"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.E.w497490.w472919",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.BoundConstants.ConstantFamily.comparisonConstant",
+    "readable_suffix": "Arithmetic.BoundConstants.ConstantFamily.comparisonConstant"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.E.w497490.w780137",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.BoundConstants.ConstantFamily.comparisonConstantDiagonal",
+    "readable_suffix": "Arithmetic.BoundConstants.ConstantFamily.comparisonConstantDiagonal"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 17,
+    "obfuscated": "w439130.E.w933082",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.BoundConstants.auxiliaryConstant",
+    "readable_suffix": "Arithmetic.BoundConstants.auxiliaryConstant"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 19,
+    "obfuscated": "w439130.E.w815907",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.BoundConstants.constantM",
+    "readable_suffix": "Arithmetic.BoundConstants.constantM"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 21,
+    "obfuscated": "w439130.E.w305122",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.BoundConstants.constantC",
+    "readable_suffix": "Arithmetic.BoundConstants.constantC"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 25,
+    "obfuscated": "w439130.E.w295084",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.BoundConstants.constantH",
+    "readable_suffix": "Arithmetic.BoundConstants.constantH"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 27,
+    "obfuscated": "w439130.E.w963279",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.BoundConstants.derivativeConstant",
+    "readable_suffix": "Arithmetic.BoundConstants.derivativeConstant"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 31,
+    "obfuscated": "w439130.E.w858269",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.BoundConstants.constantZero",
+    "readable_suffix": "Arithmetic.BoundConstants.constantZero"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 35,
+    "obfuscated": "w439130.w066321",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.primitiveElementConstant",
+    "readable_suffix": "Arithmetic.primitiveElementConstant"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 37,
+    "obfuscated": "w439130.w148855",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.normFormConstant",
+    "readable_suffix": "Arithmetic.normFormConstant"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 39,
+    "obfuscated": "w439130.w330191",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.kappa1",
+    "readable_suffix": "Arithmetic.kappa1"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 41,
+    "obfuscated": "w439130.w949398",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.blockSize",
+    "readable_suffix": "Arithmetic.blockSize"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 45,
+    "obfuscated": "w439130.v447140.v804606.w420466",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa2",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa2"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 47,
+    "obfuscated": "w439130.v447140.v804606.w087953",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa3",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa3"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 49,
+    "obfuscated": "w439130.v447140.v804606.w780044",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa4",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa4"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 51,
+    "obfuscated": "w439130.v447140.v804606.w818331",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa5",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa5"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 55,
+    "obfuscated": "w439130.v447140.v804606.w051587",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa6",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa6"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 57,
+    "obfuscated": "w439130.v447140.v804606.w530183",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa7",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa7"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 61,
+    "obfuscated": "w439130.v447140.v804606.w786239",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa8",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa8"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 65,
+    "obfuscated": "w439130.v447140.v804606.w852908",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa9",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa9"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 69,
+    "obfuscated": "w439130.v447140.v804606.w907265",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa10",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa10"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 73,
+    "obfuscated": "w439130.v447140.v804606.w493496",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa11",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa11"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 77,
+    "obfuscated": "w439130.v447140.v804606.w391680",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa12",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa12"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 81,
+    "obfuscated": "w439130.v447140.v804606.w851471",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa13",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa13"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 85,
+    "obfuscated": "w439130.v447140.v804606.w376178",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa14",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa14"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 89,
+    "obfuscated": "w439130.v447140.v804606.w710829",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa15",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa15"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 93,
+    "obfuscated": "w439130.v447140.v804606.w457337",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa16",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa16"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 97,
+    "obfuscated": "w439130.v447140.v804606.w540520",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa17",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa17"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 106,
+    "obfuscated": "w439130.v447140.v804606.w494067",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa18",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa18"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 110,
+    "obfuscated": "w439130.v447140.v804606.w970884",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa19",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa19"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 114,
+    "obfuscated": "w439130.v447140.v804606.w823957",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa20",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa20"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 118,
+    "obfuscated": "w439130.v447140.v804606.w951485",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa21",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa21"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 122,
+    "obfuscated": "w439130.v447140.v804606.w898457",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa22",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa22"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 126,
+    "obfuscated": "w439130.v447140.v804606.w712664",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa23",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa23"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 130,
+    "obfuscated": "w439130.v447140.v804606.w326709",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa24",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa24"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 132,
+    "obfuscated": "w439130.v447140.v804606.w465163",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa25",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa25"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 136,
+    "obfuscated": "w439130.v447140.v804606.w248940",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa26",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa26"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 140,
+    "obfuscated": "w439130.v447140.v804606.w435140",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa27",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa27"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 142,
+    "obfuscated": "w439130.v447140.v804606.w854341",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa28",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa28"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 146,
+    "obfuscated": "w439130.v447140.v804606.w135238",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa29",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa29"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 150,
+    "obfuscated": "w439130.v447140.v804606.w761581",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa30",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa30"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 152,
+    "obfuscated": "w439130.v447140.v804606.w893043",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa31",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa31"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 154,
+    "obfuscated": "w439130.v447140.v804606.w426207",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa32",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa32"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 156,
+    "obfuscated": "w439130.v447140.v804606.w326984",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa33",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa33"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 158,
+    "obfuscated": "w439130.v447140.v804606.w029046",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa34",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa34"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 160,
+    "obfuscated": "w439130.v447140.v804606.w004418",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa35",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa35"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 162,
+    "obfuscated": "w439130.v447140.v804606.w112560",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa36",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa36"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 164,
+    "obfuscated": "w439130.v447140.v804606.w235643",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa37",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa37"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 166,
+    "obfuscated": "w439130.v447140.v804606.w414760",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa38",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa38"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 168,
+    "obfuscated": "w439130.v447140.v804606.w662709",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa39",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa39"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 172,
+    "obfuscated": "w439130.v447140.v804606.w645805",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa40",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa40"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 174,
+    "obfuscated": "w439130.v447140.v804606.w994648",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa41",
+    "readable_suffix": "Arithmetic.Roth.Subspace.kappa41"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 178,
+    "obfuscated": "w439130.v648205.w308999.w131799",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Deduction.RationalValues.subspaceConstant",
+    "readable_suffix": "Arithmetic.Deduction.RationalValues.subspaceConstant"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 182,
+    "obfuscated": "w439130.v648205.w308999.w036539",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Deduction.RationalValues.sumOfTwoBounds",
+    "readable_suffix": "Arithmetic.Deduction.RationalValues.sumOfTwoBounds"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedB.lean",
+    "line_no": 184,
+    "obfuscated": "w439130.v648205.w308999.w971689",
+    "project": "project-05",
+    "readable": "FueterPolyaConjecture.Arithmetic.Deduction.RationalValues.termsConst",
+    "readable_suffix": "Arithmetic.Deduction.RationalValues.termsConst"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 10,
+    "obfuscated": "w351061.w719260",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.AbcStatement.tower",
+    "readable_suffix": "AbcStatement.tower"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 13,
+    "obfuscated": "w387988.w601363",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Corollaries.DivAt",
+    "readable_suffix": "Corollaries.DivAt"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 14,
+    "obfuscated": "w387988.w737083",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Corollaries.IntegralAt",
+    "readable_suffix": "Corollaries.IntegralAt"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 15,
+    "obfuscated": "w387988.w116968",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Corollaries.IsModelAt",
+    "readable_suffix": "Corollaries.IsModelAt"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 16,
+    "obfuscated": "w387988.w029572",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Corollaries.minDiscOrd",
+    "readable_suffix": "Corollaries.minDiscOrd"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 17,
+    "obfuscated": "w387988.v405730",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Corollaries.condExp",
+    "readable_suffix": "Corollaries.condExp"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 18,
+    "obfuscated": "w387988.w072606",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Corollaries.logMinDisc",
+    "readable_suffix": "Corollaries.logMinDisc"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 19,
+    "obfuscated": "w387988.w372971",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Corollaries.logTameCond",
+    "readable_suffix": "Corollaries.logTameCond"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 20,
+    "obfuscated": "w387988.w865801",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Corollaries.szpiroIndex",
+    "readable_suffix": "Corollaries.szpiroIndex"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 21,
+    "obfuscated": "w387988.w155440",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Corollaries.szpiroFieldSharpConst",
+    "readable_suffix": "Corollaries.szpiroFieldSharpConst"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 24,
+    "obfuscated": "w439130.w363232.w221412",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Arithmetic.ExplicitConstantsForm.sharpConstant",
+    "readable_suffix": "Arithmetic.ExplicitConstantsForm.sharpConstant"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 29,
+    "obfuscated": "w387988.w482761",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Corollaries.SzpiroFieldSharpWith",
+    "readable_suffix": "Corollaries.SzpiroFieldSharpWith"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedA.lean",
+    "line_no": 31,
+    "obfuscated": "w387988.w155440",
+    "project": "project-05",
+    "readable": "SzpiroConjecture.Corollaries.szpiroFieldSharpConst",
+    "readable_suffix": "Corollaries.szpiroFieldSharpConst"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedB.lean",
+    "line_no": 10,
+    "obfuscated": "w351061.ht",
+    "project": "project-06",
+    "readable": "EffectiveMordellSharp.AbcStatement.absoluteLogHeight",
+    "readable_suffix": "AbcStatement.absoluteLogHeight"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedB.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.w845435.w877358",
+    "project": "project-06",
+    "readable": "EffectiveMordellSharp.Arithmetic.PlaneModel.Place",
+    "readable_suffix": "Arithmetic.PlaneModel.Place"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedB.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.w845435.w541206",
+    "project": "project-06",
+    "readable": "EffectiveMordellSharp.Arithmetic.PlaneModel.Genus",
+    "readable_suffix": "Arithmetic.PlaneModel.Genus"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedB.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.w845435.w650212",
+    "project": "project-06",
+    "readable": "EffectiveMordellSharp.Arithmetic.PlaneModel.HasLargeHeight",
+    "readable_suffix": "Arithmetic.PlaneModel.HasLargeHeight"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedB.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.w660845.w830753",
+    "project": "project-06",
+    "readable": "EffectiveMordellSharp.Arithmetic.IntegralPoints.Type'",
+    "readable_suffix": "Arithmetic.IntegralPoints.Type'"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedB.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.w660845.w517469.w093581",
+    "project": "project-06",
+    "readable": "EffectiveMordellSharp.Arithmetic.IntegralPoints.AllDegrees.fieldTerm",
+    "readable_suffix": "Arithmetic.IntegralPoints.AllDegrees.fieldTerm"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedB.lean",
+    "line_no": 16,
+    "obfuscated": "w439130.w660845.w517469.w092545",
+    "project": "project-06",
+    "readable": "EffectiveMordellSharp.Arithmetic.IntegralPoints.AllDegrees.Mordell",
+    "readable_suffix": "Arithmetic.IntegralPoints.AllDegrees.Mordell"
+  },
+  {
+    "file": "Statements/EffectiveMordellSharpProvedB.lean",
+    "line_no": 17,
+    "obfuscated": "w439130.w660845.w517469.w137641",
+    "project": "project-06",
+    "readable": "EffectiveMordellSharp.Arithmetic.IntegralPoints.AllDegrees.Siegel",
+    "readable_suffix": "Arithmetic.IntegralPoints.AllDegrees.Siegel"
+  },
+  {
+    "file": "Statements/SerreUniformityQuestionProvedWA.lean",
+    "line_no": 9,
+    "obfuscated": "w908563.v819083",
+    "project": "project-06",
+    "readable": "SerreUniformityQuestion.GaloisImages.Points",
+    "readable_suffix": "GaloisImages.Points"
+  },
+  {
+    "file": "Statements/SerreUniformityQuestionProvedWA.lean",
+    "line_no": 10,
+    "obfuscated": "w908563.v089970",
+    "project": "project-06",
+    "readable": "SerreUniformityQuestion.GaloisImages.arithmeticAction",
+    "readable_suffix": "GaloisImages.arithmeticAction"
+  },
+  {
+    "file": "Statements/SerreUniformityQuestionProvedWA.lean",
+    "line_no": 11,
+    "obfuscated": "w908563.w192991",
+    "project": "project-06",
+    "readable": "SerreUniformityQuestion.GaloisImages.WithoutComplexMultiplication",
+    "readable_suffix": "GaloisImages.WithoutComplexMultiplication"
+  },
+  {
+    "file": "Statements/SerreUniformityQuestionProvedWA.lean",
+    "line_no": 12,
+    "obfuscated": "w908563.w524132",
+    "project": "project-06",
+    "readable": "SerreUniformityQuestion.GaloisImages.ContainsSpecialLinear",
+    "readable_suffix": "GaloisImages.ContainsSpecialLinear"
+  },
+  {
+    "file": "Statements/SerreUniformityQuestionProvedWA.lean",
+    "line_no": 13,
+    "obfuscated": "w908563.v359527",
+    "project": "project-06",
+    "readable": "SerreUniformityQuestion.GaloisImages.Full",
+    "readable_suffix": "GaloisImages.Full"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedA.lean",
+    "line_no": 5,
+    "obfuscated": "w439130.v648205.w626428.w260135",
+    "project": "project-07",
+    "readable": "FueterPolyaConjecture.Arithmetic.Deduction.BinaryValues.BinaryPolynomial",
+    "readable_suffix": "Arithmetic.Deduction.BinaryValues.BinaryPolynomial"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedA.lean",
+    "line_no": 6,
+    "obfuscated": "w439130.v648205.w626428.ev",
+    "project": "project-07",
+    "readable": "FueterPolyaConjecture.Arithmetic.Deduction.BinaryValues.evaluation",
+    "readable_suffix": "Arithmetic.Deduction.BinaryValues.evaluation"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedA.lean",
+    "line_no": 7,
+    "obfuscated": "w439130.v648205.w626428.val",
+    "project": "project-07",
+    "readable": "FueterPolyaConjecture.Arithmetic.Deduction.BinaryValues.integerEvaluation",
+    "readable_suffix": "Arithmetic.Deduction.BinaryValues.integerEvaluation"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedA.lean",
+    "line_no": 8,
+    "obfuscated": "w439130.v648205.w626428.w374878",
+    "project": "project-07",
+    "readable": "FueterPolyaConjecture.Arithmetic.Deduction.BinaryValues.NotOntoNat",
+    "readable_suffix": "Arithmetic.Deduction.BinaryValues.NotOntoNat"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedA.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.v648205.w626428.w237231",
+    "project": "project-07",
+    "readable": "FueterPolyaConjecture.Arithmetic.Deduction.BinaryValues.PairingUnique",
+    "readable_suffix": "Arithmetic.Deduction.BinaryValues.PairingUnique"
+  },
+  {
+    "file": "Statements/FueterPolyaConjectureProvedA.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.v648205.w626428.w508086",
+    "project": "project-07",
+    "readable": "FueterPolyaConjecture.Arithmetic.Deduction.BinaryValues.NoIntPairing",
+    "readable_suffix": "Arithmetic.Deduction.BinaryValues.NoIntPairing"
+  },
+  {
+    "file": "Statements/PolynomialValuesProvedA.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.v648205.w626428.ev",
+    "project": "project-07",
+    "readable": "PolynomialValues.Arithmetic.Deduction.BinaryValues.evaluation",
+    "readable_suffix": "Arithmetic.Deduction.BinaryValues.evaluation"
+  },
+  {
+    "file": "Statements/PolynomialValuesProvedA.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.v648205.w626428.val",
+    "project": "project-07",
+    "readable": "PolynomialValues.Arithmetic.Deduction.BinaryValues.integerEvaluation",
+    "readable_suffix": "Arithmetic.Deduction.BinaryValues.integerEvaluation"
+  },
+  {
+    "file": "Statements/PolynomialValuesProvedA.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.v648205.w626428.w856689",
+    "project": "project-07",
+    "readable": "PolynomialValues.Arithmetic.Deduction.BinaryValues.LandauFew",
+    "readable_suffix": "Arithmetic.Deduction.BinaryValues.LandauFew"
+  },
+  {
+    "file": "Statements/PolynomialValuesProvedA.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.v648205.w626428.w678157",
+    "project": "project-07",
+    "readable": "PolynomialValues.Arithmetic.Deduction.BinaryValues.FewIfBelow",
+    "readable_suffix": "Arithmetic.Deduction.BinaryValues.FewIfBelow"
+  },
+  {
+    "file": "Statements/PolynomialValuesProvedB.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.v648205.w519749.w519749",
+    "project": "project-07",
+    "readable": "PolynomialValues.Arithmetic.Deduction.SectorPacking.SectorPacking",
+    "readable_suffix": "Arithmetic.Deduction.SectorPacking.SectorPacking"
+  },
+  {
+    "file": "Statements/PolynomialValuesProvedB.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.v648205.w540248.w337433",
+    "project": "project-07",
+    "readable": "PolynomialValues.Arithmetic.Deduction.AnySector.sector",
+    "readable_suffix": "Arithmetic.Deduction.AnySector.sector"
+  },
+  {
+    "file": "Statements/PolynomialValuesProvedB.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.v648205.w540248.w857601",
+    "project": "project-07",
+    "readable": "PolynomialValues.Arithmetic.Deduction.AnySector.DegreeTwo",
+    "readable_suffix": "Arithmetic.Deduction.AnySector.DegreeTwo"
+  },
+  {
+    "file": "Statements/UniformMordellCountProved.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.w839823.w565234",
+    "project": "project-08",
+    "readable": "UniformMordellCount.Arithmetic.CurveBounds.degreeBound",
+    "readable_suffix": "Arithmetic.CurveBounds.degreeBound"
+  },
+  {
+    "file": "Statements/UniformMordellCountSharpProvedM.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.w285463.w334086",
+    "project": "project-08",
+    "readable": "UniformMordellCountSharp.Arithmetic.SmoothCurve.formsOn",
+    "readable_suffix": "Arithmetic.SmoothCurve.formsOn"
+  },
+  {
+    "file": "Statements/UniformMordellCountSharpProvedM.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.w285463.v996365",
+    "project": "project-08",
+    "readable": "UniformMordellCountSharp.Arithmetic.SmoothCurve.constants",
+    "readable_suffix": "Arithmetic.SmoothCurve.constants"
+  },
+  {
+    "file": "Statements/UniformMordellCountSharpProvedM.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.w285463.w461946",
+    "project": "project-08",
+    "readable": "UniformMordellCountSharp.Arithmetic.SmoothCurve.localRing",
+    "readable_suffix": "Arithmetic.SmoothCurve.localRing"
+  },
+  {
+    "file": "Statements/UniformMordellCountSharpProvedM.lean",
+    "line_no": 34,
+    "obfuscated": "w351061.ht",
+    "project": "project-08",
+    "readable": "UniformMordellCountSharp.AbcStatement.absoluteLogHeight",
+    "readable_suffix": "AbcStatement.absoluteLogHeight"
+  },
+  {
+    "file": "Statements/UniformMordellCountSharpProvedM.lean",
+    "line_no": 35,
+    "obfuscated": "w387988.w897473.w027929",
+    "project": "project-08",
+    "readable": "UniformMordellCountSharp.Corollaries.Curves.DegreeLe",
+    "readable_suffix": "Corollaries.Curves.DegreeLe"
+  },
+  {
+    "file": "Statements/UniformMordellCountSharpProvedM.lean",
+    "line_no": 36,
+    "obfuscated": "w387988.w897473.v319926",
+    "project": "project-08",
+    "readable": "UniformMordellCountSharp.Corollaries.Curves.height",
+    "readable_suffix": "Corollaries.Curves.height"
+  },
+  {
+    "file": "Statements/UniformMordellCountSharpProvedM.lean",
+    "line_no": 37,
+    "obfuscated": "w439130.w839823.w451595",
+    "project": "project-08",
+    "readable": "UniformMordellCountSharp.Arithmetic.CurveBounds.strongBound",
+    "readable_suffix": "Arithmetic.CurveBounds.strongBound"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedD.lean",
+    "line_no": 7,
+    "obfuscated": "w439130.V.w052580.v107705",
+    "project": "project-09",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.SchemeSetting.SearchProcedure",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.SearchProcedure"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedD.lean",
+    "line_no": 8,
+    "obfuscated": "w439130.V.w052580.v107705.val",
+    "project": "project-09",
+    "readable": "BombieriLangHeights.Arithmetic.VojtaInequality.SchemeSetting.SearchProcedure.val",
+    "readable_suffix": "Arithmetic.VojtaInequality.SchemeSetting.SearchProcedure.val"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedD.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.w772194.v506607",
+    "project": "project-09",
+    "readable": "BombieriLangHeights.Arithmetic.Hyperbolic.Space",
+    "readable_suffix": "Arithmetic.Hyperbolic.Space"
+  },
+  {
+    "file": "Statements/BombieriLangHeightsProvedD.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.w824234.w410638",
+    "project": "project-09",
+    "readable": "BombieriLangHeights.Arithmetic.SearchHeights.zerosOf",
+    "readable_suffix": "Arithmetic.SearchHeights.zerosOf"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 9,
+    "obfuscated": "w351061.w719260",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.AbcStatement.tower",
+    "readable_suffix": "AbcStatement.tower"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 12,
+    "obfuscated": "w387988.w007212.w022120",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Corollaries.ConductorCount.HasCoefficientOrders",
+    "readable_suffix": "Corollaries.ConductorCount.HasCoefficientOrders"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 13,
+    "obfuscated": "w387988.w007212.w233671",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Corollaries.ConductorCount.HasCuspAtOrigin",
+    "readable_suffix": "Corollaries.ConductorCount.HasCuspAtOrigin"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 14,
+    "obfuscated": "w387988.w007212.w416330",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Corollaries.ConductorCount.cubicDisc",
+    "readable_suffix": "Corollaries.ConductorCount.cubicDisc"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 15,
+    "obfuscated": "w387988.w007212.w213565",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Corollaries.ConductorCount.HasStarOrders",
+    "readable_suffix": "Corollaries.ConductorCount.HasStarOrders"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 16,
+    "obfuscated": "w387988.w007212.w195938",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Corollaries.ConductorCount.SatisfiesStarCondition",
+    "readable_suffix": "Corollaries.ConductorCount.SatisfiesStarCondition"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 17,
+    "obfuscated": "w387988.w007212.w990196",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Corollaries.ConductorCount.IsModelOf",
+    "readable_suffix": "Corollaries.ConductorCount.IsModelOf"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 20,
+    "obfuscated": "w387988.w588313",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Corollaries.IsGloballyMinimal",
+    "readable_suffix": "Corollaries.IsGloballyMinimal"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 22,
+    "obfuscated": "w387988.w707298",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Corollaries.sizeRoot",
+    "readable_suffix": "Corollaries.sizeRoot"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 24,
+    "obfuscated": "w439130.w363232.w704592",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Arithmetic.ExplicitConstantsForm.integerConstant",
+    "readable_suffix": "Arithmetic.ExplicitConstantsForm.integerConstant"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 29,
+    "obfuscated": "w387988.w007212.w125112",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Corollaries.ConductorCount.oggValues",
+    "readable_suffix": "Corollaries.ConductorCount.oggValues"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 58,
+    "obfuscated": "w387988.w007212.w171622",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Corollaries.ConductorCount.conductorExponent",
+    "readable_suffix": "Corollaries.ConductorCount.conductorExponent"
+  },
+  {
+    "file": "Statements/SzpiroConjectureProvedB.lean",
+    "line_no": 63,
+    "obfuscated": "w387988.w007212.v579723",
+    "project": "project-10",
+    "readable": "SzpiroConjecture.Corollaries.ConductorCount.conductor",
+    "readable_suffix": "Corollaries.ConductorCount.conductor"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 9,
+    "obfuscated": "w351061.w719260",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.AbcStatement.tower",
+    "readable_suffix": "AbcStatement.tower"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 12,
+    "obfuscated": "w387988.w007212.w022120",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.ConductorCount.HasCoefficientOrders",
+    "readable_suffix": "Corollaries.ConductorCount.HasCoefficientOrders"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 13,
+    "obfuscated": "w387988.w007212.w233671",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.ConductorCount.HasCuspAtOrigin",
+    "readable_suffix": "Corollaries.ConductorCount.HasCuspAtOrigin"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 14,
+    "obfuscated": "w387988.w007212.w416330",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.ConductorCount.cubicDisc",
+    "readable_suffix": "Corollaries.ConductorCount.cubicDisc"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 15,
+    "obfuscated": "w387988.w007212.w213565",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.ConductorCount.HasStarOrders",
+    "readable_suffix": "Corollaries.ConductorCount.HasStarOrders"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 16,
+    "obfuscated": "w387988.w007212.w195938",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.ConductorCount.SatisfiesStarCondition",
+    "readable_suffix": "Corollaries.ConductorCount.SatisfiesStarCondition"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 17,
+    "obfuscated": "w387988.w007212.w990196",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.ConductorCount.IsModelOf",
+    "readable_suffix": "Corollaries.ConductorCount.IsModelOf"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 20,
+    "obfuscated": "w387988.w526547",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.twoCubic",
+    "readable_suffix": "Corollaries.twoCubic"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 22,
+    "obfuscated": "w387988.w019722",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.curveArea",
+    "readable_suffix": "Corollaries.curveArea"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 24,
+    "obfuscated": "w387988.w217776",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.faltingsHeightInt",
+    "readable_suffix": "Corollaries.faltingsHeightInt"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 26,
+    "obfuscated": "w387988.w311478",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.nonsingularPoints",
+    "readable_suffix": "Corollaries.nonsingularPoints"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 28,
+    "obfuscated": "w387988.w111975",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.localIndex",
+    "readable_suffix": "Corollaries.localIndex"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 30,
+    "obfuscated": "w387988.w283458",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.tamagawaProduct",
+    "readable_suffix": "Corollaries.tamagawaProduct"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 32,
+    "obfuscated": "w387988.w588313",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.IsGloballyMinimal",
+    "readable_suffix": "Corollaries.IsGloballyMinimal"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 34,
+    "obfuscated": "w387988.w707298",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.sizeRoot",
+    "readable_suffix": "Corollaries.sizeRoot"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 36,
+    "obfuscated": "w439130.w363232.w704592",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Arithmetic.ExplicitConstantsForm.integerConstant",
+    "readable_suffix": "Arithmetic.ExplicitConstantsForm.integerConstant"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 41,
+    "obfuscated": "w387988.w007212.w125112",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.ConductorCount.oggValues",
+    "readable_suffix": "Corollaries.ConductorCount.oggValues"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 70,
+    "obfuscated": "w387988.w007212.w171622",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.ConductorCount.conductorExponent",
+    "readable_suffix": "Corollaries.ConductorCount.conductorExponent"
+  },
+  {
+    "file": "Statements/SzpiroConjectureSharpProvedQ.lean",
+    "line_no": 75,
+    "obfuscated": "w387988.w007212.v579723",
+    "project": "project-10",
+    "readable": "SzpiroConjectureSharp.Corollaries.ConductorCount.conductor",
+    "readable_suffix": "Corollaries.ConductorCount.conductor"
+  },
+  {
+    "file": "Statements/AbcInequalityRationalsProved.lean",
+    "line_no": 6,
+    "obfuscated": "w351061.w856042",
+    "project": "project-11",
+    "readable": "AbcInequalityRationals.AbcStatement.naturalRadical",
+    "readable_suffix": "AbcStatement.naturalRadical"
+  },
+  {
+    "file": "Statements/AbcInequalityRationalsProved.lean",
+    "line_no": 7,
+    "obfuscated": "w351061.w481361",
+    "project": "project-11",
+    "readable": "AbcInequalityRationals.AbcStatement.NaturalInequalityAt",
+    "readable_suffix": "AbcStatement.NaturalInequalityAt"
+  },
+  {
+    "file": "Statements/AbcInequalityRationalsProved.lean",
+    "line_no": 8,
+    "obfuscated": "w351061.w719260",
+    "project": "project-11",
+    "readable": "AbcInequalityRationals.AbcStatement.tower",
+    "readable_suffix": "AbcStatement.tower"
+  },
+  {
+    "file": "Statements/AbcInequalityRationalsProved.lean",
+    "line_no": 9,
+    "obfuscated": "w351061.w773498",
+    "project": "project-11",
+    "readable": "AbcInequalityRationals.AbcStatement.AbcInequality",
+    "readable_suffix": "AbcStatement.AbcInequality"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 6,
+    "obfuscated": "w351061.w719260",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.AbcStatement.tower",
+    "readable_suffix": "AbcStatement.tower"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 7,
+    "obfuscated": "w702762.w061165",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.CountingFields.Subfields",
+    "readable_suffix": "CountingFields.Subfields"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 8,
+    "obfuscated": "w702762.w468562",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.CountingFields.AtMost",
+    "readable_suffix": "CountingFields.AtMost"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 9,
+    "obfuscated": "w702762.index",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.CountingFields.index",
+    "readable_suffix": "CountingFields.index"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 10,
+    "obfuscated": "w702762.w848634",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.CountingFields.UnramifiedOutsideWith",
+    "readable_suffix": "CountingFields.UnramifiedOutsideWith"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 11,
+    "obfuscated": "w702762.w687192",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.CountingFields.DiscriminantMultiplicityWith",
+    "readable_suffix": "CountingFields.DiscriminantMultiplicityWith"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 12,
+    "obfuscated": "w702762.w156827",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.CountingFields.NearlyLinearWith",
+    "readable_suffix": "CountingFields.NearlyLinearWith"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 13,
+    "obfuscated": "w702762.w921125",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.CountingFields.MalleUpperWith",
+    "readable_suffix": "CountingFields.MalleUpperWith"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 14,
+    "obfuscated": "w702762.w547393",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.CountingFields.ClassGroupTorsionWith",
+    "readable_suffix": "CountingFields.ClassGroupTorsionWith"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.v262029.w451509.v502029.w848634",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.Arithmetic.Variants.ExplicitInequalities.Torsion.UnramifiedOutsideWith",
+    "readable_suffix": "Arithmetic.Variants.ExplicitInequalities.Torsion.UnramifiedOutsideWith"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 16,
+    "obfuscated": "w439130.v262029.w451509.v502029.w687192",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.Arithmetic.Variants.ExplicitInequalities.Torsion.DiscriminantMultiplicityWith",
+    "readable_suffix": "Arithmetic.Variants.ExplicitInequalities.Torsion.DiscriminantMultiplicityWith"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 17,
+    "obfuscated": "w439130.v262029.w451509.v502029.w156827",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.Arithmetic.Variants.ExplicitInequalities.Torsion.NearlyLinearWith",
+    "readable_suffix": "Arithmetic.Variants.ExplicitInequalities.Torsion.NearlyLinearWith"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 18,
+    "obfuscated": "w439130.v262029.w451509.v502029.w921125",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.Arithmetic.Variants.ExplicitInequalities.Torsion.MalleUpperWith",
+    "readable_suffix": "Arithmetic.Variants.ExplicitInequalities.Torsion.MalleUpperWith"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 19,
+    "obfuscated": "w439130.v262029.w451509.v502029.w547393",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.Arithmetic.Variants.ExplicitInequalities.Torsion.ClassGroupTorsionWith",
+    "readable_suffix": "Arithmetic.Variants.ExplicitInequalities.Torsion.ClassGroupTorsionWith"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 20,
+    "obfuscated": "w403962.w179356.v298554.w792482",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.ExplicitBounds.CountingFieldsBounds.TowerConstants.fiveExponentialsConstant",
+    "readable_suffix": "ExplicitBounds.CountingFieldsBounds.TowerConstants.fiveExponentialsConstant"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 21,
+    "obfuscated": "w403962.w179356.v298554.w756217",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.ExplicitBounds.CountingFieldsBounds.TowerConstants.CountsFiveExponentials",
+    "readable_suffix": "ExplicitBounds.CountingFieldsBounds.TowerConstants.CountsFiveExponentials"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 22,
+    "obfuscated": "w403962.w179356.w932337",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.ExplicitBounds.CountingFieldsBounds.AllCountsWith",
+    "readable_suffix": "ExplicitBounds.CountingFieldsBounds.AllCountsWith"
+  },
+  {
+    "file": "Statements/ClassGroupsAndFieldsProved.lean",
+    "line_no": 23,
+    "obfuscated": "w403962.w179356.v298554.w352827",
+    "project": "project-11",
+    "readable": "ClassGroupsAndFields.ExplicitBounds.CountingFieldsBounds.TowerConstants.towerConst",
+    "readable_suffix": "ExplicitBounds.CountingFieldsBounds.TowerConstants.towerConst"
+  },
+  {
+    "file": "Statements/EffectiveRothProved.lean",
+    "line_no": 5,
+    "obfuscated": "w403962.w926509.w943374",
+    "project": "project-11",
+    "readable": "EffectiveRoth.ExplicitBounds.RothTheorem.rothExplicitThreshold",
+    "readable_suffix": "ExplicitBounds.RothTheorem.rothExplicitThreshold"
+  },
+  {
+    "file": "Statements/EffectiveSubspaceProved.lean",
+    "line_no": 5,
+    "obfuscated": "w439130.v447140.v804606.w467041",
+    "project": "project-11",
+    "readable": "EffectiveSubspace.Arithmetic.Roth.Subspace.infiniteNorm",
+    "readable_suffix": "Arithmetic.Roth.Subspace.infiniteNorm"
+  },
+  {
+    "file": "Statements/EffectiveSubspaceProved.lean",
+    "line_no": 6,
+    "obfuscated": "w439130.v447140.v804606.w369295",
+    "project": "project-11",
+    "readable": "EffectiveSubspace.Arithmetic.Roth.Subspace.finiteNorm",
+    "readable_suffix": "Arithmetic.Roth.Subspace.finiteNorm"
+  },
+  {
+    "file": "Statements/EffectiveSubspaceProved.lean",
+    "line_no": 7,
+    "obfuscated": "w439130.v447140.v804606.w126728",
+    "project": "project-11",
+    "readable": "EffectiveSubspace.Arithmetic.Roth.Subspace.relativeLogHeight",
+    "readable_suffix": "Arithmetic.Roth.Subspace.relativeLogHeight"
+  },
+  {
+    "file": "Statements/EffectiveSubspaceProved.lean",
+    "line_no": 8,
+    "obfuscated": "w439130.v447140.v804606.v818239",
+    "project": "project-11",
+    "readable": "EffectiveSubspace.Arithmetic.Roth.Subspace.affineHeight",
+    "readable_suffix": "Arithmetic.Roth.Subspace.affineHeight"
+  },
+  {
+    "file": "Statements/EffectiveSubspaceProved.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.v447140.v804606.w819823",
+    "project": "project-11",
+    "readable": "EffectiveSubspace.Arithmetic.Roth.Subspace.formHeight",
+    "readable_suffix": "Arithmetic.Roth.Subspace.formHeight"
+  },
+  {
+    "file": "Statements/EffectiveSubspaceProved.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.v447140.v804606.w224273",
+    "project": "project-11",
+    "readable": "EffectiveSubspace.Arithmetic.Roth.Subspace.listHeight",
+    "readable_suffix": "Arithmetic.Roth.Subspace.listHeight"
+  },
+  {
+    "file": "Statements/EffectiveSubspaceProved.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.v447140.v804606.lhs",
+    "project": "project-11",
+    "readable": "EffectiveSubspace.Arithmetic.Roth.Subspace.leftHandSide",
+    "readable_suffix": "Arithmetic.Roth.Subspace.leftHandSide"
+  },
+  {
+    "file": "Statements/EffectiveSubspaceProved.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.v447140.v804606.v249888",
+    "project": "project-11",
+    "readable": "EffectiveSubspace.Arithmetic.Roth.Subspace.Frames",
+    "readable_suffix": "Arithmetic.Roth.Subspace.Frames"
+  },
+  {
+    "file": "Statements/EffectiveSubspaceProved.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.v447140.v804606.w311950",
+    "project": "project-11",
+    "readable": "EffectiveSubspace.Arithmetic.Roth.Subspace.singleBound",
+    "readable_suffix": "Arithmetic.Roth.Subspace.singleBound"
+  },
+  {
+    "file": "Statements/MordellPlaneCurvesProved.lean",
+    "line_no": 5,
+    "obfuscated": "w351061.ht",
+    "project": "project-11",
+    "readable": "MordellPlaneCurves.AbcStatement.absoluteLogHeight",
+    "readable_suffix": "AbcStatement.absoluteLogHeight"
+  },
+  {
+    "file": "Statements/MordellPlaneCurvesProved.lean",
+    "line_no": 6,
+    "obfuscated": "w439130.w845435.w340002",
+    "project": "project-11",
+    "readable": "MordellPlaneCurves.Arithmetic.PlaneModel.AlgebraicNumbers",
+    "readable_suffix": "Arithmetic.PlaneModel.AlgebraicNumbers"
+  },
+  {
+    "file": "Statements/MordellPlaneCurvesProved.lean",
+    "line_no": 7,
+    "obfuscated": "w439130.w845435.w877358",
+    "project": "project-11",
+    "readable": "MordellPlaneCurves.Arithmetic.PlaneModel.Place",
+    "readable_suffix": "Arithmetic.PlaneModel.Place"
+  },
+  {
+    "file": "Statements/MordellPlaneCurvesProved.lean",
+    "line_no": 8,
+    "obfuscated": "w439130.w845435.w541206",
+    "project": "project-11",
+    "readable": "MordellPlaneCurves.Arithmetic.PlaneModel.Genus",
+    "readable_suffix": "Arithmetic.PlaneModel.Genus"
+  },
+  {
+    "file": "Statements/MordellPlaneCurvesProved.lean",
+    "line_no": 9,
+    "obfuscated": "w439130.w845435.w650212",
+    "project": "project-11",
+    "readable": "MordellPlaneCurves.Arithmetic.PlaneModel.HasLargeHeight",
+    "readable_suffix": "Arithmetic.PlaneModel.HasLargeHeight"
+  },
+  {
+    "file": "Statements/FourTermEquationProvedA.lean",
+    "line_no": 10,
+    "obfuscated": "w439130.w559789.Field.v655071",
+    "project": "project-12",
+    "readable": "FourTermEquation.Arithmetic.LevelSeven.NumberFieldForm.count",
+    "readable_suffix": "Arithmetic.LevelSeven.NumberFieldForm.count"
+  },
+  {
+    "file": "Statements/FourTermEquationProvedA.lean",
+    "line_no": 11,
+    "obfuscated": "w439130.w242815.w493557",
+    "project": "project-12",
+    "readable": "FourTermEquation.Arithmetic.PlaneOctic.HeightLe",
+    "readable_suffix": "Arithmetic.PlaneOctic.HeightLe"
+  },
+  {
+    "file": "Statements/FourTermEquationProvedA.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.w242815.w356692",
+    "project": "project-12",
+    "readable": "FourTermEquation.Arithmetic.PlaneOctic.OffLines",
+    "readable_suffix": "Arithmetic.PlaneOctic.OffLines"
+  },
+  {
+    "file": "Statements/AbcInequalityFieldsProved.lean",
+    "line_no": 9,
+    "obfuscated": "w351061.ht",
+    "project": "project-13",
+    "readable": "AbcInequalityFields.AbcStatement.absoluteLogHeight",
+    "readable_suffix": "AbcStatement.absoluteLogHeight"
+  },
+  {
+    "file": "Statements/AbcInequalityFieldsProved.lean",
+    "line_no": 10,
+    "obfuscated": "w351061.w647290",
+    "project": "project-13",
+    "readable": "AbcInequalityFields.AbcStatement.logarithmicRadical",
+    "readable_suffix": "AbcStatement.logarithmicRadical"
+  },
+  {
+    "file": "Statements/AbcInequalityFieldsProved.lean",
+    "line_no": 11,
+    "obfuscated": "w351061.w719260",
+    "project": "project-13",
+    "readable": "AbcInequalityFields.AbcStatement.tower",
+    "readable_suffix": "AbcStatement.tower"
+  },
+  {
+    "file": "Statements/AbcInequalityFieldsProved.lean",
+    "line_no": 12,
+    "obfuscated": "w351061.w725609",
+    "project": "project-13",
+    "readable": "AbcInequalityFields.AbcStatement.SharpInequalityAt",
+    "readable_suffix": "AbcStatement.SharpInequalityAt"
+  },
+  {
+    "file": "Statements/AbcInequalityFieldsProved.lean",
+    "line_no": 13,
+    "obfuscated": "w351061.w247849",
+    "project": "project-13",
+    "readable": "AbcInequalityFields.AbcStatement.SharpInequalityAllDegrees",
+    "readable_suffix": "AbcStatement.SharpInequalityAllDegrees"
+  },
+  {
+    "file": "Statements/AbcInequalityFieldsProved.lean",
+    "line_no": 14,
+    "obfuscated": "w439130.w078010.w754962",
+    "project": "project-13",
+    "readable": "AbcInequalityFields.Arithmetic.FixedDegree.SharpInequalityFixedDegree",
+    "readable_suffix": "Arithmetic.FixedDegree.SharpInequalityFixedDegree"
+  },
+  {
+    "file": "Statements/AbcInequalityFieldsProved.lean",
+    "line_no": 15,
+    "obfuscated": "w439130.w906888.v992012.w311916",
+    "project": "project-13",
+    "readable": "AbcInequalityFields.Arithmetic.AllDegreesForm.BoundedDegree.InequalityFixedDegree",
+    "readable_suffix": "Arithmetic.AllDegreesForm.BoundedDegree.InequalityFixedDegree"
+  },
+  {
+    "file": "Statements/AbcInequalityRelativeProvedA.lean",
+    "line_no": 10,
+    "obfuscated": "w351061.ht",
+    "project": "project-13",
+    "readable": "AbcInequalityRelative.AbcStatement.absoluteLogHeight",
+    "readable_suffix": "AbcStatement.absoluteLogHeight"
+  },
+  {
+    "file": "Statements/AbcInequalityRelativeProvedA.lean",
+    "line_no": 11,
+    "obfuscated": "w351061.w647290",
+    "project": "project-13",
+    "readable": "AbcInequalityRelative.AbcStatement.logarithmicRadical",
+    "readable_suffix": "AbcStatement.logarithmicRadical"
+  },
+  {
+    "file": "Statements/AbcInequalityRelativeProvedA.lean",
+    "line_no": 12,
+    "obfuscated": "w439130.v274497.w412950",
+    "project": "project-13",
+    "readable": "AbcInequalityRelative.Arithmetic.RelativeForm.RelativeAt",
+    "readable_suffix": "Arithmetic.RelativeForm.RelativeAt"
+  },
+  {
+    "file": "Statements/AbcInequalityRelativeProvedA.lean",
+    "line_no": 13,
+    "obfuscated": "w439130.w078010.w968224",
+    "project": "project-13",
+    "readable": "AbcInequalityRelative.Arithmetic.FixedDegree.AbcRelativeFixedDegree",
+    "readable_suffix": "Arithmetic.FixedDegree.AbcRelativeFixedDegree"
+  },
+  {
+    "file": "Statements/ExtendedRiemannHypothesisProvedB.lean",
+    "line_no": 8,
+    "obfuscated": "w920300.w740790",
+    "project": "project-zeros",
+    "readable": "ExtendedRiemannHypothesis.Statement",
+    "readable_suffix": "ExtendedRiemannHypothesis.Statement"
+  }
+]
