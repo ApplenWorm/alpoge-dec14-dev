@@ -170,3 +170,46 @@ Findings that matter for later phases:
   imports `P.M74183` from 146 (the probability/independence API); project-zeros
   imports no `w387988` module directly. Details in `docs/core-engine.md`.
 
+## Phase 4: project-12 vertical slice (`FourTermEquation`)
+
+```bash
+python3 tools/trace_spine.py   # index/p12_spine.{tsv,md}
+python3 tools/curate_p12.py    # applies tools/p12_names.py on top of anchors+Q+core
+```
+
+`tools/trace_spine.py` uses the exact per-project graph (imports joined with
+files on (relpath, sha256) for project-12), not the union graph, and reports
+depth, in-degree within the closure, primary depth<=3 cluster, defined roots
+and boundary imports per reachable module. From
+`Statements/FourTermEquationProvedA.lean`, 3,393 modules are reachable, but
+the Corollaries/Core/Q boundary is hit at depth 4/6/6; depths 6-24 are shared
+library.
+
+`tools/curate_p12.py` is the Phase 4 analogue of `curate_core.py` with one
+extension: the readable full name of a declaration is resolved by longest
+curated namespace prefix over the *full name* (not just the enclosing
+namespace), because some declarations re-root with `_root_` (e.g.
+`w357961.w080701._root_.w439130.v113175.*`). Scope: 9 spine modules, 121
+declaration rows across all variants; final checks 0 missing, 0 collisions,
+0 namespace gaps, module coverage exactly the locked scope.
+
+Findings:
+
+- The full chain is short: the Proved file anchors the public statement to
+  `w439130.w242815.w356692` (`OffLines`, anchor-exact) and proves
+  `w646867 : w356692 := w502001 v211985` (`P/M20912.lean:35`), where
+  `w502001` (`P/M08018.lean:232`) is the four-term-to-three-term reduction and
+  `v211985` (`P/M71664.lean:9`) is `w973136` (`P/M02276.lean:294`), the
+  general-position height bound proved from the `w387988` geometry.
+- **Leaf reuse across the two roots is real**: `v211985` is a `v810778` proof
+  in `M71664` but a `False`-producing contradiction argument in `M22157`;
+  `v817492` is both a namespace (`w439130.v817492`) in `M02276`/`M07758` and
+  a definition (`w439130.v113175.v817492`) in `M25981`. Full-path keys are
+  mandatory.
+- The `N = 8` exclusion in `OffLines` corresponds to the extra exceptional
+  component families classified by `w691468`/`w624524` (`P/M20795.lean:87,90`).
+- Uninterpreted branches are listed in `docs/project-12-FourTermEquation.md`
+  (the `w387988` geometry, the 3,334 modules below the boundary, the p-adic
+  model targets).
+
+

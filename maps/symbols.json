@@ -98,6 +98,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: v921748.v031281 (def, Q.M96161, Q/M96161.lean:259) -> factorable",
     "source": "file"
   },
+  "v033979": {
+    "confidence": "low",
+    "defined_in": "P/M25981.lean",
+    "defined_in_modules": [
+      "P.M25981"
+    ],
+    "defined_in_relpaths": [
+      "P/M25981.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exists_approx_point_pow3",
+    "namespace": "w357961.w080701",
+    "namespaces": [
+      "w357961.w080701"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w357961.w080701._root_.w439130.v113175.v033979 (def, P.M25981, P/M25981.lean:19) -> exists_approx_point_pow3",
+    "source": "p12"
+  },
   "v036057": {
     "alternatives": [
       "memI_of_memR_at",
@@ -487,6 +508,27 @@
     },
     "source": "anchor"
   },
+  "v094498": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "diagonalComponents",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.v094498 (def, P.M20795, P/M20795.lean:79) -> diagonalComponents",
+    "source": "p12"
+  },
   "v100803": {
     "confidence": "medium",
     "defined_in": "Q/M38425.lean",
@@ -698,6 +740,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. LangSilvermanConjecture.Arithmetic.AbelianHeights.Neron.Eventually = w439130.w611278.w681870.v133500",
     "source": "anchor"
+  },
+  "v137121": {
+    "confidence": "high",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "cyclicSwap",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.v137121 (def, P.M20795, P/M20795.lean:15) -> cyclicSwap",
+    "source": "p12"
   },
   "v140306": {
     "confidence": "high",
@@ -1101,6 +1164,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: v921748.v208596 (def, Q.M96161, Q/M96161.lean:19) -> asFinsupp",
     "source": "file"
+  },
+  "v211985": {
+    "confidence": "high",
+    "defined_in": "P/M71664.lean",
+    "defined_in_modules": [
+      "P.M71664"
+    ],
+    "defined_in_relpaths": [
+      "P/M71664.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "heightBoundGeneralPosition_holds",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.v211985 (theorem, P.M71664, P/M71664.lean:9) -> heightBoundGeneralPosition_holds",
+    "source": "p12"
   },
   "v224196": {
     "confidence": "medium",
@@ -1600,6 +1684,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.IsRat.v311397 (theorem, P.M89781, P/M89781.lean:65) -> of_indicator",
     "source": "core"
   },
+  "v315885": {
+    "confidence": "high",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "pow_le_of_le_mul_pow",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.v315885 (theorem, P.M84640, P/M84640.lean:98) -> pow_le_of_le_mul_pow",
+    "source": "p12"
+  },
   "v319926": {
     "confidence": "exact",
     "core_alternatives": {
@@ -1741,6 +1846,9 @@
       "w908563"
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. SerreUniformityQuestion.GaloisImages.Full = w908563.v359527",
+    "p12_alternatives": {
+      "w439130.w242815.v359527": "isSIntegralUnit"
+    },
     "source": "anchor"
   },
   "v361618": {
@@ -2042,6 +2150,9 @@
       "w675311.w785506"
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. ShafarevichVarieties.ProjectiveVarieties.BirationalCase.Birational = w675311.w785506.v405209",
+    "p12_alternatives": {
+      "w439130.w242815.v405209": "exists_separatingPolynomial"
+    },
     "source": "anchor"
   },
   "v405730": {
@@ -2168,6 +2279,9 @@
       "w439130.w494928"
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. BombieriLangHeights.Arithmetic.Brody.cone = w439130.w494928.v439092",
+    "p12_alternatives": {
+      "w439130.w242815.v439092": "projectiveVanishing"
+    },
     "q_alternatives": {
       "v921748.M.w879582.v439092": "tangentSpace"
     },
@@ -2329,6 +2443,48 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. UniformBombieriLang.UniformBounds.GeneralPosition.CutOutInWeight = w803620.v893965.v468098",
     "source": "anchor"
+  },
+  "v473267": {
+    "confidence": "high",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_add_le",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.v473267 (theorem, P.M02276, P/M02276.lean:11) -> logHeight_add_le",
+    "source": "p12"
+  },
+  "v477196": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "pointToTuple",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.v477196 (def, P.M20795, P/M20795.lean:22) -> pointToTuple",
+    "source": "p12"
   },
   "v479103": {
     "confidence": "high",
@@ -2584,6 +2740,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w105355.v511997 (lemma, Q.M87013, Q/M87013.lean:37) -> val_add_one",
     "source": "file"
+  },
+  "v537254": {
+    "confidence": "high",
+    "defined_in": "P/M08018.lean",
+    "defined_in_modules": [
+      "P.M08018"
+    ],
+    "defined_in_relpaths": [
+      "P/M08018.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "heightLe_of_three_cover",
+    "namespace": "w439130.w242815.w502001",
+    "namespaces": [
+      "w439130.w242815.w502001"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w502001.v537254 (theorem, P.M08018, P/M08018.lean:150) -> heightLe_of_three_cover",
+    "source": "p12"
   },
   "v538031": {
     "confidence": "low",
@@ -2844,6 +3021,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w894528.v587328 (theorem, P.M99787, P/M99787.lean:242) -> of_pow",
     "source": "core"
   },
+  "v599322": {
+    "confidence": "low",
+    "defined_in": "P/M25981.lean",
+    "defined_in_modules": [
+      "P.M25981"
+    ],
+    "defined_in_relpaths": [
+      "P/M25981.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exists_approx_point_pow4",
+    "namespace": "w357961.w080701",
+    "namespaces": [
+      "w357961.w080701"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w357961.w080701._root_.w439130.v113175.v599322 (def, P.M25981, P/M25981.lean:23) -> exists_approx_point_pow4",
+    "source": "p12"
+  },
   "v600148": {
     "confidence": "medium",
     "defined_in": "Q/M19235.lean",
@@ -2928,6 +3126,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w633124.v605429 (theorem, Q.M28248, Q/M28248.lean:103) -> coeff_supported_sys",
     "source": "file"
   },
+  "v605873": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "heightBoundOnSolutions",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.v605873 (def, P.M20795, P/M20795.lean:41) -> heightBoundOnSolutions",
+    "source": "p12"
+  },
   "v609327": {
     "alternatives": [
       "extendGeodesic",
@@ -2976,6 +3195,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: v921748.v629579 (theorem, Q.M96161, Q/M96161.lean:261) -> partitionOfOne",
     "source": "file"
+  },
+  "v633830": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exceptionalTupleFinite",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.v633830 (def, P.M85440, P/M85440.lean:27) -> exceptionalTupleFinite",
+    "source": "p12"
   },
   "v638756": {
     "confidence": "medium",
@@ -3039,6 +3279,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.v642603 (def, P.M64137, P/M64137.lean:21) -> NatPairType",
     "source": "core"
+  },
+  "v645707": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "eighthPowerComponents",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.v645707 (def, P.M85440, P/M85440.lean:66) -> eighthPowerComponents",
+    "source": "p12"
   },
   "v655071": {
     "confidence": "exact",
@@ -3431,6 +3692,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.v747052 (structure, P.M52415, P/M52415.lean:13) -> SubSystem",
     "source": "core"
   },
+  "v748001": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "existsRoot",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.v748001 (def, P.M85440, P/M85440.lean:40) -> existsRoot",
+    "source": "p12"
+  },
   "v753664": {
     "alternatives": [
       "memRep",
@@ -3680,7 +3962,31 @@
       "w552359"
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.v949032.v807956 (lemma, Q.M38425, Q/M38425.lean:40) -> factor_at",
+    "p12_alternatives": {
+      "w439130.v817492.v807956": "loc"
+    },
     "source": "file"
+  },
+  "v810778": {
+    "confidence": "high",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "heightBoundGeneralPosition",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.v810778 (def, P.M85440, P/M85440.lean:11) -> heightBoundGeneralPosition",
+    "source": "p12"
   },
   "v812981": {
     "confidence": "medium",
@@ -3723,6 +4029,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.v815277 (def, P.M62182, P/M62182.lean:14) -> upperStrip",
     "source": "core"
+  },
+  "v817492": {
+    "confidence": "low",
+    "defined_in": "P/M25981.lean",
+    "defined_in_modules": [
+      "P.M25981"
+    ],
+    "defined_in_relpaths": [
+      "P/M25981.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exists_approx_point_family",
+    "namespace": "w357961.w080701",
+    "namespaces": [
+      "w357961.w080701"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w357961.w080701._root_.w439130.v113175.v817492 (def, P.M25981, P/M25981.lean:27) -> exists_approx_point_family",
+    "source": "p12"
   },
   "v818032": {
     "confidence": "medium",
@@ -4265,6 +4592,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w897473.v918386 (def, P.M52362, P/M52362.lean:69) -> main_implications",
     "source": "core"
+  },
+  "v918387": {
+    "confidence": "high",
+    "defined_in": "P/M08018.lean",
+    "defined_in_modules": [
+      "P.M08018"
+    ],
+    "defined_in_relpaths": [
+      "P/M08018.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "heightLe_of_three_terms",
+    "namespace": "w439130.w242815.w502001",
+    "namespaces": [
+      "w439130.w242815.w502001"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w502001.v918387 (theorem, P.M08018, P/M08018.lean:213) -> heightLe_of_three_terms",
+    "source": "p12"
   },
   "v925346": {
     "confidence": "high",
@@ -4809,6 +5157,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w903179.w000940 (theorem, Q.M56470, Q/M56470.lean:44) -> pderiv_eq_zero_of_ge",
     "source": "file"
   },
+  "w001466": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "eighthPowerDegenerateOfKeyIneq",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w001466 (def, P.M85440, P/M85440.lean:48) -> eighthPowerDegenerateOfKeyIneq",
+    "source": "p12"
+  },
   "w003027": {
     "confidence": "low",
     "defined_in": "P/M84136.lean",
@@ -5054,6 +5423,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w023155.w011875 (theorem, Q.M56457, Q/M56457.lean:44) -> prod_mono",
     "source": "file"
   },
+  "w014167": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "degenerateOfAlgebraic",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w014167 (def, P.M85440, P/M85440.lean:20) -> degenerateOfAlgebraic",
+    "source": "p12"
+  },
   "w014659": {
     "confidence": "high",
     "defined_in": "P/M81211.lean",
@@ -5152,6 +5542,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w897473.w016441 (def, P.M43764, P/M43764.lean:106) -> exists_model_of_degree",
     "source": "core"
   },
+  "w016495": {
+    "confidence": "high",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "fourTermInvariant",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w016495 (def, P.M20795, P/M20795.lean:13) -> fourTermInvariant",
+    "source": "p12"
+  },
   "w018133": {
     "confidence": "medium",
     "defined_in": "P/M62182.lean",
@@ -5194,6 +5605,48 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w018171 (def, P.M62182, P/M62182.lean:56) -> petersson_eichler_selberg",
     "source": "core"
   },
+  "w018435": {
+    "confidence": "low",
+    "defined_in": "P/M25981.lean",
+    "defined_in_modules": [
+      "P.M25981"
+    ],
+    "defined_in_relpaths": [
+      "P/M25981.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exists_approx_point_bounded",
+    "namespace": "w357961.w080701",
+    "namespaces": [
+      "w357961.w080701"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w357961.w080701._root_.w439130.v113175.w018435 (def, P.M25981, P/M25981.lean:32) -> exists_approx_point_bounded",
+    "source": "p12"
+  },
+  "w018971": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exceptionalComponents",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w018971 (def, P.M20795, P/M20795.lean:82) -> exceptionalComponents",
+    "source": "p12"
+  },
   "w019106": {
     "confidence": "high",
     "defined_in": "P/M01722.lean",
@@ -5235,6 +5688,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w019377 (theorem, Q.M85062, Q/M85062.lean:228) -> exists_goodPoly",
     "source": "file"
+  },
+  "w019388": {
+    "confidence": "high",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_fin4_le",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w019388 (theorem, P.M02276, P/M02276.lean:29) -> logHeight_fin4_le",
+    "source": "p12"
   },
   "w019722": {
     "confidence": "exact",
@@ -5284,6 +5758,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w613796.w020149 (theorem, Q.M90070, Q/M90070.lean:33) -> eval_zero_coeff",
     "source": "file"
+  },
+  "w020287": {
+    "confidence": "medium",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_of_curvePair_le_of_eighth",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w020287 (theorem, P.M02276, P/M02276.lean:68) -> logHeight_of_curvePair_le_of_eighth",
+    "source": "p12"
   },
   "w020671": {
     "confidence": "medium",
@@ -5645,6 +6140,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w897473.w029952 (def, P.M43764, P/M43764.lean:200) -> exists_model_of_degree_of_bounds",
     "source": "core"
   },
+  "w030404": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "componentIrreducibleOf",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w030404 (def, P.M85440, P/M85440.lean:43) -> componentIrreducibleOf",
+    "source": "p12"
+  },
   "w030724": {
     "confidence": "medium",
     "defined_in": "P/M52362.lean",
@@ -5946,6 +6462,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.w038301 (theorem, P.M62551, P/M62551.lean:24) -> meanZero_box_combo",
     "source": "core"
   },
+  "w038978": {
+    "confidence": "high",
+    "defined_in": "P/M08018.lean",
+    "defined_in_modules": [
+      "P.M08018"
+    ],
+    "defined_in_relpaths": [
+      "P/M08018.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "count_le_add_of_subset",
+    "namespace": "w439130.w242815.w502001",
+    "namespaces": [
+      "w439130.w242815.w502001"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w502001.w038978 (theorem, P.M08018, P/M08018.lean:40) -> count_le_add_of_subset",
+    "source": "p12"
+  },
   "w039200": {
     "confidence": "medium",
     "defined_in": "P/M28137.lean",
@@ -6051,6 +6588,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w040984 (def, P.M62182, P/M62182.lean:83) -> criticalPoint_measure_zero",
     "source": "core"
   },
+  "w042021": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "eighthPowerDegenerateAllFields",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w042021 (def, P.M85440, P/M85440.lean:50) -> eighthPowerDegenerateAllFields",
+    "source": "p12"
+  },
   "w042258": {
     "confidence": "medium",
     "defined_in": "P/M29757.lean",
@@ -6155,6 +6713,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w903466.w044525 (theorem, P.M10674, P/M10674.lean:28) -> inner_comm",
     "source": "core"
+  },
+  "w046142": {
+    "confidence": "medium",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "count_ramification_le",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w046142 (theorem, P.M02276, P/M02276.lean:90) -> count_ramification_le",
+    "source": "p12"
   },
   "w047611": {
     "alternatives": [
@@ -6576,6 +7155,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. ShafarevichVarieties.SmoothHypersurfaces.Quantitative.GoodReduction = w341306.v690086.w060234",
     "source": "anchor"
   },
+  "w060531": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exponentTwoBound",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w060531 (def, P.M85440, P/M85440.lean:54) -> exponentTwoBound",
+    "source": "p12"
+  },
   "w061165": {
     "confidence": "exact",
     "defined_in": [
@@ -6666,6 +7266,48 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w903466.w062227 (structure, P.M70436, P/M70436.lean:25) -> BoxClosedSet",
     "source": "core"
+  },
+  "w062329": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "eighthPowerDegenerate",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w062329 (def, P.M85440, P/M85440.lean:45) -> eighthPowerDegenerate",
+    "source": "p12"
+  },
+  "w063157": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "solutionCurves",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w063157 (def, P.M20795, P/M20795.lean:69) -> solutionCurves",
+    "source": "p12"
   },
   "w064075": {
     "confidence": "medium",
@@ -6841,6 +7483,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.w070370 (theorem, P.M28661, P/M28661.lean:425) -> forallMeasurable_closed",
     "source": "core"
+  },
+  "w072318": {
+    "confidence": "medium",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_le_of_quadratic",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w072318 (theorem, P.M02276, P/M02276.lean:23) -> logHeight_le_of_quadratic",
+    "source": "p12"
   },
   "w072530": {
     "confidence": "medium",
@@ -7901,6 +8564,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. EffectiveMordellSharp.Arithmetic.IntegralPoints.AllDegrees.fieldTerm = w439130.w660845.w517469.w093581",
     "source": "anchor"
+  },
+  "w094090": {
+    "confidence": "high",
+    "defined_in": "P/M20912.lean",
+    "defined_in_modules": [
+      "P.M20912"
+    ],
+    "defined_in_relpaths": [
+      "P/M20912.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "sIntegralPointsInfiniteIff_holds",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w094090 (theorem, P.M20912, P/M20912.lean:31) -> sIntegralPointsInfiniteIff_holds",
+    "source": "p12"
   },
   "w094232": {
     "confidence": "medium",
@@ -8994,6 +9678,48 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w123454 (lemma, Q.M38425, Q/M38425.lean:93) -> ind_and",
     "source": "file"
   },
+  "w124057": {
+    "confidence": "high",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "isDiagonalPair",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w124057 (def, P.M20795, P/M20795.lean:73) -> isDiagonalPair",
+    "source": "p12"
+  },
+  "w124849": {
+    "confidence": "low",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "ackChain_eval",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w124849 (theorem, P.M84640, P/M84640.lean:64) -> ackChain_eval",
+    "source": "p12"
+  },
   "w125098": {
     "confidence": "medium",
     "defined_in": "P/M28137.lean",
@@ -9378,6 +10104,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w903466.w135531 (theorem, P.M10674, P/M10674.lean:74) -> convex_inner",
     "source": "core"
+  },
+  "w135607": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "curveCountBound",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w135607 (def, P.M85440, P/M85440.lean:14) -> curveCountBound",
+    "source": "p12"
   },
   "w137133": {
     "confidence": "medium",
@@ -10213,6 +10960,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. ClassGroupsAndFields.Arithmetic.Variants.ExplicitInequalities.Torsion.NearlyLinearWith = w439130.v262029.w451509.v502029.w156827",
     "source": "anchor"
   },
+  "w157214": {
+    "confidence": "high",
+    "defined_in": "P/M08018.lean",
+    "defined_in_modules": [
+      "P.M08018"
+    ],
+    "defined_in_relpaths": [
+      "P/M08018.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_le_comp",
+    "namespace": "w439130.w242815.w502001",
+    "namespaces": [
+      "w439130.w242815.w502001"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w502001.w157214 (theorem, P.M08018, P/M08018.lean:112) -> logHeight_le_comp",
+    "source": "p12"
+  },
   "w158926": {
     "confidence": "high",
     "defined_in": "P/M99787.lean",
@@ -10716,6 +11484,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. SzpiroConjecture.Corollaries.ConductorCount.conductorExponent = w387988.w007212.w171622",
     "source": "anchor"
+  },
+  "w171888": {
+    "confidence": "medium",
+    "defined_in": "P/M07758.lean",
+    "defined_in_modules": [
+      "P.M07758"
+    ],
+    "defined_in_relpaths": [
+      "P/M07758.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "algebraic_of_powerSum",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w171888 (theorem, P.M07758, P/M07758.lean:165) -> algebraic_of_powerSum",
+    "source": "p12"
   },
   "w172054": {
     "confidence": "high",
@@ -11323,6 +12112,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. LangSilvermanConjecture.Arithmetic.AbelianHeights.AbelianVariety.specOver = w439130.w611278.w864268.w189154",
     "source": "anchor"
   },
+  "w189391": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "kaehlerFiniteDimensional",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w189391 (def, P.M85440, P/M85440.lean:17) -> kaehlerFiniteDimensional",
+    "source": "p12"
+  },
   "w189424": {
     "confidence": "medium",
     "defined_in": "Q/M54411.lean",
@@ -11743,6 +12553,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.w204848 (theorem, P.M62551, P/M62551.lean:185) -> listBoxSum_measurableWrt",
     "source": "core"
   },
+  "w204912": {
+    "confidence": "high",
+    "defined_in": "P/M07758.lean",
+    "defined_in_modules": [
+      "P.M07758"
+    ],
+    "defined_in_relpaths": [
+      "P/M07758.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "classification",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w204912 (theorem, P.M07758, P/M07758.lean:154) -> classification",
+    "source": "p12"
+  },
   "w205776": {
     "alternatives": [
       "indep_permute",
@@ -11950,6 +12781,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w210971 (def, P.M25666, P/M25666.lean:110) -> kronecker_valuation_bound",
     "source": "core"
   },
+  "w211238": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "sIntegralPointsInfiniteIffOf",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w211238 (def, P.M85440, P/M85440.lean:34) -> sIntegralPointsInfiniteIffOf",
+    "source": "p12"
+  },
   "w211542": {
     "confidence": "high",
     "defined_in": "Q/M49862.lean",
@@ -12131,6 +12983,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. SzpiroConjecture.Corollaries.ConductorCount.HasStarOrders = w387988.w007212.w213565",
     "source": "anchor"
+  },
+  "w213923": {
+    "confidence": "low",
+    "defined_in": "P/M07758.lean",
+    "defined_in_modules": [
+      "P.M07758"
+    ],
+    "defined_in_relpaths": [
+      "P/M07758.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "curveGeometryBound",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w213923 (theorem, P.M07758, P/M07758.lean:108) -> curveGeometryBound",
+    "source": "p12"
   },
   "w214152": {
     "confidence": "medium",
@@ -12447,6 +13320,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560388.w846893.w221478 (theorem, P.M28137, P/M28137.lean:16) -> weight_single; w357961.w560388.w846893.w270500.w221478 (theorem, P.M81211, P/M81211.lean:56) -> weight_single",
     "source": "core"
+  },
+  "w221717": {
+    "confidence": "high",
+    "defined_in": "P/M08018.lean",
+    "defined_in_modules": [
+      "P.M08018"
+    ],
+    "defined_in_relpaths": [
+      "P/M08018.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_tuple_le",
+    "namespace": "w439130.w242815.w502001",
+    "namespaces": [
+      "w439130.w242815.w502001"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w502001.w221717 (theorem, P.M08018, P/M08018.lean:12) -> logHeight_tuple_le",
+    "source": "p12"
   },
   "w222082": {
     "confidence": "medium",
@@ -12900,6 +13794,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560912.w229852 (theorem, P.M71103, P/M71103.lean:111) -> inner_element",
     "source": "core"
   },
+  "w230105": {
+    "confidence": "high",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "heightDichotomy",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w230105 (theorem, P.M84640, P/M84640.lean:72) -> heightDichotomy",
+    "source": "p12"
+  },
   "w230301": {
     "confidence": "high",
     "defined_in": "P/M28137.lean",
@@ -13074,6 +13989,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. SzpiroConjecture.Corollaries.ConductorCount.HasCuspAtOrigin = w387988.w007212.w233671",
     "source": "anchor"
+  },
+  "w234420": {
+    "confidence": "medium",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "ackBound_le_ack",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w234420 (theorem, P.M84640, P/M84640.lean:46) -> ackBound_le_ack",
+    "source": "p12"
   },
   "w234898": {
     "confidence": "medium",
@@ -13850,6 +14786,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w107842.w251190 (theorem, Q.M38002, Q/M38002.lean:13) -> linear_eval",
     "source": "file"
   },
+  "w251863": {
+    "confidence": "medium",
+    "defined_in": "P/M71664.lean",
+    "defined_in_modules": [
+      "P.M71664"
+    ],
+    "defined_in_relpaths": [
+      "P/M71664.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "uniformCurveBound_holds",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w251863 (theorem, P.M71664, P/M71664.lean:13) -> uniformCurveBound_holds",
+    "source": "p12"
+  },
   "w251897": {
     "confidence": "medium",
     "defined_in": "P/M29757.lean",
@@ -14148,6 +15105,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560388.w846893.w258541 (theorem, P.M44118, P/M44118.lean:78) -> D_eq_coeff_coeffMap",
     "source": "core"
   },
+  "w258757": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "powerSumRigidity",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w258757 (def, P.M85440, P/M85440.lean:60) -> powerSumRigidity",
+    "source": "p12"
+  },
   "w260135": {
     "confidence": "exact",
     "defined_in": [
@@ -14309,6 +15287,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w265716 (def, Q.M32042, Q/M32042.lean:35) -> memI",
     "source": "file"
   },
+  "w265778": {
+    "confidence": "high",
+    "defined_in": "P/M20912.lean",
+    "defined_in_modules": [
+      "P.M20912"
+    ],
+    "defined_in_relpaths": [
+      "P/M20912.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "classification_and_cardinalities_holds",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w265778 (theorem, P.M20912, P/M20912.lean:37) -> classification_and_cardinalities_holds",
+    "source": "p12"
+  },
   "w266286": {
     "confidence": "medium",
     "defined_in": "P/M50030.lean",
@@ -14413,6 +15412,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w268348 (def, P.M29757, P/M29757.lean:86) -> three_consecutive_powerful",
     "source": "core"
+  },
+  "w268449": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "diagonalCurveIdeal",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w268449 (def, P.M85440, P/M85440.lean:70) -> diagonalCurveIdeal",
+    "source": "p12"
   },
   "w269053": {
     "confidence": "medium",
@@ -15092,6 +16112,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w287211 (theorem, Q.M28486, Q/M28486.lean:169) -> degLE_ev_var",
     "source": "file"
+  },
+  "w287530": {
+    "confidence": "low",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "ackChain_bound",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w287530 (theorem, P.M84640, P/M84640.lean:70) -> ackChain_bound",
+    "source": "p12"
   },
   "w290946": {
     "confidence": "high",
@@ -15982,6 +17023,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560912.w315221 (theorem, P.M71103, P/M71103.lean:89) -> inner_indicator",
     "source": "core"
   },
+  "w316019": {
+    "confidence": "low",
+    "defined_in": "P/M07758.lean",
+    "defined_in_modules": [
+      "P.M07758"
+    ],
+    "defined_in_relpaths": [
+      "P/M07758.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "padicBaseStatement",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w316019 (theorem, P.M07758, P/M07758.lean:136) -> padicBaseStatement",
+    "source": "p12"
+  },
   "w316878": {
     "confidence": "exact",
     "defined_in": [
@@ -16282,6 +17344,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560912.w323513 (theorem, P.M71103, P/M71103.lean:150) -> support_of_step_bounds",
     "source": "core"
+  },
+  "w324735": {
+    "confidence": "high",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "quarticForm",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w324735 (def, P.M20795, P/M20795.lean:10) -> quarticForm",
+    "source": "p12"
   },
   "w325027": {
     "confidence": "medium",
@@ -16972,6 +18055,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w345008 (def, P.M29757, P/M29757.lean:128) -> sUnit_of_abc",
     "source": "core"
   },
+  "w345138": {
+    "confidence": "high",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "hasTranscendentalRatio",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w345138 (def, P.M20795, P/M20795.lean:63) -> hasTranscendentalRatio",
+    "source": "p12"
+  },
   "w345583": {
     "confidence": "medium",
     "defined_in": "Q/M04940.lean",
@@ -17188,6 +18292,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w353469 (def, P.M29757, P/M29757.lean:164) -> coprime_add_smooth_of_bounds",
     "source": "core"
+  },
+  "w353605": {
+    "confidence": "high",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_ofNat_le",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w353605 (theorem, P.M02276, P/M02276.lean:21) -> logHeight_ofNat_le",
+    "source": "p12"
   },
   "w354126": {
     "confidence": "exact",
@@ -17553,6 +18678,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. EffectiveSubspace.Arithmetic.Roth.Subspace.finiteNorm = w439130.v447140.v804606.w369295",
     "source": "anchor"
   },
+  "w369367": {
+    "confidence": "high",
+    "defined_in": "P/M08018.lean",
+    "defined_in_modules": [
+      "P.M08018"
+    ],
+    "defined_in_relpaths": [
+      "P/M08018.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_inv_tuple_le",
+    "namespace": "w439130.w242815.w502001",
+    "namespaces": [
+      "w439130.w242815.w502001"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w502001.w369367 (theorem, P.M08018, P/M08018.lean:138) -> logHeight_inv_tuple_le",
+    "source": "p12"
+  },
   "w372971": {
     "confidence": "exact",
     "defined_in": [
@@ -17839,6 +18985,48 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w560912.w380315 (theorem, Q.M18194, Q/M18194.lean:317) -> aeval_mem",
     "source": "file"
+  },
+  "w380759": {
+    "confidence": "medium",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "heightBound_or_algebraic",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w380759 (theorem, P.M84640, P/M84640.lean:79) -> heightBound_or_algebraic",
+    "source": "p12"
+  },
+  "w381091": {
+    "confidence": "high",
+    "defined_in": "P/M20912.lean",
+    "defined_in_modules": [
+      "P.M20912"
+    ],
+    "defined_in_relpaths": [
+      "P/M20912.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "fourTermClassification_base",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w381091 (theorem, P.M20912, P/M20912.lean:26) -> fourTermClassification_base",
+    "source": "p12"
   },
   "w381257": {
     "alternatives": [
@@ -19569,6 +20757,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560388.w846893.w424485 (theorem, P.M44118, P/M44118.lean:228) -> D_commute",
     "source": "core"
   },
+  "w424799": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "eighthPowerDegenerateOfInputs",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w424799 (def, P.M85440, P/M85440.lean:52) -> eighthPowerDegenerateOfInputs",
+    "source": "p12"
+  },
   "w425040": {
     "confidence": "medium",
     "defined_in": "P/M81211.lean",
@@ -19645,6 +20854,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w428660 (theorem, P.M65979, P/M65979.lean:99) -> ht_algebraMap",
     "source": "core"
+  },
+  "w428773": {
+    "confidence": "high",
+    "defined_in": "P/M20912.lean",
+    "defined_in_modules": [
+      "P.M20912"
+    ],
+    "defined_in_relpaths": [
+      "P/M20912.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "heightBoundOnSolutions_holds",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w428773 (theorem, P.M20912, P/M20912.lean:29) -> heightBoundOnSolutions_holds",
+    "source": "p12"
   },
   "w428862": {
     "confidence": "low",
@@ -20073,6 +21303,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. SkolemProblem.Arithmetic.Roth.Subspace.PositivityThresholdWith = w439130.v447140.v804606.w438141",
     "source": "anchor"
   },
+  "w438168": {
+    "confidence": "medium",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_of_curvePair_le",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w438168 (theorem, P.M02276, P/M02276.lean:51) -> logHeight_of_curvePair_le",
+    "source": "p12"
+  },
   "w438976": {
     "alternatives": [
       "coneSet_range_smul",
@@ -20318,6 +21569,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. EffectiveMordellSharp.Arithmetic.CurveHeights.Superelliptic = w439130.w180618.w443143",
     "source": "anchor"
   },
+  "w443447": {
+    "confidence": "medium",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "height_le_of_gcd",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w443447 (theorem, P.M02276, P/M02276.lean:181) -> height_le_of_gcd",
+    "source": "p12"
+  },
   "w443720": {
     "confidence": "high",
     "defined_in": "P/M29757.lean",
@@ -20422,6 +21694,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.v724198.w445814 (theorem, P.M01722, P/M01722.lean:159) -> exists_indep_dependsOn",
     "source": "core"
+  },
+  "w446596": {
+    "confidence": "high",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "fourTermClassification",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w446596 (def, P.M20795, P/M20795.lean:27) -> fourTermClassification",
+    "source": "p12"
   },
   "w446982": {
     "confidence": "medium",
@@ -20654,6 +21947,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: v921748.w453991 (theorem, Q.M59716, Q/M59716.lean:20) -> spec_axioms",
     "source": "file"
   },
+  "w454583": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "classificationAssembly",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w454583 (def, P.M85440, P/M85440.lean:83) -> classificationAssembly",
+    "source": "p12"
+  },
   "w456075": {
     "confidence": "medium",
     "defined_in": "Q/M15210.lean",
@@ -20884,6 +22198,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa25 = w439130.v447140.v804606.w465163",
     "source": "anchor"
+  },
+  "w465779": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "algebraicOfDegenerateSumZero",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w465779 (def, P.M85440, P/M85440.lean:22) -> algebraicOfDegenerateSumZero",
+    "source": "p12"
   },
   "w466619": {
     "confidence": "medium",
@@ -21441,6 +22776,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.v463352.w479606 (def, Q.M31110, Q/M31110.lean:94) -> liftSubring",
     "source": "file"
   },
+  "w479730": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "onQuadric",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w479730 (def, P.M20795, P/M20795.lean:76) -> onQuadric",
+    "source": "p12"
+  },
   "w480239": {
     "confidence": "medium",
     "defined_in": "P/M64137.lean",
@@ -21703,6 +23059,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w485863 (def, P.M29757, P/M29757.lean:195) -> wieferich_infinite_of_linear",
     "source": "core"
   },
+  "w486558": {
+    "confidence": "medium",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "ackBound",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w486558 (def, P.M84640, P/M84640.lean:44) -> ackBound",
+    "source": "p12"
+  },
   "w486858": {
     "confidence": "medium",
     "defined_in": "P/M10593.lean",
@@ -21723,6 +23100,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w430892.w192698.w486858 (def, P.M10593, P/M10593.lean:69) -> dense_in_specializations",
     "source": "core"
+  },
+  "w487288": {
+    "confidence": "high",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "heightDichotomy",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w487288 (def, P.M85440, P/M85440.lean:7) -> heightDichotomy",
+    "source": "p12"
   },
   "w487753": {
     "confidence": "medium",
@@ -22015,6 +23413,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w897473.w495069 (def, P.M43764, P/M43764.lean:54) -> dual_coord",
     "source": "core"
   },
+  "w495199": {
+    "confidence": "high",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_natCast_le",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w495199 (theorem, P.M02276, P/M02276.lean:16) -> logHeight_natCast_le",
+    "source": "p12"
+  },
   "w495244": {
     "confidence": "medium",
     "defined_in": "P/M71103.lean",
@@ -22186,6 +23605,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w903179.w499190 (def, Q.M56470, Q/M56470.lean:29) -> prefixSet; w548559.w992120.w499190 (def, Q.M85062, Q/M85062.lean:127) -> constraintWt CONTESTED leaf: proposed name differs by namespace; use the full-path context.",
     "source": "file"
   },
+  "w500461": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "powerSumRigidityOf",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w500461 (def, P.M85440, P/M85440.lean:64) -> powerSumRigidityOf",
+    "source": "p12"
+  },
   "w500844": {
     "confidence": "medium",
     "defined_in": "P/M52362.lean",
@@ -22206,6 +23646,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w897473.w500844 (def, P.M52362, P/M52362.lean:60) -> squarefreeModelBound",
     "source": "core"
+  },
+  "w502001": {
+    "confidence": "high",
+    "defined_in": "P/M08018.lean",
+    "defined_in_modules": [
+      "P.M08018"
+    ],
+    "defined_in_relpaths": [
+      "P/M08018.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "offLines_of_generalPosition",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w502001 (theorem, P.M08018, P/M08018.lean:232) -> offLines_of_generalPosition",
+    "source": "p12"
   },
   "w502391": {
     "confidence": "medium",
@@ -23295,6 +24756,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w430892.w192698.w534570 (def, P.M48503, P/M48503.lean:20) -> goodParameters",
     "source": "core"
   },
+  "w534674": {
+    "confidence": "low",
+    "defined_in": "P/M07758.lean",
+    "defined_in_modules": [
+      "P.M07758"
+    ],
+    "defined_in_relpaths": [
+      "P/M07758.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "exists_goodReduction",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w534674 (theorem, P.M07758, P/M07758.lean:143) -> exists_goodReduction",
+    "source": "p12"
+  },
   "w536022": {
     "confidence": "medium",
     "defined_in": "Q/M65999.lean",
@@ -23686,6 +25168,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560388.w846893.w545178 (theorem, P.M28137, P/M28137.lean:106) -> mul_mem_wtDegGT",
     "source": "core"
+  },
+  "w545194": {
+    "confidence": "medium",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "sum_eq_zero_of_algebraic",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w545194 (theorem, P.M84640, P/M84640.lean:33) -> sum_eq_zero_of_algebraic",
+    "source": "p12"
   },
   "w546029": {
     "confidence": "medium",
@@ -24286,6 +25789,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. UniformMordellCount.Arithmetic.CurveBounds.degreeBound = w439130.w839823.w565234",
     "source": "anchor"
   },
+  "w565876": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "classificationImpliesAlgebraic",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w565876 (def, P.M85440, P/M85440.lean:25) -> classificationImpliesAlgebraic",
+    "source": "p12"
+  },
   "w566167": {
     "confidence": "medium",
     "defined_in": "P/M28137.lean",
@@ -24607,6 +26131,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w075803.w593988.w575622 (theorem, P.M27881, P/M27881.lean:90) -> smul_zero",
     "source": "core"
+  },
+  "w575965": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "superellipticFiniteOf",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w575965 (def, P.M85440, P/M85440.lean:36) -> superellipticFiniteOf",
+    "source": "p12"
   },
   "w576120": {
     "confidence": "medium",
@@ -25154,6 +26699,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w105355.w593386 (lemma, Q.M87013, Q/M87013.lean:122) -> valMono_pairList",
     "source": "file"
   },
+  "w593747": {
+    "confidence": "low",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "fieldStatement",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w593747 (theorem, P.M84640, P/M84640.lean:77) -> fieldStatement",
+    "source": "p12"
+  },
   "w593988": {
     "confidence": "medium",
     "defined_in": "P/M27881.lean",
@@ -25364,6 +26930,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560912.w600814 (theorem, P.M71103, P/M71103.lean:144) -> dist_step_add",
     "source": "core"
   },
+  "w601307": {
+    "confidence": "low",
+    "defined_in": "P/M07758.lean",
+    "defined_in_modules": [
+      "P.M07758"
+    ],
+    "defined_in_relpaths": [
+      "P/M07758.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "exists_goodBasis",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w601307 (theorem, P.M07758, P/M07758.lean:132) -> exists_goodBasis",
+    "source": "p12"
+  },
   "w601363": {
     "confidence": "exact",
     "defined_in": [
@@ -25398,6 +26985,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w711835.w601609 (theorem, Q.M11001, Q/M11001.lean:21) -> isolateMap_eq",
     "source": "file"
+  },
+  "w601674": {
+    "confidence": "medium",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "gcd_natAbs_le",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w601674 (theorem, P.M84640, P/M84640.lean:101) -> gcd_natAbs_le",
+    "source": "p12"
   },
   "w602442": {
     "confidence": "medium",
@@ -25482,6 +27090,48 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w903466.w603083 (theorem, P.M10674, P/M10674.lean:23) -> norm_nonneg",
     "source": "core"
+  },
+  "w603119": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "heightBoundOnSolutionsOf",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w603119 (def, P.M85440, P/M85440.lean:32) -> heightBoundOnSolutionsOf",
+    "source": "p12"
+  },
+  "w603879": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "componentIrreducible",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w603879 (def, P.M20795, P/M20795.lean:33) -> componentIrreducible",
+    "source": "p12"
   },
   "w604346": {
     "confidence": "medium",
@@ -26043,6 +27693,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: v921748.w624431 (lemma, Q.M76212, Q/M76212.lean:75) -> pow_card_le",
     "source": "file"
   },
+  "w624524": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "componentCardinalities",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w624524 (def, P.M20795, P/M20795.lean:90) -> componentCardinalities",
+    "source": "p12"
+  },
   "w625388": {
     "confidence": "medium",
     "defined_in": "Q/M31110.lean",
@@ -26252,6 +27923,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w613796.w631592 (theorem, Q.M90070, Q/M90070.lean:39) -> sum_eq_zero",
     "source": "file"
+  },
+  "w631774": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exceptionalTupleFiniteOfClassification",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w631774 (def, P.M85440, P/M85440.lean:30) -> exceptionalTupleFiniteOfClassification",
+    "source": "p12"
   },
   "w631856": {
     "confidence": "low",
@@ -26697,6 +28389,48 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.v810778.w646382 (abbrev, P.M77116, P/M77116.lean:56) -> boundedDecompBasic",
     "source": "core"
   },
+  "w646867": {
+    "confidence": "high",
+    "defined_in": "P/M20912.lean",
+    "defined_in_modules": [
+      "P.M20912"
+    ],
+    "defined_in_relpaths": [
+      "P/M20912.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "offLines_holds",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w646867 (theorem, P.M20912, P/M20912.lean:35) -> offLines_holds",
+    "source": "p12"
+  },
+  "w647204": {
+    "confidence": "low",
+    "defined_in": "P/M25981.lean",
+    "defined_in_modules": [
+      "P.M25981"
+    ],
+    "defined_in_relpaths": [
+      "P/M25981.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exists_approx_point",
+    "namespace": "w357961.w080701",
+    "namespaces": [
+      "w357961.w080701"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w357961.w080701._root_.w439130.v113175.w647204 (def, P.M25981, P/M25981.lean:14) -> exists_approx_point",
+    "source": "p12"
+  },
   "w647290": {
     "confidence": "exact",
     "defined_in": [
@@ -26745,6 +28479,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. SkolemPositivity.Arithmetic.Roth.Positivity.PositivityTame = w439130.v447140.v204334.w647727",
     "source": "anchor"
+  },
+  "w647961": {
+    "confidence": "high",
+    "defined_in": "P/M08018.lean",
+    "defined_in_modules": [
+      "P.M08018"
+    ],
+    "defined_in_relpaths": [
+      "P/M08018.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "count_ramified_two_le",
+    "namespace": "w439130.w242815.w502001",
+    "namespaces": [
+      "w439130.w242815.w502001"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w502001.w647961 (theorem, P.M08018, P/M08018.lean:74) -> count_ramified_two_le",
+    "source": "p12"
   },
   "w648317": {
     "confidence": "medium",
@@ -27765,6 +29520,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.w672735 (theorem, P.M68071, P/M68071.lean:36) -> norm_sq_eq_entropy",
     "source": "core"
   },
+  "w672876": {
+    "confidence": "low",
+    "defined_in": "P/M07758.lean",
+    "defined_in_modules": [
+      "P.M07758"
+    ],
+    "defined_in_relpaths": [
+      "P/M07758.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "residueSet",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w672876 (theorem, P.M07758, P/M07758.lean:127) -> residueSet",
+    "source": "p12"
+  },
   "w673262": {
     "confidence": "low",
     "defined_in": "P/M50030.lean",
@@ -28248,6 +30024,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. UniformBombieriLang.UniformBounds.GeneralPosition.Dominates = w803620.v893965.w685947",
     "source": "anchor"
   },
+  "w686491": {
+    "confidence": "high",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "ellipticCurve",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w686491 (def, P.M20795, P/M20795.lean:20) -> ellipticCurve",
+    "source": "p12"
+  },
   "w687192": {
     "confidence": "exact",
     "defined_in": [
@@ -28283,6 +30080,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: Comp.w687516 (def, Q.M82482, Q/M82482.lean:13) -> decode",
     "source": "file"
+  },
+  "w687919": {
+    "confidence": "medium",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "solutionSet_finite",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w687919 (theorem, P.M84640, P/M84640.lean:88) -> solutionSet_finite",
+    "source": "p12"
   },
   "w689164": {
     "confidence": "medium",
@@ -28325,6 +30143,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w689352 (lemma, Q.M67946, Q/M67946.lean:17) -> ind_eq_zero_of_not",
     "source": "file"
+  },
+  "w691468": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "solutionCurvesClassification",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w691468 (def, P.M20795, P/M20795.lean:87) -> solutionCurvesClassification",
+    "source": "p12"
   },
   "w691623": {
     "confidence": "exact",
@@ -28402,6 +30241,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w694147 (class, P.M01175, P/M01175.lean:29) -> CompleteValLattice",
     "source": "core"
+  },
+  "w694172": {
+    "confidence": "high",
+    "defined_in": "P/M08018.lean",
+    "defined_in_modules": [
+      "P.M08018"
+    ],
+    "defined_in_relpaths": [
+      "P/M08018.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "ramifiedSet_finite",
+    "namespace": "w439130.w242815.w502001",
+    "namespaces": [
+      "w439130.w242815.w502001"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w502001.w694172 (theorem, P.M08018, P/M08018.lean:63) -> ramifiedSet_finite",
+    "source": "p12"
   },
   "w695311": {
     "confidence": "high",
@@ -28774,6 +30634,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w703991 (def, P.M62182, P/M62182.lean:66) -> periodSet",
     "source": "core"
   },
+  "w703992": {
+    "confidence": "low",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "ackChain_spec",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w703992 (theorem, P.M84640, P/M84640.lean:56) -> ackChain_spec",
+    "source": "p12"
+  },
   "w704070": {
     "confidence": "high",
     "defined_in": "Q/M31110.lean",
@@ -28900,6 +30781,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa15 = w439130.v447140.v804606.w710829",
     "source": "anchor"
   },
+  "w711115": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "superellipticPointsFinite",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w711115 (def, P.M20795, P/M20795.lean:48) -> superellipticPointsFinite",
+    "source": "p12"
+  },
   "w712664": {
     "confidence": "exact",
     "defined_in": [
@@ -28934,6 +30836,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w992120.w714813 (abbrev, Q.M85062, Q/M85062.lean:121) -> ltType",
     "source": "file"
+  },
+  "w715048": {
+    "confidence": "medium",
+    "defined_in": "P/M71664.lean",
+    "defined_in_modules": [
+      "P.M71664"
+    ],
+    "defined_in_relpaths": [
+      "P/M71664.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "kaehlerFiniteDimensional_holds",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w715048 (theorem, P.M71664, P/M71664.lean:16) -> kaehlerFiniteDimensional_holds",
+    "source": "p12"
   },
   "w715105": {
     "confidence": "high",
@@ -29357,6 +31280,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. EffectiveFaltingsCosets.Corollaries.LogCotangent.Interior = w387988.w430892.w728480",
     "source": "anchor"
+  },
+  "w730496": {
+    "confidence": "high",
+    "defined_in": "P/M08018.lean",
+    "defined_in_modules": [
+      "P.M08018"
+    ],
+    "defined_in_relpaths": [
+      "P/M08018.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "ack_ineq",
+    "namespace": "w439130.w242815.w502001",
+    "namespaces": [
+      "w439130.w242815.w502001"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w502001.w730496 (theorem, P.M08018, P/M08018.lean:29) -> ack_ineq",
+    "source": "p12"
   },
   "w731238": {
     "confidence": "exact",
@@ -30534,6 +32478,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.v747052.w760036 (theorem, P.M52415, P/M52415.lean:50) -> iInf_comap_mem",
     "source": "core"
   },
+  "w760080": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exponentTwoBoundOf",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w760080 (def, P.M85440, P/M85440.lean:58) -> exponentTwoBoundOf",
+    "source": "p12"
+  },
   "w760286": {
     "confidence": "medium",
     "defined_in": "Q/M49862.lean",
@@ -31311,6 +33276,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w781523 (lemma, Q.M38425, Q/M38425.lean:95) -> ind_prod",
     "source": "file"
   },
+  "w781811": {
+    "confidence": "high",
+    "defined_in": "P/M20912.lean",
+    "defined_in_modules": [
+      "P.M20912"
+    ],
+    "defined_in_relpaths": [
+      "P/M20912.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "superellipticPointsFinite_holds",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w781811 (theorem, P.M20912, P/M20912.lean:33) -> superellipticPointsFinite_holds",
+    "source": "p12"
+  },
   "w782307": {
     "confidence": "exact",
     "defined_in": [
@@ -31345,6 +33331,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w897473.w187995.w783389 (theorem, P.M06321, P/M06321.lean:136) -> h187995_proof",
     "source": "core"
+  },
+  "w785177": {
+    "confidence": "medium",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_pow_le",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w785177 (theorem, P.M02276, P/M02276.lean:278) -> logHeight_pow_le",
+    "source": "p12"
   },
   "w785189": {
     "confidence": "medium",
@@ -31856,6 +33863,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560388.w846893.w797683 (theorem, P.M44118, P/M44118.lean:168) -> constantCoeff_D",
     "source": "core"
+  },
+  "w798144": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exceptionalCurveExistsOf",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w798144 (def, P.M85440, P/M85440.lean:81) -> exceptionalCurveExistsOf",
+    "source": "p12"
   },
   "w799262": {
     "confidence": "high",
@@ -32438,6 +34466,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.v724198.w814336 (theorem, P.M01722, P/M01722.lean:14) -> prob_nonneg",
     "source": "core"
   },
+  "w814917": {
+    "confidence": "high",
+    "defined_in": "P/M08018.lean",
+    "defined_in_modules": [
+      "P.M08018"
+    ],
+    "defined_in_relpaths": [
+      "P/M08018.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "generalPosition_of_three_terms",
+    "namespace": "w439130.w242815.w502001",
+    "namespaces": [
+      "w439130.w242815.w502001"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w502001.w814917 (theorem, P.M08018, P/M08018.lean:122) -> generalPosition_of_three_terms",
+    "source": "p12"
+  },
   "w815907": {
     "confidence": "exact",
     "defined_in": [
@@ -32507,6 +34556,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w430892.w192698.w816453 (theorem, P.M60378, P/M60378.lean:89) -> exists_pow_fixed",
     "source": "core"
+  },
+  "w816820": {
+    "confidence": "medium",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "gcd_prod_natAbs_le",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w816820 (theorem, P.M84640, P/M84640.lean:107) -> gcd_prod_natAbs_le",
+    "source": "p12"
   },
   "w817471": {
     "confidence": "high",
@@ -34308,6 +36378,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w633124.w858843 (theorem, Q.M28248, Q/M28248.lean:85) -> coeff_weight_le",
     "source": "file"
   },
+  "w858886": {
+    "confidence": "low",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "ackChain_good",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w858886 (theorem, P.M84640, P/M84640.lean:49) -> ackChain_good",
+    "source": "p12"
+  },
   "w859300": {
     "confidence": "exact",
     "defined_in": [
@@ -34448,6 +36539,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w862949 (def, Q.M04940, Q/M04940.lean:151) -> fourKernel",
     "source": "file"
   },
+  "w863305": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exceptionalCurveExists",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w863305 (def, P.M85440, P/M85440.lean:77) -> exceptionalCurveExists",
+    "source": "p12"
+  },
   "w863466": {
     "confidence": "medium",
     "defined_in": "P/M28661.lean",
@@ -34489,6 +36601,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w071471.w863627 (theorem, Q.M28478, Q/M28478.lean:19) -> wtd_pow",
     "source": "file"
+  },
+  "w863832": {
+    "confidence": "high",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "offLinesOfGeneralPosition",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w863832 (def, P.M85440, P/M85440.lean:38) -> offLinesOfGeneralPosition",
+    "source": "p12"
   },
   "w863886": {
     "confidence": "medium",
@@ -34706,6 +36839,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: v921748.w869194 (def, Q.M96161, Q/M96161.lean:133) -> wtPairSet",
     "source": "file"
+  },
+  "w869396": {
+    "confidence": "low",
+    "defined_in": "P/M07758.lean",
+    "defined_in_modules": [
+      "P.M07758"
+    ],
+    "defined_in_relpaths": [
+      "P/M07758.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "exists_basis_of_normLeOne",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w869396 (theorem, P.M07758, P/M07758.lean:114) -> exists_basis_of_normLeOne",
+    "source": "p12"
   },
   "w869569": {
     "confidence": "high",
@@ -36096,6 +38250,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w900100 (lemma, Q.M29380, Q/M29380.lean:92) -> le_of_pow_two_le",
     "source": "file"
   },
+  "w901346": {
+    "confidence": "low",
+    "defined_in": "P/M07758.lean",
+    "defined_in_modules": [
+      "P.M07758"
+    ],
+    "defined_in_relpaths": [
+      "P/M07758.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "exists_basis_of_normGtOne",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w901346 (theorem, P.M07758, P/M07758.lean:116) -> exists_basis_of_normGtOne",
+    "source": "p12"
+  },
   "w901833": {
     "confidence": "high",
     "defined_in": "Q/M18194.lean",
@@ -36635,6 +38810,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w903466.w918220 (theorem, P.M10674, P/M10674.lean:61) -> midpoint_eq_box",
     "source": "core"
   },
+  "w918537": {
+    "confidence": "medium",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "logHeight_coord_le",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w918537 (theorem, P.M02276, P/M02276.lean:37) -> logHeight_coord_le",
+    "source": "p12"
+  },
   "w918754": {
     "confidence": "high",
     "defined_in": "P/M74183.lean",
@@ -36781,6 +38977,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w992120.w920545 (theorem, Q.M85062, Q/M85062.lean:184) -> degLE_ev_polyOf",
     "source": "file"
+  },
+  "w920736": {
+    "confidence": "medium",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "heightBound_of_SIntegral",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w920736 (theorem, P.M02276, P/M02276.lean:244) -> heightBound_of_SIntegral",
+    "source": "p12"
   },
   "w920831": {
     "confidence": "exact",
@@ -37406,6 +39623,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w897473.w944194 (def, P.M52362, P/M52362.lean:56) -> uniformModelHeightBound",
     "source": "core"
   },
+  "w944804": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "sIntegralPointsInfiniteIff",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w944804 (def, P.M20795, P/M20795.lean:45) -> sIntegralPointsInfiniteIff",
+    "source": "p12"
+  },
   "w946431": {
     "confidence": "high",
     "defined_in": "P/M28137.lean",
@@ -37896,6 +40134,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.w960837 (theorem, P.M28661, P/M28661.lean:229) -> norm_smul",
     "source": "core"
   },
+  "w961102": {
+    "confidence": "low",
+    "defined_in": "P/M07758.lean",
+    "defined_in_modules": [
+      "P.M07758"
+    ],
+    "defined_in_relpaths": [
+      "P/M07758.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "exists_germ_of_approximation",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w961102 (theorem, P.M07758, P/M07758.lean:112) -> exists_germ_of_approximation",
+    "source": "p12"
+  },
   "w961203": {
     "confidence": "medium",
     "defined_in": "Q/M32042.lean",
@@ -38099,6 +40358,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w557959.w964158 (theorem, Q.M28486, Q/M28486.lean:107) -> memR_varSeq",
     "source": "file"
   },
+  "w964264": {
+    "confidence": "low",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "ackChain_stmt",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w964264 (theorem, P.M84640, P/M84640.lean:66) -> ackChain_stmt",
+    "source": "p12"
+  },
   "w964890": {
     "confidence": "medium",
     "defined_in": "P/M28661.lean",
@@ -38224,6 +40504,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w430892.w192698.w966096 (def, P.M10593, P/M10593.lean:89) -> is_integral_model",
     "source": "core"
+  },
+  "w966119": {
+    "confidence": "medium",
+    "defined_in": "P/M84640.lean",
+    "defined_in_modules": [
+      "P.M84640"
+    ],
+    "defined_in_relpaths": [
+      "P/M84640.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "heightBound_normalized",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w966119 (theorem, P.M84640, P/M84640.lean:92) -> heightBound_normalized",
+    "source": "p12"
   },
   "w966123": {
     "confidence": "exact",
@@ -38512,6 +40813,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w897473.w972464 (def, P.M43764, P/M43764.lean:25) -> map_poly_coeff",
     "source": "core"
   },
+  "w973136": {
+    "confidence": "high",
+    "defined_in": "P/M02276.lean",
+    "defined_in_modules": [
+      "P.M02276"
+    ],
+    "defined_in_relpaths": [
+      "P/M02276.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "heightBound_of_generalPosition",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w973136 (theorem, P.M02276, P/M02276.lean:294) -> heightBound_of_generalPosition",
+    "source": "p12"
+  },
   "w973788": {
     "confidence": "medium",
     "defined_in": "Q/M65999.lean",
@@ -38532,6 +40854,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: v921748.M.w973788 (lemma, Q.M65999, Q/M65999.lean:184) -> ultrafilter_limit",
     "source": "file"
+  },
+  "w974215": {
+    "confidence": "medium",
+    "defined_in": "P/M07758.lean",
+    "defined_in_modules": [
+      "P.M07758"
+    ],
+    "defined_in_relpaths": [
+      "P/M07758.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "uniformCurveBound_of_curves",
+    "namespace": "w439130.v817492",
+    "namespaces": [
+      "w439130.v817492"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w974215 (theorem, P.M07758, P/M07758.lean:103) -> uniformCurveBound_of_curves",
+    "source": "p12"
   },
   "w974330": {
     "confidence": "exact",
@@ -38673,6 +41016,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w105355.w978155 (lemma, Q.M87013, Q/M87013.lean:59) -> step_lift",
     "source": "file"
   },
+  "w978455": {
+    "confidence": "medium",
+    "defined_in": "P/M20795.lean",
+    "defined_in_modules": [
+      "P.M20795"
+    ],
+    "defined_in_relpaths": [
+      "P/M20795.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "isDegenerate",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w978455 (def, P.M20795, P/M20795.lean:17) -> isDegenerate",
+    "source": "p12"
+  },
   "w978790": {
     "confidence": "high",
     "defined_in": "Q/M18194.lean",
@@ -38715,6 +41079,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560388.w846893.w979181 (theorem, P.M58801, P/M58801.lean:29) -> mapWittLength_X",
     "source": "core"
   },
+  "w979801": {
+    "confidence": "medium",
+    "defined_in": "P/M85440.lean",
+    "defined_in_modules": [
+      "P.M85440"
+    ],
+    "defined_in_relpaths": [
+      "P/M85440.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "exceptionalCurveIdeal",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w979801 (def, P.M85440, P/M85440.lean:73) -> exceptionalCurveIdeal",
+    "source": "p12"
+  },
   "w981021": {
     "confidence": "medium",
     "defined_in": "P/M68071.lean",
@@ -38756,6 +41141,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.w981716 (theorem, P.M68071, P/M68071.lean:61) -> exists_common_ker",
     "source": "core"
+  },
+  "w982453": {
+    "confidence": "high",
+    "defined_in": "P/M71664.lean",
+    "defined_in_modules": [
+      "P.M71664"
+    ],
+    "defined_in_relpaths": [
+      "P/M71664.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "heightDichotomy_holds",
+    "namespace": "w439130.w242815",
+    "namespaces": [
+      "w439130.w242815"
+    ],
+    "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w982453 (theorem, P.M71664, P/M71664.lean:7) -> heightDichotomy_holds",
+    "source": "p12"
   },
   "w982659": {
     "confidence": "low",

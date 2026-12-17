@@ -29,6 +29,16 @@
     "topo_layer": 53,
     "variants": 2
   },
+  "P.M02276": {
+    "confidence": "medium",
+    "path": "Arithmetic.CurveFamily.HeightBounds",
+    "projects": 1,
+    "relpath": "P/M02276.lean",
+    "source": "p12",
+    "summary": "height estimates for curve-family arguments: logHeight arithmetic, ramification counting, the general-position height bound w973136",
+    "topo_layer": 204,
+    "variants": 1
+  },
   "P.M03434": {
     "confidence": "medium",
     "path": "Core.RelSubSystem.Def",
@@ -47,6 +57,26 @@
     "source": "core",
     "summary": "rational-function field lemmas: aeval injectivity for transcendental generators, adjoin membership, valuation bounds",
     "topo_layer": 127,
+    "variants": 1
+  },
+  "P.M07758": {
+    "confidence": "low",
+    "path": "Arithmetic.CurveFamily.PadicModels",
+    "projects": 1,
+    "relpath": "P/M07758.lean",
+    "source": "p12",
+    "summary": "p-adic model/geometry statements exported upward (germs, bases, reductions, classification)",
+    "topo_layer": 128,
+    "variants": 1
+  },
+  "P.M08018": {
+    "confidence": "high",
+    "path": "Arithmetic.PlaneOctic.OffLines",
+    "projects": 1,
+    "relpath": "P/M08018.lean",
+    "source": "p12",
+    "summary": "proof of OffLines (w502001) from the general-position bound, by a 4-term/3-term case split",
+    "topo_layer": 13,
     "variants": 1
   },
   "P.M09985": {
@@ -99,6 +129,26 @@
     "topo_layer": 6,
     "variants": 2
   },
+  "P.M20795": {
+    "confidence": "high",
+    "path": "Arithmetic.PlaneOctic.Defs",
+    "projects": 1,
+    "relpath": "P/M20795.lean",
+    "source": "p12",
+    "summary": "Plane-octic objects (quartic invariant, elliptic-curve model, component sets) and the statement definitions of the FourTermEquation project",
+    "topo_layer": 11,
+    "variants": 1
+  },
+  "P.M20912": {
+    "confidence": "high",
+    "path": "Arithmetic.PlaneOctic.Assembly",
+    "projects": 1,
+    "relpath": "P/M20912.lean",
+    "source": "p12",
+    "summary": "top-level assembly: proves the main Props from the project's milestone modules (final theorem w646867 : OffLines)",
+    "topo_layer": 206,
+    "variants": 1
+  },
   "P.M25666": {
     "confidence": "high",
     "path": "Corollaries.Elliptic.WeierstrassData",
@@ -108,6 +158,16 @@
     "summary": "period pairs from τ, Weierstrass ℘ and g₂/g₃/Δ/j data, Eisenstein-type functions and their modularity, j-invariant and divisor-polynomial statements",
     "topo_layer": 10,
     "variants": 2
+  },
+  "P.M25981": {
+    "confidence": "low",
+    "path": "Arithmetic.CurveFamily.ApproxConditions",
+    "projects": 12,
+    "relpath": "P/M25981.lean",
+    "source": "p12",
+    "summary": "eventual approximation conditions for curve families (points with rational range/height), declared under a re-rooted namespace",
+    "topo_layer": 128,
+    "variants": 1
   },
   "P.M27881": {
     "confidence": "high",
@@ -349,6 +409,16 @@
     "topo_layer": 18,
     "variants": 2
   },
+  "P.M71664": {
+    "confidence": "high",
+    "path": "Arithmetic.PlaneOctic.Inputs",
+    "projects": 1,
+    "relpath": "P/M71664.lean",
+    "source": "p12",
+    "summary": "boundary harness: feeds the Corollaries/Core results into the PlaneOctic Props (v211985 : heightBoundGeneralPosition from w973136)",
+    "topo_layer": 205,
+    "variants": 1
+  },
   "P.M74183": {
     "confidence": "high",
     "path": "Core.Random.Independence",
@@ -418,6 +488,26 @@
     "summary": "rank functionals w141786/w879198 on preorder pairs, Tag, exp-homogeneity, realizations w256928 in w961244 lattices",
     "topo_layer": 38,
     "variants": 2
+  },
+  "P.M84640": {
+    "confidence": "medium",
+    "path": "Arithmetic.CurveFamily.Ackermann",
+    "projects": 1,
+    "relpath": "P/M84640.lean",
+    "source": "p12",
+    "summary": "Ackermann bookkeeping for the height constants and the height dichotomy w230105 (algebraic or height-bounded)",
+    "topo_layer": 203,
+    "variants": 1
+  },
+  "P.M85440": {
+    "confidence": "high",
+    "path": "Arithmetic.PlaneOctic.Props",
+    "projects": 1,
+    "relpath": "P/M85440.lean",
+    "source": "p12",
+    "summary": "the Prop inventory proved by the project: height dichotomy, general-position bound, classification of 8th-power components and the assembly implications",
+    "topo_layer": 12,
+    "variants": 1
   },
   "P.M88122": {
     "confidence": "high",

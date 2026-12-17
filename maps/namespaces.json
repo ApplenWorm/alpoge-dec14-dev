@@ -143,6 +143,24 @@
     "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
     "source": "core"
   },
+  "w357961.w080701._root_": {
+    "confidence": "medium",
+    "name": "Core.Random.Root",
+    "notes": "project-12 namespace; readable path is a descriptive proposal.",
+    "source": "p12"
+  },
+  "w357961.w080701._root_.w439130": {
+    "confidence": "medium",
+    "name": "Core.Random.Root.Arithmetic",
+    "notes": "project-12 namespace; readable path is a descriptive proposal.",
+    "source": "p12"
+  },
+  "w357961.w080701._root_.w439130.v113175": {
+    "confidence": "medium",
+    "name": "Core.Random.Root.Arithmetic.Curves",
+    "notes": "project-12 namespace; readable path is a descriptive proposal.",
+    "source": "p12"
+  },
   "w357961.w080701.v724198": {
     "confidence": "medium",
     "name": "Core.Random.Prob",
@@ -479,6 +497,12 @@
     "notes": "Suffix-aligned anchor prefix; e.g. FueterPolyaConjecture.Arithmetic.Deduction.BinaryValues.BinaryPolynomial = w439130.v648205.w626428.w260135",
     "source": "anchor"
   },
+  "w439130.v817492": {
+    "confidence": "low",
+    "name": "Arithmetic.CurveFamily",
+    "notes": "project-12 namespace; readable path is a descriptive proposal.",
+    "source": "p12"
+  },
   "w439130.w078010": {
     "confidence": "exact",
     "name": "Arithmetic.FixedDegree",
@@ -496,6 +520,12 @@
     "name": "Arithmetic.PlaneOctic",
     "notes": "Suffix-aligned anchor prefix; e.g. FourTermEquation.Arithmetic.PlaneOctic.HeightLe = w439130.w242815.w493557",
     "source": "anchor"
+  },
+  "w439130.w242815.w502001": {
+    "confidence": "high",
+    "name": "Arithmetic.PlaneOctic.OffLinesAux",
+    "notes": "project-12 namespace; readable path is a descriptive proposal.",
+    "source": "p12"
   },
   "w439130.w285463": {
     "confidence": "exact",
