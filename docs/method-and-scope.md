@@ -212,4 +212,53 @@ Findings:
   (the `w387988` geometry, the 3,334 modules below the boundary, the p-adic
   model targets).
 
+## Phase 5: deterministic renamer (`tools/apply_map.py`)
+
+`tools/apply_map.py --project <p>` materializes `deobf/<p>/` from
+`Arithmetic/<p>/` (read-only) plus `maps/*.json`; `--file <relpath>` previews
+one file. `deobf/` is gitignored and regenerated.
+
+Resolution rules (all path-aware; see the tool docstring):
+
+- Token-aware lexing: comments (line and nested block), strings, raw strings,
+  char literals and `«quoted»` identifiers are skipped; only identifier
+  tokens in code are rewritten. No substring replacement.
+- A dotted path is walked component by component. At each step the
+  accumulated obfuscated prefix is looked up first as a namespace
+  (`maps/namespaces.json`) and then as a declaration (`maps/symbols.json`,
+  including the `q_/core_/p12_alternatives` full-path dictionaries; the
+  declaration must also exist in the index). A token is rewritten only when
+  its last component resolves, so partially understood paths are left alone.
+- Lean's resolution order is reproduced: the enclosing namespace and its
+  proper ancestors, then each active `open` namespace (scoped by
+  section/namespace), then the root; `_root_.` forces the root.
+- Structure fields and projections are never renamed: fields are not
+  declarations in the index, and dot-notation `x.field` is skipped.
+- Bare leaves are renamed consistently per file only when exactly one
+  candidate resolves to one readable name, the leaf never occurs in a
+  binder position, and the readable name does not already occur in the file
+  (capture guard); otherwise they are left unchanged and logged.
+- `import [PQR].Mxxxxx` (and public/private import) is rewritten through
+  `maps/modules.json`, and the file is written at the readable module path.
+  `lakefile.toml` globs are extended for the new roots; `lean-toolchain` and
+  `lake-manifest.json` are copied.
+
+Outputs: `deobf/<p>/src/` (readable tree), `lakefile.toml`, `lean-toolchain`,
+`lake-manifest.json`, `reverse_map.json` (every renamed module/namespace/
+symbol back to its obfuscated original) and `stats.json` (files, renamed
+declarations/references/imports per class, ambiguous skips, scope
+collisions). A scope-collision audit resolves every indexed declaration and
+fails if two distinct obfuscated declarations get the same readable full
+name.
+
+Limitations: there is no elaborator, so macro-generated names, notation and
+dot-notation field accesses are handled conservatively (skipped, never
+guessed); "ambiguous skipped" in `stats.json` includes unresolved local
+names. Determinism is verified by re-running (byte-identical output);
+whether the materialized project compiles is not checked here (no Lean
+toolchain in this environment). On project-12: 3,283 files, 0 scope
+collisions, 376 imports rewritten, 1,436 declarations, 28,305 bare
+references, 2,175 qualified references and 1,559 namespace headers renamed.
+
+
 
