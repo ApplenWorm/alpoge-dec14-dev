@@ -49,6 +49,16 @@
     "topo_layer": 3,
     "variants": 2
   },
+  "P.M04735": {
+    "confidence": "high",
+    "path": "FieldExt.HeightDatum",
+    "projects": 2,
+    "relpath": "P/M04735.lean",
+    "source": "zeros",
+    "summary": "height data: prime weights, step functions, Witt sums, approximation structures, and the w178017 bundle",
+    "topo_layer": 176,
+    "variants": 2
+  },
   "P.M05175": {
     "confidence": "high",
     "path": "ExtendedRiemannHypothesis.ERH.Main",
@@ -139,6 +149,16 @@
     "topo_layer": 126,
     "variants": 1
   },
+  "P.M13249": {
+    "confidence": "medium",
+    "path": "FieldExt.ZeroFreeRegion",
+    "projects": 2,
+    "relpath": "P/M13249.lean",
+    "source": "zeros",
+    "summary": "zero-free region from height data and the assembly into nonvanishing on Re > 1/2",
+    "topo_layer": 241,
+    "variants": 2
+  },
   "P.M13623": {
     "confidence": "high",
     "path": "ExtendedRiemannHypothesis.Artin.Proof",
@@ -159,6 +179,16 @@
     "topo_layer": 6,
     "variants": 2
   },
+  "P.M18687": {
+    "confidence": "medium",
+    "path": "FieldExt.PackageBase",
+    "projects": 2,
+    "relpath": "P/M18687.lean",
+    "source": "zeros",
+    "summary": "the field package without base change and the nonempty height datum it yields",
+    "topo_layer": 177,
+    "variants": 2
+  },
   "P.M20795": {
     "confidence": "high",
     "path": "Arithmetic.PlaneOctic.Defs",
@@ -168,6 +198,16 @@
     "summary": "Plane-octic objects (quartic invariant, elliptic-curve model, component sets) and the statement definitions of the FourTermEquation project",
     "topo_layer": 11,
     "variants": 1
+  },
+  "P.M20829": {
+    "confidence": "high",
+    "path": "FieldExt.CurveExistence",
+    "projects": 2,
+    "relpath": "P/M20829.lean",
+    "source": "zeros",
+    "summary": "existence of the curve A with the arithmetic and Frobenius compatibility properties",
+    "topo_layer": 179,
+    "variants": 2
   },
   "P.M20912": {
     "confidence": "high",
@@ -249,6 +289,16 @@
     "topo_layer": 55,
     "variants": 2
   },
+  "P.M29208": {
+    "confidence": "medium",
+    "path": "FieldExt.ExplicitFormula",
+    "projects": 2,
+    "relpath": "P/M29208.lean",
+    "source": "zeros",
+    "summary": "weights from Frobenius densities, the explicit-formula prime-sum bounds, and the smoothing kernel",
+    "topo_layer": 5,
+    "variants": 1
+  },
   "P.M29757": {
     "confidence": "high",
     "path": "Corollaries.ClassicalStatements",
@@ -277,6 +327,26 @@
     "source": "core",
     "summary": "modular-form Galois representations, q-expansion valuation bounds, Gauss sums, theta kernels, Weierstrass frames and the torsion-height assembly",
     "topo_layer": 7,
+    "variants": 1
+  },
+  "P.M32970": {
+    "confidence": "medium",
+    "path": "Core.TensorRank.Defs",
+    "projects": 15,
+    "relpath": "P/M32970.lean",
+    "source": "zeros",
+    "summary": "tensor-network approximation of the rectangle indicator and the tensor-rank lower-bound statements w026558/w856709",
+    "topo_layer": 0,
+    "variants": 2
+  },
+  "P.M33739": {
+    "confidence": "high",
+    "path": "ExtendedRiemannHypothesis.Zeta.ERH",
+    "projects": 1,
+    "relpath": "P/M33739.lean",
+    "source": "zeros",
+    "summary": "completion factors and the classical deduction: functional equation + nonvanishing on Re > 1/2 imply ERH",
+    "topo_layer": 2,
     "variants": 1
   },
   "P.M33870": {
@@ -308,6 +378,16 @@
     "summary": "torsion bounds, good-curve existence, period comparisons, analytic conductor bound, and their final assembly",
     "topo_layer": 11,
     "variants": 1
+  },
+  "P.M43707": {
+    "confidence": "medium",
+    "path": "FieldExt.BaseChange",
+    "projects": 2,
+    "relpath": "P/M43707.lean",
+    "source": "zeros",
+    "summary": "the base-change field of the package from the degree field",
+    "topo_layer": 185,
+    "variants": 2
   },
   "P.M43764": {
     "confidence": "medium",
@@ -429,6 +509,16 @@
     "topo_layer": 6,
     "variants": 1
   },
+  "P.M58923": {
+    "confidence": "high",
+    "path": "FieldExt.Nonvanishing.FromBounds",
+    "projects": 2,
+    "relpath": "P/M58923.lean",
+    "source": "zeros",
+    "summary": "nonvanishing on Re > 1/2 from prime-sum bounds over all Galois fields",
+    "topo_layer": 20,
+    "variants": 1
+  },
   "P.M60378": {
     "confidence": "medium",
     "path": "Corollaries.LogCotangent.NumberFieldModelAPI",
@@ -488,6 +578,16 @@
     "summary": "heights of algebraic extensions: infinite-place products, height invariance under algebraMap, root height bounds",
     "topo_layer": 4,
     "variants": 1
+  },
+  "P.M66326": {
+    "confidence": "high",
+    "path": "FieldExt.Package",
+    "projects": 2,
+    "relpath": "P/M66326.lean",
+    "source": "zeros",
+    "summary": "the field package w568843 (arith/degree/height/witt/baseChange) and its consequence: existence of height data w135404",
+    "topo_layer": 201,
+    "variants": 2
   },
   "P.M68071": {
     "confidence": "high",
@@ -639,6 +739,16 @@
     "topo_layer": 203,
     "variants": 1
   },
+  "P.M84683": {
+    "confidence": "medium",
+    "path": "Core.TensorRank.Bounds",
+    "projects": 15,
+    "relpath": "P/M84683.lean",
+    "source": "zeros",
+    "summary": "majorant structure and the Hadamard-analytic estimates proving the tensor-rank lower bound",
+    "topo_layer": 15,
+    "variants": 2
+  },
   "P.M84849": {
     "confidence": "medium",
     "path": "Core.Random.Walsh.Hadamard",
@@ -657,6 +767,16 @@
     "source": "p12",
     "summary": "the Prop inventory proved by the project: height dichotomy, general-position bound, classification of 8th-power components and the assembly implications",
     "topo_layer": 12,
+    "variants": 1
+  },
+  "P.M87040": {
+    "confidence": "high",
+    "path": "FieldExt.Nonvanishing",
+    "projects": 2,
+    "relpath": "P/M87040.lean",
+    "source": "zeros",
+    "summary": "the nonvanishing target w697485: completed zeta differentiable and nonzero on Re > 1/2",
+    "topo_layer": 0,
     "variants": 1
   },
   "P.M88122": {
@@ -688,6 +808,16 @@
     "summary": "entry point of the Walsh covering argument (w026558)",
     "topo_layer": 62,
     "variants": 2
+  },
+  "P.M98999": {
+    "confidence": "high",
+    "path": "FieldExt.ExplicitFormula.Transfer",
+    "projects": 2,
+    "relpath": "P/M98999.lean",
+    "source": "zeros",
+    "summary": "transfer of the explicit-formula bound to the smoothed prime-sum form",
+    "topo_layer": 10,
+    "variants": 1
   },
   "P.M99787": {
     "confidence": "high",

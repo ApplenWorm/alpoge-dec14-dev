@@ -8,8 +8,12 @@ read and what was not.
 
 Spine sources: `index/pz_{ERH,Artin,DedC,DedE}_spine.{tsv,md}` from
 `tools/trace_spine.py` (exact per-project edges from `imports` joined with
-`files`). Curated scope: 16 modules, 88 declaration rows, in
+`files`). Curated scope: 29 modules, 202 declaration rows, in
 `tools/zeros_names.py` / `index/zeros_curation.md`.
+
+The mechanism below the skeleton - the explicit-formula, field-package and
+tensor-rank arguments, from Q/ to the final deduction - is unpacked in
+**[docs/erh-proof-mechanism.md](erh-proof-mechanism.md)**.
 
 The root namespace `w920300` is **anchor-exact** `ExtendedRiemannHypothesis`
 (from `ExtendedRiemannHypothesis.Statement = w920300.w740790` in the Phase-1

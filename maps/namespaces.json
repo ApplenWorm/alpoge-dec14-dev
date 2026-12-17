@@ -269,6 +269,24 @@
     "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
     "source": "core"
   },
+  "w357961.w724855": {
+    "confidence": "medium",
+    "name": "Core.Majorant",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w357961.w737099": {
+    "confidence": "medium",
+    "name": "Core.TensorRank.TensorNet",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w357961.w746401": {
+    "confidence": "medium",
+    "name": "Core.TensorRank.TensorApprox",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
   "w357961.w903466": {
     "confidence": "medium",
     "name": "Core.ConeMetric",
@@ -917,6 +935,24 @@
     "notes": "project-zeros namespace; readable path is a descriptive proposal.",
     "source": "zeros"
   },
+  "w883580.v052466": {
+    "confidence": "high",
+    "name": "FieldExt.PrimeWeights",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w883580.w178017": {
+    "confidence": "high",
+    "name": "FieldExt.HeightDatum",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w883580.w178017.w223076": {
+    "confidence": "medium",
+    "name": "FieldExt.HeightDatum.Approximation",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
   "w908563": {
     "confidence": "exact",
     "name": "GaloisImages",
@@ -950,6 +986,18 @@
   "w920300.w696083": {
     "confidence": "medium",
     "name": "ExtendedRiemannHypothesis.Dedekind",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w920300.w930170": {
+    "confidence": "medium",
+    "name": "ExtendedRiemannHypothesis.Zeta",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w920300.w930170.w058724": {
+    "confidence": "medium",
+    "name": "ExtendedRiemannHypothesis.Zeta.Completion",
     "notes": "project-zeros namespace; readable path is a descriptive proposal.",
     "source": "zeros"
   },

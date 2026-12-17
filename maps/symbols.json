@@ -149,7 +149,10 @@
       "w552359"
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w790130.v036057 (theorem, Q.M54411, Q/M54411.lean:106) -> memI_of_memR_at; w552359.Cone.v036057 (lemma, Q.M19235, Q/M19235.lean:30) -> subcone CONTESTED leaf: proposed name differs by namespace; use the full-path context.",
-    "source": "file"
+    "source": "file",
+    "zeros_alternatives": {
+      "w883580.v036057": "indicatorOf"
+    }
   },
   "v039638": {
     "confidence": "high",
@@ -195,6 +198,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.v050344 (def, P.M28661, P/M28661.lean:186) -> measurableWrt",
     "source": "core"
+  },
+  "v052466": {
+    "confidence": "high",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "structure",
+    "kinds": [
+      "structure"
+    ],
+    "name": "PrimeWeights",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.v052466 (structure, P.M04735, P/M04735.lean:58) -> PrimeWeights",
+    "source": "zeros"
   },
   "v052606": {
     "confidence": "medium",
@@ -315,6 +339,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. BombieriLangHeights.Arithmetic.Brody.boundary = w439130.w494928.v064836",
     "source": "anchor"
   },
+  "v068534": {
+    "confidence": "medium",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "geometricSum",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.v068534 (def, P.M04735, P/M04735.lean:43) -> geometricSum",
+    "source": "zeros"
+  },
   "v071449": {
     "confidence": "medium",
     "defined_in": "Q/M96161.lean",
@@ -421,7 +466,10 @@
       "w630365"
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. BombieriLangHeights.Arithmetic.Brody.value = w439130.w494928.v080867",
-    "source": "anchor"
+    "source": "anchor",
+    "zeros_alternatives": {
+      "w357961.w737099.v080867": "eval"
+    }
   },
   "v084743": {
     "alternatives": [
@@ -508,6 +556,27 @@
     },
     "source": "anchor"
   },
+  "v090508": {
+    "confidence": "medium",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "isApproximated",
+    "namespace": "w883580.w178017",
+    "namespaces": [
+      "w883580.w178017"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w178017.v090508 (def, P.M04735, P/M04735.lean:99) -> isApproximated",
+    "source": "zeros"
+  },
   "v094498": {
     "confidence": "medium",
     "defined_in": "P/M20795.lean",
@@ -583,7 +652,10 @@
       "w357961.w911996"
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w911996.v108763 (def, P.M64137, P/M64137.lean:113) -> blockSum",
-    "source": "core"
+    "source": "core",
+    "zeros_alternatives": {
+      "w883580.v108763": "intervalIndicator"
+    }
   },
   "v115716": {
     "confidence": "medium",
@@ -2327,7 +2399,10 @@
     "q_alternatives": {
       "v921748.M.w879582.v439092": "tangentSpace"
     },
-    "source": "anchor"
+    "source": "anchor",
+    "zeros_alternatives": {
+      "w883580.w178017.v439092": "wittEval"
+    }
   },
   "v442004": {
     "confidence": "low",
@@ -4034,6 +4109,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.v800559 (lemma, P.M99787, P/M99787.lean:95) -> finitePlace_mk_eq_one",
     "source": "core"
   },
+  "v804745": {
+    "confidence": "high",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "inInterval",
+    "namespace": "w883580.v052466",
+    "namespaces": [
+      "w883580.v052466"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.v052466.v804745 (def, P.M04735, P/M04735.lean:71) -> inInterval",
+    "source": "zeros"
+  },
   "v804937": {
     "confidence": "exact",
     "defined_in": [
@@ -4208,6 +4304,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. SerreUniformityQuestion.GaloisImages.Points = w908563.v819083 ROLE-CONTESTED: as a namespace component this id is ['PointBounds'], as a leaf it is the name(s) above; path-keyed mappings in namespaces.json/anchors.json disambiguate.",
     "source": "anchor"
+  },
+  "v820467": {
+    "confidence": "high",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "inDyadicRange",
+    "namespace": "w883580.v052466",
+    "namespaces": [
+      "w883580.v052466"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.v052466.v820467 (def, P.M04735, P/M04735.lean:73) -> inDyadicRange",
+    "source": "zeros"
   },
   "v831783": {
     "confidence": "medium",
@@ -4540,6 +4657,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w142571.v887503 (def, P.M64137, P/M64137.lean:73) -> isNormalizedFiltration",
     "source": "core"
+  },
+  "v905047": {
+    "confidence": "high",
+    "defined_in": "P/M32970.lean",
+    "defined_in_modules": [
+      "P.M32970"
+    ],
+    "defined_in_relpaths": [
+      "P/M32970.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "tensorRankBound_of_half",
+    "namespace": "w357961",
+    "namespaces": [
+      "w357961"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.w856709.v905047 (theorem, P.M32970, P/M32970.lean:73) -> tensorRankBound_of_half",
+    "source": "zeros"
   },
   "v906890": {
     "confidence": "medium",
@@ -5381,6 +5519,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w005228 (def, P.M29757, P/M29757.lean:172) -> mordell_of_thue",
     "source": "core"
   },
+  "w006301": {
+    "confidence": "high",
+    "defined_in": "P/M29208.lean",
+    "defined_in_modules": [
+      "P.M29208"
+    ],
+    "defined_in_relpaths": [
+      "P/M29208.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "vonMangoldtSum",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w006301 (def, P.M29208, P/M29208.lean:64) -> vonMangoldtSum",
+    "source": "zeros"
+  },
   "w006580": {
     "confidence": "medium",
     "defined_in": "P/M43764.lean",
@@ -5571,24 +5730,31 @@
     "source": "file"
   },
   "w012975": {
-    "confidence": "high",
-    "defined_in": "P/M80051.lean",
+    "alternatives": [
+      "ERH_of_inputs",
+      "ERH_proof"
+    ],
+    "confidence": "medium",
+    "defined_in": "P/M33739.lean",
     "defined_in_modules": [
+      "P.M33739",
       "P.M80051"
     ],
     "defined_in_relpaths": [
+      "P/M33739.lean",
       "P/M80051.lean"
     ],
     "kind": "theorem",
     "kinds": [
       "theorem"
     ],
-    "name": "ERH_proof",
-    "namespace": "w920300.w591126",
+    "name": "ERH_of_inputs",
+    "namespace": "w920300.w930170",
     "namespaces": [
-      "w920300.w591126"
+      "w920300.w591126",
+      "w920300.w930170"
     ],
-    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w920300.w591126.w012975 (theorem, P.M80051, P/M80051.lean:11) -> ERH_proof",
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w920300.w591126.w012975 (theorem, P.M80051, P/M80051.lean:11) -> ERH_proof; w920300.w930170.w012975 (theorem, P.M33739, P/M33739.lean:66) -> ERH_of_inputs CONTESTED leaf: proposed name differs by namespace; use the full-path context.",
     "source": "zeros"
   },
   "w014167": {
@@ -6137,6 +6303,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. SkolemPositivity.Arithmetic.Roth.Subspace.torsionBound = w439130.v447140.v804606.w026530",
     "source": "anchor"
   },
+  "w026558": {
+    "confidence": "medium",
+    "defined_in": "P/M32970.lean",
+    "defined_in_modules": [
+      "P.M32970"
+    ],
+    "defined_in_relpaths": [
+      "P/M32970.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "tensorRankBound",
+    "namespace": "w357961",
+    "namespaces": [
+      "w357961"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.w026558 (def, P.M32970, P/M32970.lean:28) -> tensorRankBound",
+    "source": "zeros"
+  },
   "w026628": {
     "confidence": "low",
     "defined_in": "P/M31420.lean",
@@ -6307,6 +6494,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w897473.w029952 (def, P.M43764, P/M43764.lean:200) -> exists_model_of_degree_of_bounds",
     "source": "core"
+  },
+  "w029978": {
+    "confidence": "medium",
+    "defined_in": "P/M18687.lean",
+    "defined_in_modules": [
+      "P.M18687"
+    ],
+    "defined_in_relpaths": [
+      "P/M18687.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "nonempty_of_fieldPackageBase",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w029978 (theorem, P.M18687, P/M18687.lean:21) -> nonempty_of_fieldPackageBase",
+    "source": "zeros"
   },
   "w030404": {
     "confidence": "medium",
@@ -7498,6 +7706,27 @@
     "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.w242815.w062329 (def, P.M85440, P/M85440.lean:45) -> eighthPowerDegenerate",
     "source": "p12"
   },
+  "w062931": {
+    "confidence": "low",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "heightBound",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w062931 (def, P.M04735, P/M04735.lean:24) -> heightBound",
+    "source": "zeros"
+  },
   "w063157": {
     "confidence": "medium",
     "defined_in": "P/M20795.lean",
@@ -8396,6 +8625,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w085484 (def, P.M62182, P/M62182.lean:111) -> hecke_bound_of",
     "source": "core"
+  },
+  "w085564": {
+    "confidence": "high",
+    "defined_in": "P/M58923.lean",
+    "defined_in_modules": [
+      "P.M58923"
+    ],
+    "defined_in_relpaths": [
+      "P/M58923.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "nonvanishingHalf_of_primeSumBounds",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w085564 (theorem, P.M58923, P/M58923.lean:12) -> nonvanishingHalf_of_primeSumBounds",
+    "source": "zeros"
   },
   "w086403": {
     "confidence": "low",
@@ -10357,6 +10607,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa29 = w439130.v447140.v804606.w135238",
     "source": "anchor"
   },
+  "w135404": {
+    "confidence": "medium",
+    "defined_in": "P/M66326.lean",
+    "defined_in_modules": [
+      "P.M66326"
+    ],
+    "defined_in_relpaths": [
+      "P/M66326.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "heightDatumExists",
+    "namespace": "w883580.Field.v690086",
+    "namespaces": [
+      "w883580.Field.v690086"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.Field.v690086.w135404 (def, P.M66326, P/M66326.lean:21) -> heightDatumExists",
+    "source": "zeros"
+  },
   "w135531": {
     "confidence": "medium",
     "defined_in": "P/M10674.lean",
@@ -10517,6 +10788,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.w138602 (theorem, P.M62551, P/M62551.lean:308) -> meanZero_add_smul",
     "source": "core"
+  },
+  "w139362": {
+    "confidence": "high",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "primesIn",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w139362 (def, P.M04735, P/M04735.lean:50) -> primesIn",
+    "source": "zeros"
   },
   "w139975": {
     "confidence": "high",
@@ -11901,6 +12193,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. BombieriLangConjecture.Arithmetic.VojtaInequality.SchemeSetting.wedgeD = w439130.V.w052580.w172914",
     "source": "anchor"
   },
+  "w173384": {
+    "confidence": "medium",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "digitEval",
+    "namespace": "w883580.w178017",
+    "namespaces": [
+      "w883580.w178017"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w178017.w173384 (def, P.M04735, P/M04735.lean:96) -> digitEval",
+    "source": "zeros"
+  },
   "w173425": {
     "confidence": "low",
     "defined_in": "P/M84136.lean",
@@ -11963,6 +12276,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w177084 (def, P.M25666, P/M25666.lean:11) -> periodPairOfTau",
     "source": "core"
+  },
+  "w178017": {
+    "confidence": "high",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "structure",
+    "kinds": [
+      "structure"
+    ],
+    "name": "HeightDatum",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w178017 (structure, P.M04735, P/M04735.lean:80) -> HeightDatum",
+    "source": "zeros"
   },
   "w178139": {
     "confidence": "medium",
@@ -12152,6 +12486,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w179773 (def, P.M29757, P/M29757.lean:118) -> coprime_add_prime_pow",
     "source": "core"
+  },
+  "w180505": {
+    "confidence": "high",
+    "defined_in": "P/M33739.lean",
+    "defined_in_modules": [
+      "P.M33739"
+    ],
+    "defined_in_relpaths": [
+      "P/M33739.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "completionFactor_zero",
+    "namespace": "w920300.w930170.w058724",
+    "namespaces": [
+      "w920300.w930170.w058724"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w920300.w930170.w058724.w180505 (theorem, P.M33739, P/M33739.lean:37) -> completionFactor_zero",
+    "source": "zeros"
   },
   "w181075": {
     "confidence": "medium",
@@ -13481,6 +13836,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w467740.w217815 (lemma, Q.M29380, Q/M29380.lean:120) -> le_one",
     "source": "file"
   },
+  "w217933": {
+    "confidence": "high",
+    "defined_in": "P/M43707.lean",
+    "defined_in_modules": [
+      "P.M43707"
+    ],
+    "defined_in_relpaths": [
+      "P/M43707.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "baseChange",
+    "namespace": "w883580.Field",
+    "namespaces": [
+      "w883580.Field"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.Field.w217933 (theorem, P.M43707, P/M43707.lean:18) -> baseChange",
+    "source": "zeros"
+  },
   "w218519": {
     "confidence": "medium",
     "defined_in": "Q/M54411.lean",
@@ -13782,6 +14158,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560388.w846893.w222513 (theorem, P.M28137, P/M28137.lean:353) -> finrank_add",
     "source": "core"
+  },
+  "w223076": {
+    "confidence": "medium",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "structure",
+    "kinds": [
+      "structure"
+    ],
+    "name": "Approximation",
+    "namespace": "w883580.w178017",
+    "namespaces": [
+      "w883580.w178017"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w178017.w223076 (structure, P.M04735, P/M04735.lean:105) -> Approximation",
+    "source": "zeros"
   },
   "w223695": {
     "confidence": "low",
@@ -14108,6 +14505,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560912.w229852 (theorem, P.M71103, P/M71103.lean:111) -> inner_element",
     "source": "core"
+  },
+  "w230002": {
+    "confidence": "high",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "sup_distrib",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w230002 (def, P.M04735, P/M04735.lean:28) -> sup_distrib",
+    "source": "zeros"
   },
   "w230043": {
     "confidence": "high",
@@ -14579,6 +14997,48 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w897473.w187995.w238652 (theorem, P.M06321, P/M06321.lean:62) -> mem_adjoin_of_ratfun",
     "source": "core"
+  },
+  "w238839": {
+    "confidence": "medium",
+    "defined_in": "P/M29208.lean",
+    "defined_in_modules": [
+      "P.M29208"
+    ],
+    "defined_in_relpaths": [
+      "P/M29208.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "primeSumBound",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w238839 (def, P.M29208, P/M29208.lean:27) -> primeSumBound",
+    "source": "zeros"
+  },
+  "w239044": {
+    "confidence": "medium",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "approxBy",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w239044 (def, P.M04735, P/M04735.lean:45) -> approxBy",
+    "source": "zeros"
   },
   "w240270": {
     "confidence": "high",
@@ -15336,6 +15796,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w430892.w192698.w255103 (theorem, P.M60378, P/M60378.lean:19) -> exists_addSubgroup",
     "source": "core"
   },
+  "w255659": {
+    "confidence": "medium",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "wittSum",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w255659 (def, P.M04735, P/M04735.lean:39) -> wittSum",
+    "source": "zeros"
+  },
   "w256183": {
     "confidence": "high",
     "defined_in": "P/M28137.lean",
@@ -15391,12 +15872,12 @@
     "kinds": [
       "theorem"
     ],
-    "name": "fieldPackage",
+    "name": "fieldPackage_holds",
     "namespace": "w883580.Field.v690086",
     "namespaces": [
       "w883580.Field.v690086"
     ],
-    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.Field.v690086.w257672 (theorem, P.M26845, P/M26845.lean:17) -> fieldPackage",
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.Field.v690086.w257672 (theorem, P.M26845, P/M26845.lean:17) -> fieldPackage_holds",
     "source": "zeros"
   },
   "w257955": {
@@ -15958,6 +16439,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.v174784.w270753 (def, P.M84136, P/M84136.lean:124) -> supMap",
     "source": "core"
+  },
+  "w271190": {
+    "confidence": "high",
+    "defined_in": "P/M33739.lean",
+    "defined_in_modules": [
+      "P.M33739"
+    ],
+    "defined_in_relpaths": [
+      "P/M33739.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "completionFactor_ne_zero",
+    "namespace": "w920300.w930170.w058724",
+    "namespaces": [
+      "w920300.w930170.w058724"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w920300.w930170.w058724.w271190 (theorem, P.M33739, P/M33739.lean:54) -> completionFactor_ne_zero",
+    "source": "zeros"
   },
   "w273238": {
     "confidence": "high",
@@ -17401,6 +17903,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w430892.w314576 (def, P.M48503, P/M48503.lean:88) -> existsOmegaC",
     "source": "core"
   },
+  "w315215": {
+    "confidence": "high",
+    "defined_in": "P/M33739.lean",
+    "defined_in_modules": [
+      "P.M33739"
+    ],
+    "defined_in_relpaths": [
+      "P/M33739.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "disc_ne_zero",
+    "namespace": "w920300.w930170.w058724",
+    "namespaces": [
+      "w920300.w930170.w058724"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w920300.w930170.w058724.w315215 (theorem, P.M33739, P/M33739.lean:19) -> disc_ne_zero",
+    "source": "zeros"
+  },
   "w315221": {
     "confidence": "medium",
     "defined_in": "P/M71103.lean",
@@ -18790,6 +19313,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w582300.w354802 (theorem, Q.M54411, Q/M54411.lean:38) -> truncate_eq_sum",
     "source": "file"
   },
+  "w356041": {
+    "confidence": "medium",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "wittBounds",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w356041 (def, P.M04735, P/M04735.lean:19) -> wittBounds",
+    "source": "zeros"
+  },
   "w356243": {
     "confidence": "high",
     "defined_in": "P/M29757.lean",
@@ -18845,6 +19389,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. FourTermEquation.Arithmetic.PlaneOctic.OffLines = w439130.w242815.w356692",
     "source": "anchor"
+  },
+  "w356871": {
+    "confidence": "medium",
+    "defined_in": "P/M29208.lean",
+    "defined_in_modules": [
+      "P.M29208"
+    ],
+    "defined_in_relpaths": [
+      "P/M29208.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "smoothingKernel",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w356871 (def, P.M29208, P/M29208.lean:70) -> smoothingKernel",
+    "source": "zeros"
   },
   "w359194": {
     "confidence": "high",
@@ -20554,6 +21119,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w430892.w403482 (def, P.M48503, P/M48503.lean:75) -> existsModelC",
     "source": "core"
   },
+  "w404808": {
+    "confidence": "medium",
+    "defined_in": "P/M84683.lean",
+    "defined_in_modules": [
+      "P.M84683"
+    ],
+    "defined_in_relpaths": [
+      "P/M84683.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "tensorApprox_bound",
+    "namespace": "w357961",
+    "namespaces": [
+      "w357961"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.w404808 (theorem, P.M84683, P/M84683.lean:24) -> tensorApprox_bound",
+    "source": "zeros"
+  },
   "w405191": {
     "confidence": "exact",
     "defined_in": [
@@ -22020,6 +22606,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w442551 (lemma, Q.M04940, Q/M04940.lean:72) -> eqInd_insert",
     "source": "file"
   },
+  "w442776": {
+    "confidence": "high",
+    "defined_in": "P/M13249.lean",
+    "defined_in_modules": [
+      "P.M13249"
+    ],
+    "defined_in_relpaths": [
+      "P/M13249.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "nonvanishingHalf_of_fieldPackage",
+    "namespace": "w883580.Field.v690086",
+    "namespaces": [
+      "w883580.Field.v690086"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.Field.v690086.w442776 (theorem, P.M13249, P/M13249.lean:38) -> nonvanishingHalf_of_fieldPackage",
+    "source": "zeros"
+  },
   "w443048": {
     "confidence": "medium",
     "defined_in": "Q/M28486.lean",
@@ -23017,6 +23624,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560912.w470132 (theorem, P.M71103, P/M71103.lean:94) -> step_one",
     "source": "core"
   },
+  "w470266": {
+    "confidence": "high",
+    "defined_in": "P/M33739.lean",
+    "defined_in_modules": [
+      "P.M33739"
+    ],
+    "defined_in_relpaths": [
+      "P/M33739.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "completionFactor",
+    "namespace": "w920300.w930170.w058724",
+    "namespaces": [
+      "w920300.w930170.w058724"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w920300.w930170.w058724.w470266 (def, P.M33739, P/M33739.lean:23) -> completionFactor",
+    "source": "zeros"
+  },
   "w470654": {
     "confidence": "low",
     "defined_in": "P/M28661.lean",
@@ -23467,6 +24095,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. AbcInequalityRationals.AbcStatement.NaturalInequalityAt = w351061.w481361",
     "source": "anchor"
+  },
+  "w481863": {
+    "confidence": "medium",
+    "defined_in": "P/M84683.lean",
+    "defined_in_modules": [
+      "P.M84683"
+    ],
+    "defined_in_relpaths": [
+      "P/M84683.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "tensorRankBound_apply",
+    "namespace": "w357961",
+    "namespaces": [
+      "w357961"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.w026558.w481863 (theorem, P.M84683, P/M84683.lean:75) -> tensorRankBound_apply",
+    "source": "zeros"
   },
   "w482107": {
     "confidence": "medium",
@@ -24535,6 +25184,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w557959.w508615 (theorem, Q.M28486, Q/M28486.lean:22) -> mem_bounded_iff",
     "source": "file"
   },
+  "w509079": {
+    "confidence": "high",
+    "defined_in": "P/M29208.lean",
+    "defined_in_modules": [
+      "P.M29208"
+    ],
+    "defined_in_relpaths": [
+      "P/M29208.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "primesOverCard",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w509079 (def, P.M29208, P/M29208.lean:47) -> primesOverCard",
+    "source": "zeros"
+  },
   "w509468": {
     "confidence": "high",
     "defined_in": "P/M29757.lean",
@@ -25270,6 +25940,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w557959.w528004 (theorem, Q.M28486, Q/M28486.lean:25) -> monotone_bounded",
     "source": "file"
   },
+  "w528948": {
+    "confidence": "medium",
+    "defined_in": "P/M13249.lean",
+    "defined_in_modules": [
+      "P.M13249"
+    ],
+    "defined_in_relpaths": [
+      "P/M13249.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "zeroFreeRegion",
+    "namespace": "w883580.Field.v690086",
+    "namespaces": [
+      "w883580.Field.v690086"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.Field.v690086.w528948 (theorem, P.M13249, P/M13249.lean:28) -> zeroFreeRegion",
+    "source": "zeros"
+  },
   "w529494": {
     "confidence": "high",
     "defined_in": "P/M01175.lean",
@@ -25507,6 +26198,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w536605 (def, P.M64137, P/M64137.lean:52) -> setoidEntropy",
     "source": "core"
+  },
+  "w536640": {
+    "confidence": "medium",
+    "defined_in": "P/M29208.lean",
+    "defined_in_modules": [
+      "P.M29208"
+    ],
+    "defined_in_relpaths": [
+      "P/M29208.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "explicitFormulaBound",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w536640 (def, P.M29208, P/M29208.lean:34) -> explicitFormulaBound",
+    "source": "zeros"
   },
   "w536890": {
     "confidence": "exact",
@@ -26653,6 +27365,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w430892.w568470 (def, P.M53349, P/M53349.lean:121) -> uniformRankBound",
     "source": "core"
   },
+  "w568843": {
+    "confidence": "high",
+    "defined_in": "P/M66326.lean",
+    "defined_in_modules": [
+      "P.M66326"
+    ],
+    "defined_in_relpaths": [
+      "P/M66326.lean"
+    ],
+    "kind": "structure",
+    "kinds": [
+      "structure"
+    ],
+    "name": "fieldPackage",
+    "namespace": "w883580.Field.v690086",
+    "namespaces": [
+      "w883580.Field.v690086"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.Field.v690086.w568843 (structure, P.M66326, P/M66326.lean:14) -> fieldPackage",
+    "source": "zeros"
+  },
   "w569298": {
     "confidence": "medium",
     "defined_in": "P/M44547.lean",
@@ -27037,6 +27770,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w579167 (def, P.M25666, P/M25666.lean:52) -> weierstrassPDiffPow",
     "source": "core"
+  },
+  "w579531": {
+    "confidence": "high",
+    "defined_in": "P/M20829.lean",
+    "defined_in_modules": [
+      "P.M20829"
+    ],
+    "defined_in_relpaths": [
+      "P/M20829.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "existsCurveWithBaseChange",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w579531 (theorem, P.M20829, P/M20829.lean:17) -> existsCurveWithBaseChange",
+    "source": "zeros"
   },
   "w579688": {
     "confidence": "high",
@@ -28703,6 +29457,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w629803 (def, P.M62182, P/M62182.lean:16) -> petersson_slash_invariance",
     "source": "core"
+  },
+  "w630478": {
+    "confidence": "medium",
+    "defined_in": "P/M84683.lean",
+    "defined_in_modules": [
+      "P.M84683"
+    ],
+    "defined_in_relpaths": [
+      "P/M84683.lean"
+    ],
+    "kind": "abbrev",
+    "kinds": [
+      "abbrev"
+    ],
+    "name": "testMajorant",
+    "namespace": "w357961.v816579",
+    "namespaces": [
+      "w357961.v816579"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.v816579.w630478 (abbrev, P.M84683, P/M84683.lean:91) -> testMajorant",
+    "source": "zeros"
   },
   "w631592": {
     "confidence": "medium",
@@ -31050,6 +31825,27 @@
     "notes": "project-12 spine name from definition/statement (tools/p12_names.py). Contexts: w439130.v817492.w687919 (theorem, P.M84640, P/M84640.lean:88) -> solutionSet_finite",
     "source": "p12"
   },
+  "w688789": {
+    "confidence": "high",
+    "defined_in": "P/M33739.lean",
+    "defined_in_modules": [
+      "P.M33739"
+    ],
+    "defined_in_relpaths": [
+      "P/M33739.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "GammaC_ne_zero",
+    "namespace": "w920300.w930170.w058724",
+    "namespaces": [
+      "w920300.w930170.w058724"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w920300.w930170.w058724.w688789 (theorem, P.M33739, P/M33739.lean:49) -> GammaC_ne_zero",
+    "source": "zeros"
+  },
   "w689164": {
     "confidence": "medium",
     "defined_in": "P/M77116.lean",
@@ -31336,6 +32132,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w105355.w697365 (lemma, Q.M87013, Q/M87013.lean:29) -> zmod_two_cases",
     "source": "file"
+  },
+  "w697485": {
+    "confidence": "high",
+    "defined_in": "P/M87040.lean",
+    "defined_in_modules": [
+      "P.M87040"
+    ],
+    "defined_in_relpaths": [
+      "P/M87040.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "nonvanishingHalf",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w697485 (def, P.M87040, P/M87040.lean:16) -> nonvanishingHalf",
+    "source": "zeros"
   },
   "w698046": {
     "confidence": "medium",
@@ -31714,6 +32531,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w709496 (def, P.M25666, P/M25666.lean:42) -> weierstrassPPoly",
     "source": "core"
+  },
+  "w710744": {
+    "confidence": "high",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "singleWeight",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w710744 (def, P.M04735, P/M04735.lean:56) -> singleWeight",
+    "source": "zeros"
   },
   "w710829": {
     "confidence": "exact",
@@ -32656,6 +33494,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. SzpiroConjecture.Corollaries.IntegralAt = w387988.w737083",
     "source": "anchor"
   },
+  "w737099": {
+    "confidence": "medium",
+    "defined_in": "P/M32970.lean",
+    "defined_in_modules": [
+      "P.M32970"
+    ],
+    "defined_in_relpaths": [
+      "P/M32970.lean"
+    ],
+    "kind": "structure",
+    "kinds": [
+      "structure"
+    ],
+    "name": "TensorNet",
+    "namespace": "w357961",
+    "namespaces": [
+      "w357961"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.w737099 (structure, P.M32970, P/M32970.lean:14) -> TensorNet",
+    "source": "zeros"
+  },
   "w738450": {
     "confidence": "high",
     "defined_in": "Q/M18194.lean",
@@ -33031,6 +33890,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w746386 (def, P.M31420, P/M31420.lean:113) -> main_conj3",
     "source": "core"
   },
+  "w746401": {
+    "confidence": "medium",
+    "defined_in": "P/M32970.lean",
+    "defined_in_modules": [
+      "P.M32970"
+    ],
+    "defined_in_relpaths": [
+      "P/M32970.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "TensorApprox",
+    "namespace": "w357961",
+    "namespaces": [
+      "w357961"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.w746401 (def, P.M32970, P/M32970.lean:24) -> TensorApprox",
+    "source": "zeros"
+  },
   "w747705": {
     "confidence": "low",
     "defined_in": "P/M64137.lean",
@@ -33051,6 +33931,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w142571.w747705 (def, P.M64137, P/M64137.lean:76) -> shiftedStep",
     "source": "core"
+  },
+  "w747749": {
+    "confidence": "high",
+    "defined_in": "P/M32970.lean",
+    "defined_in_modules": [
+      "P.M32970"
+    ],
+    "defined_in_relpaths": [
+      "P/M32970.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "rectangleIndicator",
+    "namespace": "w357961",
+    "namespaces": [
+      "w357961"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.w747749 (def, P.M32970, P/M32970.lean:11) -> rectangleIndicator",
+    "source": "zeros"
   },
   "w748020": {
     "confidence": "medium",
@@ -33535,6 +34436,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w075803.w593988.w760490 (theorem, P.M27881, P/M27881.lean:94) -> inner_smul_right",
     "source": "core"
   },
+  "w761053": {
+    "confidence": "high",
+    "defined_in": "P/M29208.lean",
+    "defined_in_modules": [
+      "P.M29208"
+    ],
+    "defined_in_relpaths": [
+      "P/M29208.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "frobeniusWeight",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w761053 (def, P.M29208, P/M29208.lean:50) -> frobeniusWeight",
+    "source": "zeros"
+  },
   "w761187": {
     "confidence": "medium",
     "defined_in": "P/M50030.lean",
@@ -33689,6 +34611,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w763967 (theorem, Q.M31110, Q/M31110.lean:149) -> truncate_eq_iff",
     "source": "file"
   },
+  "w765033": {
+    "confidence": "high",
+    "defined_in": "P/M32970.lean",
+    "defined_in_modules": [
+      "P.M32970"
+    ],
+    "defined_in_relpaths": [
+      "P/M32970.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "scale",
+    "namespace": "w357961",
+    "namespaces": [
+      "w357961"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.w746401.w765033 (theorem, P.M32970, P/M32970.lean:36) -> scale",
+    "source": "zeros"
+  },
   "w765345": {
     "confidence": "medium",
     "defined_in": "P/M29757.lean",
@@ -33828,6 +34771,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w387988.w897473.w771593 (def, P.M43764, P/M43764.lean:79) -> model_dichotomy",
     "source": "core"
+  },
+  "w771794": {
+    "confidence": "high",
+    "defined_in": "P/M18687.lean",
+    "defined_in_modules": [
+      "P.M18687"
+    ],
+    "defined_in_relpaths": [
+      "P/M18687.lean"
+    ],
+    "kind": "structure",
+    "kinds": [
+      "structure"
+    ],
+    "name": "fieldPackageBase",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w771794 (structure, P.M18687, P/M18687.lean:15) -> fieldPackageBase",
+    "source": "zeros"
   },
   "w772122": {
     "confidence": "medium",
@@ -34550,6 +35514,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.w788341 (def, P.M79179, P/M79179.lean:31) -> inDisjointGen",
     "source": "core"
   },
+  "w788793": {
+    "confidence": "medium",
+    "defined_in": "P/M29208.lean",
+    "defined_in_modules": [
+      "P.M29208"
+    ],
+    "defined_in_relpaths": [
+      "P/M29208.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "primeIntegral",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w788793 (def, P.M29208, P/M29208.lean:67) -> primeIntegral",
+    "source": "zeros"
+  },
   "w788805": {
     "confidence": "medium",
     "defined_in": "P/M03434.lean",
@@ -34759,6 +35744,27 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w791556 (lemma, Q.M04940, Q/M04940.lean:110) -> prod_eq_sum_subsets",
     "source": "file"
+  },
+  "w791921": {
+    "confidence": "high",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "primesUpTo",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w791921 (def, P.M04735, P/M04735.lean:48) -> primesUpTo",
+    "source": "zeros"
   },
   "w792482": {
     "confidence": "exact",
@@ -35459,6 +36465,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560912.w811940 (theorem, P.M71103, P/M71103.lean:55) -> integrable_fst",
     "source": "core"
+  },
+  "w812585": {
+    "confidence": "medium",
+    "defined_in": "P/M29208.lean",
+    "defined_in_modules": [
+      "P.M29208"
+    ],
+    "defined_in_relpaths": [
+      "P/M29208.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "denseInPrimes",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w812585 (def, P.M29208, P/M29208.lean:23) -> denseInPrimes",
+    "source": "zeros"
   },
   "w812984": {
     "confidence": "medium",
@@ -36825,6 +37852,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w557959.w844877 (def, Q.M28486, Q/M28486.lean:17) -> boundedFiltration",
     "source": "file"
   },
+  "w844987": {
+    "confidence": "high",
+    "defined_in": "P/M29208.lean",
+    "defined_in_modules": [
+      "P.M29208"
+    ],
+    "defined_in_relpaths": [
+      "P/M29208.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "splitPrimes",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w844987 (def, P.M29208, P/M29208.lean:57) -> splitPrimes",
+    "source": "zeros"
+  },
   "w845383": {
     "confidence": "medium",
     "defined_in": "Q/M28486.lean",
@@ -36923,6 +37971,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. ClassGroupsAndFields.Arithmetic.Variants.ExplicitInequalities.Torsion.UnramifiedOutsideWith = w439130.v262029.w451509.v502029.w848634",
     "source": "anchor"
+  },
+  "w849085": {
+    "confidence": "medium",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "IsStepFunction",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w849085 (def, P.M04735, P/M04735.lean:33) -> IsStepFunction",
+    "source": "zeros"
   },
   "w849168": {
     "confidence": "medium",
@@ -37050,6 +38119,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.w851296 (def, P.M79179, P/M79179.lean:24) -> ofRandomVar",
     "source": "core"
   },
+  "w851305": {
+    "confidence": "low",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "isApproxWitt",
+    "namespace": "w883580.w178017",
+    "namespaces": [
+      "w883580.w178017"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w178017.w851305 (def, P.M04735, P/M04735.lean:101) -> isApproxWitt",
+    "source": "zeros"
+  },
   "w851471": {
     "confidence": "exact",
     "defined_in": [
@@ -37161,6 +38251,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w903466.w853980 (theorem, P.M10674, P/M10674.lean:101) -> slope_smul",
     "source": "core"
+  },
+  "w854259": {
+    "confidence": "high",
+    "defined_in": "P/M84683.lean",
+    "defined_in_modules": [
+      "P.M84683"
+    ],
+    "defined_in_relpaths": [
+      "P/M84683.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "exp_neg_le",
+    "namespace": "w357961",
+    "namespaces": [
+      "w357961"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.w854259 (theorem, P.M84683, P/M84683.lean:16) -> exp_neg_le",
+    "source": "zeros"
   },
   "w854341": {
     "confidence": "exact",
@@ -37301,6 +38412,27 @@
     ],
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. PolynomialValues.Arithmetic.Deduction.BinaryValues.LandauFew = w439130.v648205.w626428.w856689",
     "source": "anchor"
+  },
+  "w856709": {
+    "confidence": "medium",
+    "defined_in": "P/M32970.lean",
+    "defined_in_modules": [
+      "P.M32970"
+    ],
+    "defined_in_relpaths": [
+      "P/M32970.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "tensorRankBoundHalf",
+    "namespace": "w357961",
+    "namespaces": [
+      "w357961"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.w856709 (def, P.M32970, P/M32970.lean:32) -> tensorRankBoundHalf",
+    "source": "zeros"
   },
   "w856995": {
     "confidence": "medium",
@@ -37455,6 +38587,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.w858491 (theorem, P.M28661, P/M28661.lean:705) -> renaming_avg_rate",
     "source": "core"
+  },
+  "w858609": {
+    "confidence": "low",
+    "defined_in": "P/M84683.lean",
+    "defined_in_modules": [
+      "P.M84683"
+    ],
+    "defined_in_relpaths": [
+      "P/M84683.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "tensorRank_aux",
+    "namespace": "w357961.v816579",
+    "namespaces": [
+      "w357961.v816579"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.v816579.w858609 (theorem, P.M84683, P/M84683.lean:94) -> tensorRank_aux",
+    "source": "zeros"
   },
   "w858843": {
     "confidence": "medium",
@@ -39615,6 +40768,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. FueterPolyaConjecture.Arithmetic.Roth.Subspace.kappa10 = w439130.v447140.v804606.w907265",
     "source": "anchor"
   },
+  "w909312": {
+    "confidence": "medium",
+    "defined_in": "P/M29208.lean",
+    "defined_in_modules": [
+      "P.M29208"
+    ],
+    "defined_in_relpaths": [
+      "P/M29208.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "IsPrimeWeights",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w909312 (def, P.M29208, P/M29208.lean:18) -> IsPrimeWeights",
+    "source": "zeros"
+  },
   "w909958": {
     "confidence": "medium",
     "defined_in": "P/M10674.lean",
@@ -40267,6 +41441,27 @@
     "notes": "Leaf mapping from rfl anchors; leaf ids are reused across namespaces, so `namespaces` lists every anchored enclosing namespace and `namespace` is the most frequent. e.g. ShafarevichVarieties.ProjectiveVarieties.GeneralTypeCase.Isomorphic = w675311.w124916.w926949",
     "source": "anchor"
   },
+  "w928156": {
+    "confidence": "low",
+    "defined_in": "P/M84683.lean",
+    "defined_in_modules": [
+      "P.M84683"
+    ],
+    "defined_in_relpaths": [
+      "P/M84683.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "w499401_of_not_majorant",
+    "namespace": "w357961.v816579",
+    "namespaces": [
+      "w357961.v816579"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w357961.v816579.w928156 (theorem, P.M84683, P/M84683.lean:118) -> w499401_of_not_majorant",
+    "source": "zeros"
+  },
   "w930522": {
     "confidence": "medium",
     "defined_in": "P/M58801.lean",
@@ -40567,6 +41762,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w075803.w593988.w935995 (theorem, P.M27881, P/M27881.lean:83) -> inner_zero_right",
     "source": "core"
+  },
+  "w937773": {
+    "confidence": "high",
+    "defined_in": "P/M87040.lean",
+    "defined_in_modules": [
+      "P.M87040"
+    ],
+    "defined_in_relpaths": [
+      "P/M87040.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "nonvanishingOn",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w937773 (def, P.M87040, P/M87040.lean:11) -> nonvanishingOn",
+    "source": "zeros"
   },
   "w938564": {
     "confidence": "medium",
@@ -41085,6 +42301,27 @@
     ],
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w080701.w352282.w953222 (theorem, P.M50030, P/M50030.lean:163) -> neg_ofFinset",
     "source": "core"
+  },
+  "w953472": {
+    "confidence": "medium",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "smallBadMass",
+    "namespace": "w883580.v052466",
+    "namespaces": [
+      "w883580.v052466"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.v052466.w953472 (def, P.M04735, P/M04735.lean:76) -> smallBadMass",
+    "source": "zeros"
   },
   "w953633": {
     "confidence": "medium",
@@ -42283,6 +43520,27 @@
     "notes": "Core curated name from definition/statement (tools/core_names.py). Contexts: w357961.w560388.w846893.w979181 (theorem, P.M58801, P/M58801.lean:29) -> mapWittLength_X",
     "source": "core"
   },
+  "w979540": {
+    "confidence": "high",
+    "defined_in": "P/M98999.lean",
+    "defined_in_modules": [
+      "P.M98999"
+    ],
+    "defined_in_relpaths": [
+      "P/M98999.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "primeSumBound_of_explicitFormula",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w979540 (theorem, P.M98999, P/M98999.lean:12) -> primeSumBound_of_explicitFormula",
+    "source": "zeros"
+  },
   "w979801": {
     "confidence": "medium",
     "defined_in": "P/M85440.lean",
@@ -42640,6 +43898,27 @@
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w552359.w467740.w989186 (lemma, Q.M29380, Q/M29380.lean:40) -> pow_fin",
     "source": "file"
   },
+  "w989352": {
+    "confidence": "high",
+    "defined_in": "P/M33739.lean",
+    "defined_in_modules": [
+      "P.M33739"
+    ],
+    "defined_in_relpaths": [
+      "P/M33739.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "differentiable_completionFactor",
+    "namespace": "w920300.w930170.w058724",
+    "namespaces": [
+      "w920300.w930170.w058724"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w920300.w930170.w058724.w989352 (theorem, P.M33739, P/M33739.lean:27) -> differentiable_completionFactor",
+    "source": "zeros"
+  },
   "w990196": {
     "confidence": "exact",
     "defined_in": [
@@ -42688,6 +43967,48 @@
     ],
     "notes": "Q curated name from definition/statement (tools/q_names.py). Contexts: w548559.w992120.w990455 (theorem, Q.M85062, Q/M85062.lean:144) -> tsum_constraint",
     "source": "file"
+  },
+  "w991270": {
+    "confidence": "medium",
+    "defined_in": "P/M66326.lean",
+    "defined_in_modules": [
+      "P.M66326"
+    ],
+    "defined_in_relpaths": [
+      "P/M66326.lean"
+    ],
+    "kind": "theorem",
+    "kinds": [
+      "theorem"
+    ],
+    "name": "heightDatumExists_of_fieldPackage",
+    "namespace": "w883580.Field.v690086",
+    "namespaces": [
+      "w883580.Field.v690086"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.Field.v690086.w991270 (theorem, P.M66326, P/M66326.lean:24) -> heightDatumExists_of_fieldPackage",
+    "source": "zeros"
+  },
+  "w992336": {
+    "confidence": "medium",
+    "defined_in": "P/M04735.lean",
+    "defined_in_modules": [
+      "P.M04735"
+    ],
+    "defined_in_relpaths": [
+      "P/M04735.lean"
+    ],
+    "kind": "def",
+    "kinds": [
+      "def"
+    ],
+    "name": "smallBadWeight",
+    "namespace": "w883580",
+    "namespaces": [
+      "w883580"
+    ],
+    "notes": "project-zeros spine name from definition/statement (tools/zeros_names.py). Contexts: w883580.w992336 (def, P.M04735, P/M04735.lean:53) -> smallBadWeight",
+    "source": "zeros"
   },
   "w993582": {
     "confidence": "medium",

@@ -32,6 +32,11 @@ SCOPE_MODULES: list[str] = [
     "P.M13623", "P.M72031",
     # Deduction bridge (defines the v648205 copy of the analytic inputs)
     "P.M33870",
+    # ERH mechanism (Phase 6A-Deep): nonvanishing target, field package,
+    # explicit formula, completion factors, tensor-rank argument
+    "P.M87040", "P.M66326", "P.M18687", "P.M04735", "P.M20829", "P.M43707",
+    "P.M13249", "P.M29208", "P.M98999", "P.M58923", "P.M33739",
+    "P.M32970", "P.M84683",
 ]
 
 # leaf -> (proposed leaf name, confidence, note); only verified reuse.
@@ -75,7 +80,7 @@ FULL_NAMES: dict[str, tuple[str, str]] = {
     "v648205.v879065.w931557": ("heckeLFunctions_proof", "high"),
     "v648205.v879065.w302545": ("artinHeckeReciprocity_proof", "high"),
     # --- P.M26845: packages the field data ---
-    "w883580.Field.v690086.w257672": ("fieldPackage", "high"),
+    "w883580.Field.v690086.w257672": ("fieldPackage_holds", "high"),
     "w883580.Field.v690086._root_.w883580.w578280": ("mainInput", "high"),
     # --- P.M44547: field-data inputs from the core ---
     "w883580.w569298": ("coreStatement", "medium"),
@@ -116,6 +121,82 @@ FULL_NAMES: dict[str, tuple[str, str]] = {
     # --- P.M72031: Dedekind ---
     "w920300.w696083.w715011": ("dedekindZetaHolomorphic", "medium"),
     "w920300.w696083.w353361": ("dedekindFunctionalEquation", "medium"),
+    # --- Phase 6A-Deep: nonvanishing target (P.M87040) ---
+    "w883580.w937773": ("nonvanishingOn", "high"),
+    "w883580.w697485": ("nonvanishingHalf", "high"),
+    # --- field package (P.M66326, P.M18687) ---
+    "w883580.Field.v690086.w568843": ("fieldPackage", "high"),
+    "w883580.Field.v690086.w135404": ("heightDatumExists", "medium"),
+    "w883580.Field.v690086.w991270": ("heightDatumExists_of_fieldPackage", "medium"),
+    "w883580.w771794": ("fieldPackageBase", "high"),
+    "w883580.w029978": ("nonempty_of_fieldPackageBase", "medium"),
+    # --- height data and prime weights (P.M04735) ---
+    "w883580.w356041": ("wittBounds", "medium"),
+    "w883580.w062931": ("heightBound", "low"),
+    "w883580.w230002": ("sup_distrib", "high"),
+    "w883580.v036057": ("indicatorOf", "medium"),
+    "w883580.w849085": ("IsStepFunction", "medium"),
+    "w883580.v108763": ("intervalIndicator", "high"),
+    "w883580.w255659": ("wittSum", "medium"),
+    "w883580.v068534": ("geometricSum", "medium"),
+    "w883580.w239044": ("approxBy", "medium"),
+    "w883580.w791921": ("primesUpTo", "high"),
+    "w883580.w139362": ("primesIn", "high"),
+    "w883580.w992336": ("smallBadWeight", "medium"),
+    "w883580.w710744": ("singleWeight", "high"),
+    "w883580.v052466": ("PrimeWeights", "high"),
+    "w883580.v052466.v804745": ("inInterval", "high"),
+    "w883580.v052466.v820467": ("inDyadicRange", "high"),
+    "w883580.v052466.w953472": ("smallBadMass", "medium"),
+    "w883580.w178017": ("HeightDatum", "high"),
+    "w883580.w178017.v439092": ("wittEval", "medium"),
+    "w883580.w178017.w173384": ("digitEval", "medium"),
+    "w883580.w178017.v090508": ("isApproximated", "medium"),
+    "w883580.w178017.w851305": ("isApproxWitt", "low"),
+    "w883580.w178017.w223076": ("Approximation", "medium"),
+    # --- curve existence and base change (P.M20829, P.M43707) ---
+    "w883580.w579531": ("existsCurveWithBaseChange", "high"),
+    "w883580.Field.w217933": ("baseChange", "high"),
+    # --- zero-free region (P.M13249) ---
+    "w883580.Field.v690086.w528948": ("zeroFreeRegion", "medium"),
+    "w883580.Field.v690086.w442776": ("nonvanishingHalf_of_fieldPackage", "high"),
+    # --- explicit formula (P.M29208) ---
+    "w883580.w909312": ("IsPrimeWeights", "medium"),
+    "w883580.w812585": ("denseInPrimes", "medium"),
+    "w883580.w238839": ("primeSumBound", "medium"),
+    "w883580.w536640": ("explicitFormulaBound", "medium"),
+    "w883580.w509079": ("primesOverCard", "high"),
+    "w883580.w761053": ("frobeniusWeight", "high"),
+    "w883580.w844987": ("splitPrimes", "high"),
+    "w883580.w006301": ("vonMangoldtSum", "high"),
+    "w883580.w788793": ("primeIntegral", "medium"),
+    "w883580.w356871": ("smoothingKernel", "medium"),
+    # --- transfers and assembly (P.M98999, P.M58923) ---
+    "w883580.w979540": ("primeSumBound_of_explicitFormula", "high"),
+    "w883580.w085564": ("nonvanishingHalf_of_primeSumBounds", "high"),
+    # --- completion factors and the ERH deduction (P.M33739) ---
+    "w920300.w930170.w058724.w315215": ("disc_ne_zero", "high"),
+    "w920300.w930170.w058724.w470266": ("completionFactor", "high"),
+    "w920300.w930170.w058724.w989352": ("differentiable_completionFactor", "high"),
+    "w920300.w930170.w058724.w180505": ("completionFactor_zero", "high"),
+    "w920300.w930170.w058724.w688789": ("GammaC_ne_zero", "high"),
+    "w920300.w930170.w058724.w271190": ("completionFactor_ne_zero", "high"),
+    "w920300.w930170.w012975": ("ERH_of_inputs", "high"),
+    # --- tensor-rank argument (P.M32970, P.M84683) ---
+    "w357961.w747749": ("rectangleIndicator", "high"),
+    "w357961.w737099": ("TensorNet", "medium"),
+    "w357961.w737099.v080867": ("eval", "medium"),
+    "w357961.w746401": ("TensorApprox", "medium"),
+    "w357961.w026558": ("tensorRankBound", "medium"),
+    "w357961.w856709": ("tensorRankBoundHalf", "medium"),
+    "w357961.w746401.w765033": ("scale", "high"),
+    "w357961.w856709.v905047": ("tensorRankBound_of_half", "high"),
+    "w357961.w854259": ("exp_neg_le", "high"),
+    "w357961.w404808": ("tensorApprox_bound", "medium"),
+    "w357961.w026558.w481863": ("tensorRankBound_apply", "medium"),
+    "w357961.v816579.w630478": ("testMajorant", "medium"),
+    "w357961.v816579.w858609": ("tensorRank_aux", "low"),
+    "w357961.v816579.w928156": ("w499401_of_not_majorant", "low"),
     # CORE_BATCH_NEXT
 }
 
@@ -135,6 +216,14 @@ NAMESPACE_NAMES: dict[str, tuple[str, str]] = {
     "v648205": ("Deduction", "low"),
     "v648205.v879065": ("Deduction.Bridge", "low"),
     "v648205.w043154": ("Deduction.HeckeChar", "high"),
+    "w920300.w930170": ("ExtendedRiemannHypothesis.Zeta", "medium"),
+    "w920300.w930170.w058724": ("ExtendedRiemannHypothesis.Zeta.Completion", "medium"),
+    "w883580.v052466": ("FieldExt.PrimeWeights", "high"),
+    "w883580.w178017": ("FieldExt.HeightDatum", "high"),
+    "w883580.w178017.w223076": ("FieldExt.HeightDatum.Approximation", "medium"),
+    "w357961.w724855": ("Core.Majorant", "medium"),
+    "w357961.w737099": ("Core.TensorRank.TensorNet", "medium"),
+    "w357961.w746401": ("Core.TensorRank.TensorApprox", "medium"),
     # NS_BATCH_NEXT
 }
 
@@ -156,5 +245,18 @@ MODULE_NAMES: dict[str, tuple[str, str, str]] = {
     "P.M84849": ("Core.Random.Walsh.Hadamard", "Walsh-Hadamard combinatorial bounds on cube subsets", "medium"),
     "P.M13623": ("ExtendedRiemannHypothesis.Artin.Proof", "Artin reciprocity, Artin L-functions and Artin holomorphy from the field package", "high"),
     "P.M72031": ("ExtendedRiemannHypothesis.Dedekind.Proof", "holomorphy and functional equation of the Dedekind zeta function", "medium"),
+    "P.M87040": ("FieldExt.Nonvanishing", "the nonvanishing target w697485: completed zeta differentiable and nonzero on Re > 1/2", "high"),
+    "P.M66326": ("FieldExt.Package", "the field package w568843 (arith/degree/height/witt/baseChange) and its consequence: existence of height data w135404", "high"),
+    "P.M18687": ("FieldExt.PackageBase", "the field package without base change and the nonempty height datum it yields", "medium"),
+    "P.M04735": ("FieldExt.HeightDatum", "height data: prime weights, step functions, Witt sums, approximation structures, and the w178017 bundle", "high"),
+    "P.M20829": ("FieldExt.CurveExistence", "existence of the curve A with the arithmetic and Frobenius compatibility properties", "high"),
+    "P.M43707": ("FieldExt.BaseChange", "the base-change field of the package from the degree field", "medium"),
+    "P.M13249": ("FieldExt.ZeroFreeRegion", "zero-free region from height data and the assembly into nonvanishing on Re > 1/2", "medium"),
+    "P.M29208": ("FieldExt.ExplicitFormula", "weights from Frobenius densities, the explicit-formula prime-sum bounds, and the smoothing kernel", "medium"),
+    "P.M98999": ("FieldExt.ExplicitFormula.Transfer", "transfer of the explicit-formula bound to the smoothed prime-sum form", "high"),
+    "P.M58923": ("FieldExt.Nonvanishing.FromBounds", "nonvanishing on Re > 1/2 from prime-sum bounds over all Galois fields", "high"),
+    "P.M33739": ("ExtendedRiemannHypothesis.Zeta.ERH", "completion factors and the classical deduction: functional equation + nonvanishing on Re > 1/2 imply ERH", "high"),
+    "P.M32970": ("Core.TensorRank.Defs", "tensor-network approximation of the rectangle indicator and the tensor-rank lower-bound statements w026558/w856709", "medium"),
+    "P.M84683": ("Core.TensorRank.Bounds", "majorant structure and the Hadamard-analytic estimates proving the tensor-rank lower bound", "medium"),
     # MOD_BATCH_NEXT
 }
