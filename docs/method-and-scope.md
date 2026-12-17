@@ -212,6 +212,34 @@ Findings:
   (the `w387988` geometry, the 3,334 modules below the boundary, the p-adic
   model targets).
 
+## Phase 6A: project-zeros (`w920300`)
+
+`tools/trace_spine.py` is now generic (`--project/--start/--main-module/
+--out-prefix`); `tools/zeros_names.py` + `tools/curate_zeros.py` are the
+Phase 6A curation pair (same merge protections as Phase 5, entries tagged
+`source: zeros`, `index/zeros_curation.md`). Scope: 16 modules, 88
+declaration rows across all variants; 0 missing, 0 collisions, 0 namespace
+gaps. Rebuild order: `... -> curate_p12.py -> curate_zeros.py`.
+
+Findings:
+
+- `w920300` is anchor-exact `ExtendedRiemannHypothesis` and is the whole
+  project-zeros umbrella, not just the ERH statement. The three statements
+  reduce to the same field package: ERH -> `P.M80051`, Artin ->
+  `P.M13623`, Dedekind -> `P.M72031 -> P.M13623`; all reach
+  `P.M26845 -> P.M44547 -> P.M27266` (Core) and the Walsh chain to
+  `Q.M15507` (`Q.Kernel.WalshFourier`).
+- The six analytic inputs (GRH for Dirichlet L-functions, ERH, Dedekind
+  functional equation, Hecke L-functions, convexity, Artin-Hecke
+  reciprocity) are stated once in `P/M33870.lean` under the root namespace
+  `v648205`, which reuses the leaf of `w439130.v648205`
+  (`Arithmetic.Deduction`) - full-path keys again.
+- `w920300.w296662.w565755` is NOT in the ERH closure; it is reached only
+  from the Artin/Dedekind spines at depth 16/17. Its modules are the deepest
+  direct consumers of `Core.WittPoly`, `Core.Random` and `Core.ConeMetric`.
+- Details and the read/unread boundary: `docs/project-zeros.md`.
+
+
 ## Phase 5: deterministic renamer (`tools/apply_map.py`)
 
 `tools/apply_map.py --project <p>` materializes `deobf/<p>/` from

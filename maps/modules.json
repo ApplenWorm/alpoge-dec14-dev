@@ -49,6 +49,16 @@
     "topo_layer": 3,
     "variants": 2
   },
+  "P.M05175": {
+    "confidence": "high",
+    "path": "ExtendedRiemannHypothesis.ERH.Main",
+    "projects": 1,
+    "relpath": "P/M05175.lean",
+    "source": "zeros",
+    "summary": "main ERH and Artin-Hecke proofs (w551064, w347739) combining the Deduction and Field inputs",
+    "topo_layer": 18,
+    "variants": 1
+  },
   "P.M06321": {
     "confidence": "medium",
     "path": "Corollaries.Curves.RatFun",
@@ -109,6 +119,16 @@
     "topo_layer": 15,
     "variants": 2
   },
+  "P.M12252": {
+    "confidence": "low",
+    "path": "Core.Random.Walsh.Sampling",
+    "projects": 15,
+    "relpath": "P/M12252.lean",
+    "source": "zeros",
+    "summary": "Walsh sampling estimates and the doubling argument",
+    "topo_layer": 16,
+    "variants": 2
+  },
   "P.M12838": {
     "confidence": "medium",
     "path": "Corollaries.Curves.TraceForm",
@@ -117,6 +137,16 @@
     "source": "core",
     "summary": "trace form and integrality: dual basis, integrality of basis elements, Kähler differentials, linear independence",
     "topo_layer": 126,
+    "variants": 1
+  },
+  "P.M13623": {
+    "confidence": "high",
+    "path": "ExtendedRiemannHypothesis.Artin.Proof",
+    "projects": 1,
+    "relpath": "P/M13623.lean",
+    "source": "zeros",
+    "summary": "Artin reciprocity, Artin L-functions and Artin holomorphy from the field package",
+    "topo_layer": 269,
     "variants": 1
   },
   "P.M14500": {
@@ -169,6 +199,26 @@
     "topo_layer": 128,
     "variants": 1
   },
+  "P.M26845": {
+    "confidence": "high",
+    "path": "FieldExt.Main",
+    "projects": 2,
+    "relpath": "P/M26845.lean",
+    "source": "zeros",
+    "summary": "packages the arithmetic/degree/base-change field data (w568843) and the main input w697485",
+    "topo_layer": 242,
+    "variants": 2
+  },
+  "P.M27266": {
+    "confidence": "medium",
+    "path": "Core.Random.Inputs",
+    "projects": 15,
+    "relpath": "P/M27266.lean",
+    "source": "zeros",
+    "summary": "core-facing probability/measure statements (space LUB, nonempty curve) used by the field-data proof",
+    "topo_layer": 83,
+    "variants": 2
+  },
   "P.M27881": {
     "confidence": "high",
     "path": "Core.InnerCone.Defs",
@@ -209,6 +259,16 @@
     "topo_layer": 3,
     "variants": 1
   },
+  "P.M30947": {
+    "confidence": "medium",
+    "path": "ExtendedRiemannHypothesis.Hecke.Local",
+    "projects": 1,
+    "relpath": "P/M30947.lean",
+    "source": "zeros",
+    "summary": "existence of local Euler factors for Hecke L-functions",
+    "topo_layer": 7,
+    "variants": 1
+  },
   "P.M31420": {
     "confidence": "low",
     "path": "Corollaries.ModularHeights",
@@ -218,6 +278,26 @@
     "summary": "modular-form Galois representations, q-expansion valuation bounds, Gauss sums, theta kernels, Weierstrass frames and the torsion-height assembly",
     "topo_layer": 7,
     "variants": 1
+  },
+  "P.M33870": {
+    "confidence": "high",
+    "path": "Deduction.HeckeChar.Defs",
+    "projects": 2,
+    "relpath": "P/M33870.lean",
+    "source": "zeros",
+    "summary": "Hecke characters, their L-series and gamma factors, and the six analytic inputs (GRH-Dirichlet, ERH, Dedekind functional equation, Hecke L-functions, convexity, Artin-Hecke reciprocity)",
+    "topo_layer": 0,
+    "variants": 1
+  },
+  "P.M37296": {
+    "confidence": "low",
+    "path": "Core.Random.Walsh.Dichotomy",
+    "projects": 15,
+    "relpath": "P/M37296.lean",
+    "source": "zeros",
+    "summary": "Walsh dichotomy: failure of w026558 implies failure of the covering bounds",
+    "topo_layer": 25,
+    "variants": 2
   },
   "P.M39924": {
     "confidence": "medium",
@@ -247,6 +327,16 @@
     "source": "core",
     "summary": "evaluation ev at Witt coefficients, coefficient extraction D and its algebra, translation endomorphisms",
     "topo_layer": 8,
+    "variants": 2
+  },
+  "P.M44547": {
+    "confidence": "medium",
+    "path": "FieldExt.Inputs",
+    "projects": 2,
+    "relpath": "P/M44547.lean",
+    "source": "zeros",
+    "summary": "proves the field-data components from core statements (curve existence, base change, degree bound)",
+    "topo_layer": 178,
     "variants": 2
   },
   "P.M44698": {
@@ -329,6 +419,16 @@
     "topo_layer": 18,
     "variants": 2
   },
+  "P.M58902": {
+    "confidence": "low",
+    "path": "ExtendedRiemannHypothesis.ERH.Aux",
+    "projects": 1,
+    "relpath": "P/M58902.lean",
+    "source": "zeros",
+    "summary": "auxiliary Galois input w550716",
+    "topo_layer": 6,
+    "variants": 1
+  },
   "P.M60378": {
     "confidence": "medium",
     "path": "Corollaries.LogCotangent.NumberFieldModelAPI",
@@ -347,6 +447,16 @@
     "source": "core",
     "summary": "Petersson norms of weight-2 forms, slash invariance, Eisenstein–Selberg decomposition, period-set openness/countability, Hecke eigenvalue bounds and their assembly",
     "topo_layer": 6,
+    "variants": 1
+  },
+  "P.M62342": {
+    "confidence": "high",
+    "path": "ExtendedRiemannHypothesis.Statements",
+    "projects": 1,
+    "relpath": "P/M62342.lean",
+    "source": "zeros",
+    "summary": "the three target Props: ERH (w740790), Artin-Hecke factorization (w986402), Artin L-function holomorphy (w934547)",
+    "topo_layer": 1,
     "variants": 1
   },
   "P.M62551": {
@@ -419,6 +529,26 @@
     "topo_layer": 205,
     "variants": 1
   },
+  "P.M72031": {
+    "confidence": "medium",
+    "path": "ExtendedRiemannHypothesis.Dedekind.Proof",
+    "projects": 1,
+    "relpath": "P/M72031.lean",
+    "source": "zeros",
+    "summary": "holomorphy and functional equation of the Dedekind zeta function",
+    "topo_layer": 270,
+    "variants": 1
+  },
+  "P.M73338": {
+    "confidence": "high",
+    "path": "Deduction.Bridge.Impl",
+    "projects": 1,
+    "relpath": "P/M73338.lean",
+    "source": "zeros",
+    "summary": "converts between the Deduction (v648205) and ExtendedRiemannHypothesis (w920300) character encodings and transports the analytic proofs",
+    "topo_layer": 15,
+    "variants": 1
+  },
   "P.M74183": {
     "confidence": "high",
     "path": "Core.Random.Independence",
@@ -448,6 +578,16 @@
     "summary": "IsDense over field models; elements of M.F from random variables/finsets; Gaussian moment predicate",
     "topo_layer": 56,
     "variants": 2
+  },
+  "P.M80051": {
+    "confidence": "high",
+    "path": "ExtendedRiemannHypothesis.ERH.Proof",
+    "projects": 1,
+    "relpath": "P/M80051.lean",
+    "source": "zeros",
+    "summary": "ERH, Artin-Hecke factorization and local-factor existence from the shared field package",
+    "topo_layer": 243,
+    "variants": 1
   },
   "P.M81211": {
     "confidence": "high",
@@ -499,6 +639,16 @@
     "topo_layer": 203,
     "variants": 1
   },
+  "P.M84849": {
+    "confidence": "medium",
+    "path": "Core.Random.Walsh.Hadamard",
+    "projects": 15,
+    "relpath": "P/M84849.lean",
+    "source": "zeros",
+    "summary": "Walsh-Hadamard combinatorial bounds on cube subsets",
+    "topo_layer": 7,
+    "variants": 2
+  },
   "P.M85440": {
     "confidence": "high",
     "path": "Arithmetic.PlaneOctic.Props",
@@ -527,6 +677,16 @@
     "source": "core",
     "summary": "density of field models, IsRat range/height predicates and their approximation lemmas, projection (res) compatibility",
     "topo_layer": 93,
+    "variants": 2
+  },
+  "P.M91195": {
+    "confidence": "low",
+    "path": "Core.Random.Walsh.Entry",
+    "projects": 15,
+    "relpath": "P/M91195.lean",
+    "source": "zeros",
+    "summary": "entry point of the Walsh covering argument (w026558)",
+    "topo_layer": 62,
     "variants": 2
   },
   "P.M99787": {

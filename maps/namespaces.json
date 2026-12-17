@@ -11,6 +11,24 @@
     "notes": "Q namespace; readable path is descriptive/invented unless the source segment was already readable (Comp, W, M).",
     "source": "file"
   },
+  "v648205": {
+    "confidence": "low",
+    "name": "Deduction",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "v648205.v879065": {
+    "confidence": "low",
+    "name": "Deduction.Bridge",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "v648205.w043154": {
+    "confidence": "high",
+    "name": "Deduction.HeckeChar",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
   "v921748": {
     "confidence": "medium",
     "name": "Metric",
@@ -95,6 +113,12 @@
     "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
     "source": "core"
   },
+  "w357961.v359527": {
+    "confidence": "medium",
+    "name": "Core.Random.SIntegral",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
   "w357961.v747052": {
     "confidence": "medium",
     "name": "Core.SubSystem",
@@ -106,6 +130,18 @@
     "name": "Core.Circuit",
     "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
     "source": "core"
+  },
+  "w357961.v816579": {
+    "confidence": "low",
+    "name": "Core.Random.Cover",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w357961.v816579.w261637": {
+    "confidence": "medium",
+    "name": "Core.Random.Cover.Walsh",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
   },
   "w357961.w058570": {
     "confidence": "low",
@@ -184,6 +220,12 @@
     "name": "Core.EntropyFiltration",
     "notes": "Core namespace; readable path is descriptive/invented unless the source segment was already readable.",
     "source": "core"
+  },
+  "w357961.w530795": {
+    "confidence": "low",
+    "name": "Core.Random.Space",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
   },
   "w357961.w534253": {
     "confidence": "low",
@@ -857,6 +899,24 @@
     "notes": "Suffix-aligned anchor prefix; e.g. TorsionConjecture.TorsionPoints.CMFieldProperties = w872523.w731238",
     "source": "anchor"
   },
+  "w883580": {
+    "confidence": "low",
+    "name": "FieldExt",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w883580.Field": {
+    "confidence": "low",
+    "name": "FieldExt.Field",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w883580.Field.v690086": {
+    "confidence": "medium",
+    "name": "FieldExt.Field.Main",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
   "w908563": {
     "confidence": "exact",
     "name": "GaloisImages",
@@ -868,6 +928,30 @@
     "name": "ExtendedRiemannHypothesis",
     "notes": "Suffix-aligned anchor prefix; e.g. ExtendedRiemannHypothesis.Statement = w920300.w740790",
     "source": "anchor"
+  },
+  "w920300.v335278": {
+    "confidence": "low",
+    "name": "ExtendedRiemannHypothesis.Hecke",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w920300.v556251": {
+    "confidence": "medium",
+    "name": "ExtendedRiemannHypothesis.Artin",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w920300.w591126": {
+    "confidence": "medium",
+    "name": "ExtendedRiemannHypothesis.ERH",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
+  },
+  "w920300.w696083": {
+    "confidence": "medium",
+    "name": "ExtendedRiemannHypothesis.Dedekind",
+    "notes": "project-zeros namespace; readable path is a descriptive proposal.",
+    "source": "zeros"
   },
   "w933934": {
     "confidence": "medium",

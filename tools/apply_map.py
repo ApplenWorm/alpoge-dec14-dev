@@ -223,6 +223,12 @@ class Maps:
         for k, v in self.mod_map.items():
             rev[v].append(k)
         self.mod_collisions = {k: v for k, v in rev.items() if len(v) > 1}
+        self.readable_decls: set[str] = set()
+        self.readable_ns: set[str] = set()
+        for v in self.ns_map.values():
+            parts = v.split(".")
+            for i in range(1, len(parts) + 1):
+                self.readable_ns.add(".".join(parts[:i]))
 
 
 def load_decl_names() -> set[str]:
@@ -249,9 +255,7 @@ class FileRenamer:
         # (kind, full obf name, opens)
         self.ns_stack: list[tuple[str, str, list[str]]] = [("root", "", [])]
         self.binder_names = self._binder_names() | self._field_names()
-        self.bare_occ: dict[str, list[tuple[int, int]]] = defaultdict(list)
-        self.bare_names: dict[str, set[str]] = defaultdict(set)
-        self.bare_blocked: set[str] = set()
+        self.bare_occ: dict[str, list[dict]] = defaultdict(list)
 
     # -- state -------------------------------------------------------------
     def enclosing_ns(self) -> str:
@@ -403,21 +407,17 @@ class FileRenamer:
             out, ok = self._walk(anc.split(".") + [leaf], require="decl")
             if not ok:
                 continue
-            anc_read, anc_ok = self._walk(anc.split("."), require="ns")
-            if anc_ok and out[:len(anc_read)] == anc_read and len(out) > len(anc_read):
-                nm = ".".join(out[len(anc_read):])
-            else:
-                nm = out[-1]
+            nm = ".".join(out)
             if nm not in seen_anc:
                 seen_anc.add(nm)
                 found.append((f"ns:{anc}", nm))
         for o in self.active_opens():
             out, ok = self._walk(o.split(".") + [leaf], require="decl")
             if ok:
-                found.append((f"open:{o}", out[-1]))
+                found.append((f"open:{o}", ".".join(out)))
         out, ok = self._walk([leaf], require="decl")
         if ok:
-            found.append(("root", out[-1]))
+            found.append(("root", ".".join(out)))
         return found
 
     # -- main pass ---------------------------------------------------------
@@ -518,35 +518,78 @@ class FileRenamer:
         if start > 0 and self.text[start - 1] == ".":
             return  # field projection / dot notation
         if leaf in self.binder_names:
-            self.bare_blocked.add(leaf)
-            self.bare_occ[leaf].append((start, end))
+            self.bare_occ[leaf].append({"start": start, "end": end, "full": None})
             return
         found = self._resolve_bare(leaf)
-        names = {n for _, n in found}
-        self.bare_occ[leaf].append((start, end))
+        names = {full for _, full in found}
+        occ = {"start": start, "end": end, "full": None, "repl": None}
         if len(names) == 1:
-            self.bare_names[leaf] |= names
-        elif len(names) > 1:
-            self.bare_names[leaf] |= {"\x00AMBIG" + n for n in names}
-        else:
-            self.bare_names[leaf] |= {"\x00NONE"}
+            full = names.pop()
+            occ["full"] = full
+            short = full.rsplit(".", 1)[-1]
+            if self._no_capture(full, short):
+                occ["repl"] = short
+            elif self._resolves_to(full):
+                occ["repl"] = full  # qualify to dodge capture
+        self.bare_occ[leaf].append(occ)
+
+    def _resolves_to(self, readable_full: str) -> bool:
+        """Would the readable dotted path resolve to itself from this scope?"""
+        comps = readable_full.split(".")
+        ns = self.enclosing_ns()
+        if ns:
+            nsr, ok = self._walk(ns.split("."), require="ns")
+            if ok:
+                parts = nsr
+                for i in range(len(parts), 0, -1):
+                    cand = ".".join(parts[:i] + [comps[0]])
+                    if cand in self.maps.readable_ns or cand in self.maps.readable_decls:
+                        return cand == comps[0]
+        for o in self.active_opens():
+            orr, ok = self._walk(o.split("."), require="ns")
+            if ok:
+                cand = ".".join(orr + [comps[0]])
+                if cand in self.maps.readable_ns or cand in self.maps.readable_decls:
+                    return cand == comps[0]
+        return True
+
+    def _no_capture(self, intended_full: str, leaf: str) -> bool:
+        """Does `leaf` still resolve to intended_full after renaming?"""
+        ns = self.enclosing_ns()
+        if ns:
+            nsr, ok = self._walk(ns.split("."), require="ns")
+            if ok:
+                parts = nsr
+                for i in range(len(parts), 0, -1):
+                    cand = ".".join(parts[:i] + [leaf])
+                    if cand in self.maps.readable_decls:
+                        return cand == intended_full
+        for o in self.active_opens():
+            orr, ok = self._walk(o.split("."), require="ns")
+            if ok:
+                cand = ".".join(orr + [leaf])
+                if cand in self.maps.readable_decls:
+                    return cand == intended_full
+        return leaf not in self.maps.readable_decls or leaf == intended_full
 
     def _finish_bare(self, file_names: set[str]):
         """Rename a bare leaf consistently across the file, or fail closed."""
         proposals = {}
         for leaf, occ in self.bare_occ.items():
-            names = self.bare_names.get(leaf, set())
-            if leaf in self.bare_blocked:
-                self.log.append({"kind": "bare-local-skip", "token": leaf, "occurrences": len(occ)})
+            fulls = {o["full"] for o in occ}
+            if None in fulls:
+                self.log.append({"kind": "bare-local-or-unresolved-skip", "token": leaf,
+                                 "occurrences": len(occ)})
                 continue
-            if names == {"\x00NONE"}:
-                self.log.append({"kind": "bare-unresolved-skip", "token": leaf, "occurrences": len(occ)})
-                continue
-            if any(n.startswith("\x00") for n in names) or len(names) != 1:
+            if len(fulls) != 1:
                 self.log.append({"kind": "bare-ambiguous-skip", "token": leaf,
-                                 "candidates": sorted(names), "occurrences": len(occ)})
+                                 "candidates": sorted(fulls)[:6], "occurrences": len(occ)})
                 continue
-            name = next(iter(names))
+            if any(o["repl"] is None for o in occ):
+                self.log.append({"kind": "bare-capture-skip", "token": leaf,
+                                 "target": next(iter(fulls)), "occurrences": len(occ)})
+                continue
+            name = next(iter(fulls)).rsplit(".", 1)[-1]
             if name == leaf:
                 continue
             if name in file_names:
@@ -562,8 +605,8 @@ class FileRenamer:
                 self.log.append({"kind": "bare-ambiguous-skip", "token": leaf,
                                  "candidates": [f"shared:{name}"], "occurrences": len(self.bare_occ[leaf])})
                 continue
-            for start, end in self.bare_occ[leaf]:
-                self.repls.append((start, end, leaf, name, "bare"))
+            for o in self.bare_occ[leaf]:
+                self.repls.append((o["start"], o["end"], leaf, o["repl"], "bare"))
 
     def apply(self) -> str:
         seen = {}
@@ -590,7 +633,7 @@ class FileRenamer:
 # --------------------------------------------------------------------------
 # project driver
 # --------------------------------------------------------------------------
-def scope_collisions(maps: Maps, decl_names: set[str]) -> dict[str, list[str]]:
+def audit_scopes(maps: Maps, decl_names: set[str]) -> dict[str, list[str]]:
     """Two distinct obfuscated declarations resolving to one readable full name."""
     fr = FileRenamer("", "", maps, decl_names)
     con = sqlite3.connect(DB_PATH)
@@ -603,6 +646,7 @@ def scope_collisions(maps: Maps, decl_names: set[str]) -> dict[str, list[str]]:
         if ok:
             rev[".".join(out)].add(full)
     con.close()
+    maps.readable_decls = set(rev)
     return {k: sorted(v) for k, v in rev.items() if len(v) > 1}
 
 
@@ -624,7 +668,7 @@ def process_project(project: str) -> int:
         print(f"error: module path collisions in maps/modules.json: {maps.mod_collisions}", file=sys.stderr)
         return 1
     decl_names = load_decl_names()
-    collisions_scope = scope_collisions(maps, decl_names)
+    collisions_scope = audit_scopes(maps, decl_names)
     if collisions_scope:
         print(f"error: scope collisions (distinct declarations, same readable name): {collisions_scope}", file=sys.stderr)
         return 1
@@ -692,7 +736,9 @@ def preview(project: str, rel: str) -> int:
     if not f.exists():
         print(f"error: {f} not found", file=sys.stderr)
         return 1
-    fr = FileRenamer(f.read_text(errors="replace"), rel, Maps(), load_decl_names())
+    maps, decl_names = Maps(), load_decl_names()
+    audit_scopes(maps, decl_names)
+    fr = FileRenamer(f.read_text(errors="replace"), rel, maps, decl_names)
     sys.stdout.write(fr.run())
     return 0
 
